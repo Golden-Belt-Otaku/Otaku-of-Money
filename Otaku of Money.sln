@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33417.168
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Otaku of Money", "Otaku of Money\Otaku of Money.vbproj", "{DE41E2A0-2A29-497B-BE14-C6F616467BB0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {65CB625B-6E7E-4892-8A95-28074E47409E}
+	EndGlobalSection
+EndGlobal
