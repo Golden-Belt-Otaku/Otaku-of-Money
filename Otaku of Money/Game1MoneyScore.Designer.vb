@@ -41,6 +41,10 @@ Partial Class Game1MoneyScore
         Me.Avgerage = New System.Windows.Forms.Label()
         Me.Button1 = New System.Windows.Forms.Button()
         Me.Button2 = New System.Windows.Forms.Button()
+        Me.TargetYen = New System.Windows.Forms.Label()
+        Me.BankedYen = New System.Windows.Forms.Label()
+        Me.NeededYen = New System.Windows.Forms.Label()
+        Me.AverageYen = New System.Windows.Forms.Label()
         Me.TopMenu.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -224,11 +228,55 @@ Partial Class Game1MoneyScore
         Me.Button2.Text = "Button2"
         Me.Button2.UseVisualStyleBackColor = True
         '
+        'TargetYen
+        '
+        Me.TargetYen.AutoSize = True
+        Me.TargetYen.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TargetYen.Location = New System.Drawing.Point(227, 156)
+        Me.TargetYen.Name = "TargetYen"
+        Me.TargetYen.Size = New System.Drawing.Size(26, 29)
+        Me.TargetYen.TabIndex = 21
+        Me.TargetYen.Text = "¥"
+        '
+        'BankedYen
+        '
+        Me.BankedYen.AutoSize = True
+        Me.BankedYen.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BankedYen.Location = New System.Drawing.Point(227, 207)
+        Me.BankedYen.Name = "BankedYen"
+        Me.BankedYen.Size = New System.Drawing.Size(26, 29)
+        Me.BankedYen.TabIndex = 22
+        Me.BankedYen.Text = "¥"
+        '
+        'NeededYen
+        '
+        Me.NeededYen.AutoSize = True
+        Me.NeededYen.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.NeededYen.Location = New System.Drawing.Point(227, 256)
+        Me.NeededYen.Name = "NeededYen"
+        Me.NeededYen.Size = New System.Drawing.Size(26, 29)
+        Me.NeededYen.TabIndex = 23
+        Me.NeededYen.Text = "¥"
+        '
+        'AverageYen
+        '
+        Me.AverageYen.AutoSize = True
+        Me.AverageYen.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.AverageYen.Location = New System.Drawing.Point(227, 300)
+        Me.AverageYen.Name = "AverageYen"
+        Me.AverageYen.Size = New System.Drawing.Size(26, 29)
+        Me.AverageYen.TabIndex = 24
+        Me.AverageYen.Text = "¥"
+        '
         'Game1MoneyScore
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(704, 537)
+        Me.Controls.Add(Me.AverageYen)
+        Me.Controls.Add(Me.NeededYen)
+        Me.Controls.Add(Me.BankedYen)
+        Me.Controls.Add(Me.TargetYen)
         Me.Controls.Add(Me.Button2)
         Me.Controls.Add(Me.Button1)
         Me.Controls.Add(Me.Avgerage)
@@ -274,4 +322,8 @@ Partial Class Game1MoneyScore
     Friend WithEvents Avgerage As Label
     Friend WithEvents Button1 As Button
     Friend WithEvents Button2 As Button
+    Friend WithEvents TargetYen As Label
+    Friend WithEvents BankedYen As Label
+    Friend WithEvents NeededYen As Label
+    Friend WithEvents AverageYen As Label
 End Class
