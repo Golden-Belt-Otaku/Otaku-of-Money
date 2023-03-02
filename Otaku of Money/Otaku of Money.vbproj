@@ -73,6 +73,30 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CashAmountPlayer.Designer.vb">
+      <DependentUpon>CashAmountPlayer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CashAmountPlayer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CashMachinePlayer.Designer.vb">
+      <DependentUpon>CashMachinePlayer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CashMachinePlayer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameViewingScreen.Designer.vb">
+      <DependentUpon>GameViewingScreen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GameViewingScreen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OpeningScreen.Designer.vb">
+      <DependentUpon>OpeningScreen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="OpeningScreen.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Welcome.vb">
       <SubType>Form</SubType>
     </Compile>
@@ -98,6 +122,18 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="CashAmountPlayer.resx">
+      <DependentUpon>CashAmountPlayer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CashMachinePlayer.resx">
+      <DependentUpon>CashMachinePlayer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameViewingScreen.resx">
+      <DependentUpon>GameViewingScreen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpeningScreen.resx">
+      <DependentUpon>OpeningScreen.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Welcome.resx">
       <DependentUpon>Welcome.vb</DependentUpon>
     </EmbeddedResource>
