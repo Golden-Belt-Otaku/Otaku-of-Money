@@ -22,24 +22,24 @@ Partial Class Welcome
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Me.TopMunu = New System.Windows.Forms.MenuStrip()
+        Me.TopMenu = New System.Windows.Forms.MenuStrip()
         Me.FileToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.LoadToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.AboutToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.OpeningScreen = New System.Windows.Forms.Button()
         Me.Button2 = New System.Windows.Forms.Button()
-        Me.LoadToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TopMunu.SuspendLayout()
+        Me.TopMenu.SuspendLayout()
         Me.SuspendLayout()
         '
-        'TopMunu
+        'TopMenu
         '
-        Me.TopMunu.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.FileToolStripMenuItem, Me.AboutToolStripMenuItem})
-        Me.TopMunu.Location = New System.Drawing.Point(0, 0)
-        Me.TopMunu.Name = "TopMunu"
-        Me.TopMunu.Size = New System.Drawing.Size(1264, 24)
-        Me.TopMunu.TabIndex = 0
-        Me.TopMunu.Text = "MenuStrip1"
+        Me.TopMenu.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.FileToolStripMenuItem, Me.AboutToolStripMenuItem})
+        Me.TopMenu.Location = New System.Drawing.Point(0, 0)
+        Me.TopMenu.Name = "TopMenu"
+        Me.TopMenu.Size = New System.Drawing.Size(1264, 24)
+        Me.TopMenu.TabIndex = 0
+        Me.TopMenu.Text = "MenuStrip1"
         '
         'FileToolStripMenuItem
         '
@@ -47,6 +47,18 @@ Partial Class Welcome
         Me.FileToolStripMenuItem.Name = "FileToolStripMenuItem"
         Me.FileToolStripMenuItem.Size = New System.Drawing.Size(37, 20)
         Me.FileToolStripMenuItem.Text = "File"
+        '
+        'LoadToolStripMenuItem
+        '
+        Me.LoadToolStripMenuItem.Name = "LoadToolStripMenuItem"
+        Me.LoadToolStripMenuItem.Size = New System.Drawing.Size(100, 22)
+        Me.LoadToolStripMenuItem.Text = "Load"
+        '
+        'ExitToolStripMenuItem
+        '
+        Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(100, 22)
+        Me.ExitToolStripMenuItem.Text = "Exit"
         '
         'AboutToolStripMenuItem
         '
@@ -74,18 +86,6 @@ Partial Class Welcome
         Me.Button2.Text = "Exit"
         Me.Button2.UseVisualStyleBackColor = True
         '
-        'LoadToolStripMenuItem
-        '
-        Me.LoadToolStripMenuItem.Name = "LoadToolStripMenuItem"
-        Me.LoadToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
-        Me.LoadToolStripMenuItem.Text = "Load"
-        '
-        'ExitToolStripMenuItem
-        '
-        Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
-        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
-        Me.ExitToolStripMenuItem.Text = "Exit"
-        '
         'Welcome
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -93,18 +93,18 @@ Partial Class Welcome
         Me.ClientSize = New System.Drawing.Size(1264, 681)
         Me.Controls.Add(Me.Button2)
         Me.Controls.Add(Me.OpeningScreen)
-        Me.Controls.Add(Me.TopMunu)
-        Me.MainMenuStrip = Me.TopMunu
+        Me.Controls.Add(Me.TopMenu)
+        Me.MainMenuStrip = Me.TopMenu
         Me.Name = "Welcome"
         Me.Text = "Welcome"
-        Me.TopMunu.ResumeLayout(False)
-        Me.TopMunu.PerformLayout()
+        Me.TopMenu.ResumeLayout(False)
+        Me.TopMenu.PerformLayout()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
     End Sub
 
-    Friend WithEvents TopMunu As MenuStrip
+    Friend WithEvents TopMenu As MenuStrip
     Friend WithEvents FileToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents AboutToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents OpeningScreen As Button

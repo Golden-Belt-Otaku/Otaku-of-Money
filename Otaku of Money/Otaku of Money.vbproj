@@ -85,6 +85,30 @@
     <Compile Include="CashMachinePlayer.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="EnterHost.Designer.vb">
+      <DependentUpon>EnterHost.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EnterHost.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Game1CashCardSelection.Designer.vb">
+      <DependentUpon>Game1CashCardSelection.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Game1CashCardSelection.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Game1CashMachines.Designer.vb">
+      <DependentUpon>Game1CashMachines.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Game1CashMachines.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Game1MoneyScore.Designer.vb">
+      <DependentUpon>Game1MoneyScore.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Game1MoneyScore.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="GameViewingScreen.Designer.vb">
       <DependentUpon>GameViewingScreen.vb</DependentUpon>
     </Compile>
@@ -127,6 +151,18 @@
     </EmbeddedResource>
     <EmbeddedResource Include="CashMachinePlayer.resx">
       <DependentUpon>CashMachinePlayer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EnterHost.resx">
+      <DependentUpon>EnterHost.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Game1CashCardSelection.resx">
+      <DependentUpon>Game1CashCardSelection.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Game1CashMachines.resx">
+      <DependentUpon>Game1CashMachines.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Game1MoneyScore.resx">
+      <DependentUpon>Game1MoneyScore.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="GameViewingScreen.resx">
       <DependentUpon>GameViewingScreen.vb</DependentUpon>

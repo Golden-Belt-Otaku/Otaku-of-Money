@@ -23,6 +23,10 @@ Partial Class OpeningScreen
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.Button1 = New System.Windows.Forms.Button()
+        Me.TopMenu = New System.Windows.Forms.MenuStrip()
+        Me.FileToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TopMenu.SuspendLayout()
         Me.SuspendLayout()
         '
         'Button1
@@ -35,17 +39,46 @@ Partial Class OpeningScreen
         Me.Button1.Text = "Enter Host"
         Me.Button1.UseVisualStyleBackColor = True
         '
+        'TopMenu
+        '
+        Me.TopMenu.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.FileToolStripMenuItem})
+        Me.TopMenu.Location = New System.Drawing.Point(0, 0)
+        Me.TopMenu.Name = "TopMenu"
+        Me.TopMenu.Size = New System.Drawing.Size(1264, 24)
+        Me.TopMenu.TabIndex = 1
+        Me.TopMenu.Text = "MenuStrip1"
+        '
+        'FileToolStripMenuItem
+        '
+        Me.FileToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.ExitToolStripMenuItem})
+        Me.FileToolStripMenuItem.Name = "FileToolStripMenuItem"
+        Me.FileToolStripMenuItem.Size = New System.Drawing.Size(37, 20)
+        Me.FileToolStripMenuItem.Text = "File"
+        '
+        'ExitToolStripMenuItem
+        '
+        Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(100, 22)
+        Me.ExitToolStripMenuItem.Text = "Exit"
+        '
         'OpeningScreen
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1264, 681)
+        Me.Controls.Add(Me.TopMenu)
         Me.Controls.Add(Me.Button1)
         Me.Name = "OpeningScreen"
         Me.Text = "Opening Screen"
+        Me.TopMenu.ResumeLayout(False)
+        Me.TopMenu.PerformLayout()
         Me.ResumeLayout(False)
+        Me.PerformLayout()
 
     End Sub
 
     Friend WithEvents Button1 As Button
+    Friend WithEvents TopMenu As MenuStrip
+    Friend WithEvents FileToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
 End Class
