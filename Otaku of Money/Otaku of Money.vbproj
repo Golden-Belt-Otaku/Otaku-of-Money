@@ -85,10 +85,52 @@
     <Compile Include="CashMachinePlayer.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="EightteenThousand.Designer.vb">
+      <DependentUpon>EightteenThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EightteenThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EightThousand.Designer.vb">
+      <DependentUpon>EightThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EightThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ElevenThousand.Designer.vb">
+      <DependentUpon>ElevenThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ElevenThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="EnterHost.Designer.vb">
       <DependentUpon>EnterHost.vb</DependentUpon>
     </Compile>
     <Compile Include="EnterHost.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FifteenThousand.Designer.vb">
+      <DependentUpon>FifteenThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FifteenThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FiveThousand.Designer.vb">
+      <DependentUpon>FiveThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FiveThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FourteenThousand.Designer.vb">
+      <DependentUpon>FourteenThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FourteenThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FourThousand.Designer.vb">
+      <DependentUpon>FourThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FourThousand.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Game1CashCardSelection.Designer.vb">
@@ -115,10 +157,88 @@
     <Compile Include="GameViewingScreen.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="NineteenThousand.Designer.vb">
+      <DependentUpon>NineteenThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="NineteenThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NineThousand.Designer.vb">
+      <DependentUpon>NineThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="NineThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OneThousand.Designer.vb">
+      <DependentUpon>OneThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="OneThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="OpeningScreen.Designer.vb">
       <DependentUpon>OpeningScreen.vb</DependentUpon>
     </Compile>
     <Compile Include="OpeningScreen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SeventeenThousand.Designer.vb">
+      <DependentUpon>SeventeenThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SeventeenThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SevenThousand.Designer.vb">
+      <DependentUpon>SevenThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SevenThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SixteenThousand.Designer.vb">
+      <DependentUpon>SixteenThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SixteenThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SixThousand.Designer.vb">
+      <DependentUpon>SixThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SixThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TenThousand.Designer.vb">
+      <DependentUpon>TenThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TenThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThirteenThousand.Designer.vb">
+      <DependentUpon>ThirteenThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ThirteenThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThreeThousand.Designer.vb">
+      <DependentUpon>ThreeThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ThreeThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TwelveThousand.Designer.vb">
+      <DependentUpon>TwelveThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TwelveThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TwentyThousand.Designer.vb">
+      <DependentUpon>TwentyThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TwentyThousand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TwoThousand.Designer.vb">
+      <DependentUpon>TwoThousand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TwoThousand.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Welcome.vb">
@@ -152,8 +272,29 @@
     <EmbeddedResource Include="CashMachinePlayer.resx">
       <DependentUpon>CashMachinePlayer.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="EightteenThousand.resx">
+      <DependentUpon>EightteenThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EightThousand.resx">
+      <DependentUpon>EightThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ElevenThousand.resx">
+      <DependentUpon>ElevenThousand.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="EnterHost.resx">
       <DependentUpon>EnterHost.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FifteenThousand.resx">
+      <DependentUpon>FifteenThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FiveThousand.resx">
+      <DependentUpon>FiveThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FourteenThousand.resx">
+      <DependentUpon>FourteenThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FourThousand.resx">
+      <DependentUpon>FourThousand.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Game1CashCardSelection.resx">
       <DependentUpon>Game1CashCardSelection.vb</DependentUpon>
@@ -167,8 +308,47 @@
     <EmbeddedResource Include="GameViewingScreen.resx">
       <DependentUpon>GameViewingScreen.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="NineteenThousand.resx">
+      <DependentUpon>NineteenThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NineThousand.resx">
+      <DependentUpon>NineThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OneThousand.resx">
+      <DependentUpon>OneThousand.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="OpeningScreen.resx">
       <DependentUpon>OpeningScreen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SeventeenThousand.resx">
+      <DependentUpon>SeventeenThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SevenThousand.resx">
+      <DependentUpon>SevenThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SixteenThousand.resx">
+      <DependentUpon>SixteenThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SixThousand.resx">
+      <DependentUpon>SixThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TenThousand.resx">
+      <DependentUpon>TenThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThirteenThousand.resx">
+      <DependentUpon>ThirteenThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThreeThousand.resx">
+      <DependentUpon>ThreeThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TwelveThousand.resx">
+      <DependentUpon>TwelveThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TwentyThousand.resx">
+      <DependentUpon>TwentyThousand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TwoThousand.resx">
+      <DependentUpon>TwoThousand.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Welcome.resx">
       <DependentUpon>Welcome.vb</DependentUpon>

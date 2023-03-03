@@ -1,5 +1,5 @@
 ﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
-Partial Class Game1CashMachines
+Partial Class CashMachines
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
