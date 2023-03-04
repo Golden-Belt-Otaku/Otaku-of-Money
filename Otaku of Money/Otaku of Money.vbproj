@@ -133,22 +133,22 @@
     <Compile Include="FourThousand.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Game1CashCardSelection.Designer.vb">
-      <DependentUpon>Game1CashCardSelection.vb</DependentUpon>
+    <Compile Include="CashCardSelection.Designer.vb">
+      <DependentUpon>CashCardSelection.vb</DependentUpon>
     </Compile>
-    <Compile Include="Game1CashCardSelection.vb">
+    <Compile Include="CashCardSelection.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Game1CashMachines.Designer.vb">
-      <DependentUpon>Game1CashMachines.vb</DependentUpon>
+    <Compile Include="CashMachines.Designer.vb">
+      <DependentUpon>CashMachines.vb</DependentUpon>
     </Compile>
-    <Compile Include="Game1CashMachines.vb">
+    <Compile Include="CashMachines.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Game1MoneyScore.Designer.vb">
-      <DependentUpon>Game1MoneyScore.vb</DependentUpon>
+    <Compile Include="MoneyScore.Designer.vb">
+      <DependentUpon>MoneyScore.vb</DependentUpon>
     </Compile>
-    <Compile Include="Game1MoneyScore.vb">
+    <Compile Include="MoneyScore.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="GameViewingScreen.Designer.vb">
@@ -296,14 +296,14 @@
     <EmbeddedResource Include="FourThousand.resx">
       <DependentUpon>FourThousand.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Game1CashCardSelection.resx">
-      <DependentUpon>Game1CashCardSelection.vb</DependentUpon>
+    <EmbeddedResource Include="CashCardSelection.resx">
+      <DependentUpon>CashCardSelection.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Game1CashMachines.resx">
-      <DependentUpon>Game1CashMachines.vb</DependentUpon>
+    <EmbeddedResource Include="CashMachines.resx">
+      <DependentUpon>CashMachines.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Game1MoneyScore.resx">
-      <DependentUpon>Game1MoneyScore.vb</DependentUpon>
+    <EmbeddedResource Include="MoneyScore.resx">
+      <DependentUpon>MoneyScore.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="GameViewingScreen.resx">
       <DependentUpon>GameViewingScreen.vb</DependentUpon>
