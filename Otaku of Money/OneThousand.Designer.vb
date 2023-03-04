@@ -22,11 +22,13 @@ Partial Class OneThousand
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Me.components = New System.ComponentModel.Container()
         Me.CashMachineYen = New System.Windows.Forms.Label()
         Me.CashMachine = New System.Windows.Forms.Label()
-        Me.Button1 = New System.Windows.Forms.Button()
+        Me.MasterButton = New System.Windows.Forms.Button()
         Me.Banked = New System.Windows.Forms.Label()
         Me.BankedYen = New System.Windows.Forms.Label()
+        Me.MoneyClock = New System.Windows.Forms.Timer(Me.components)
         Me.SuspendLayout()
         '
         'CashMachineYen
@@ -49,15 +51,15 @@ Partial Class OneThousand
         Me.CashMachine.TabIndex = 1
         Me.CashMachine.Text = "0"
         '
-        'Button1
+        'MasterButton
         '
-        Me.Button1.Font = New System.Drawing.Font("Microsoft Sans Serif", 60.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button1.Location = New System.Drawing.Point(154, 428)
-        Me.Button1.Name = "Button1"
-        Me.Button1.Size = New System.Drawing.Size(905, 178)
-        Me.Button1.TabIndex = 2
-        Me.Button1.Text = "Start the Machine"
-        Me.Button1.UseVisualStyleBackColor = True
+        Me.MasterButton.Font = New System.Drawing.Font("Microsoft Sans Serif", 60.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.MasterButton.Location = New System.Drawing.Point(154, 428)
+        Me.MasterButton.Name = "MasterButton"
+        Me.MasterButton.Size = New System.Drawing.Size(905, 178)
+        Me.MasterButton.TabIndex = 2
+        Me.MasterButton.Text = "Start the Machine"
+        Me.MasterButton.UseVisualStyleBackColor = True
         '
         'Banked
         '
@@ -68,6 +70,7 @@ Partial Class OneThousand
         Me.Banked.Size = New System.Drawing.Size(83, 91)
         Me.Banked.TabIndex = 4
         Me.Banked.Text = "0"
+        Me.Banked.Visible = False
         '
         'BankedYen
         '
@@ -78,6 +81,11 @@ Partial Class OneThousand
         Me.BankedYen.Size = New System.Drawing.Size(83, 91)
         Me.BankedYen.TabIndex = 3
         Me.BankedYen.Text = "¥"
+        Me.BankedYen.Visible = False
+        '
+        'MoneyClock
+        '
+        Me.MoneyClock.Interval = 1000
         '
         'OneThousand
         '
@@ -86,7 +94,7 @@ Partial Class OneThousand
         Me.ClientSize = New System.Drawing.Size(1264, 681)
         Me.Controls.Add(Me.Banked)
         Me.Controls.Add(Me.BankedYen)
-        Me.Controls.Add(Me.Button1)
+        Me.Controls.Add(Me.MasterButton)
         Me.Controls.Add(Me.CashMachine)
         Me.Controls.Add(Me.CashMachineYen)
         Me.Name = "OneThousand"
@@ -98,7 +106,8 @@ Partial Class OneThousand
 
     Friend WithEvents CashMachineYen As Label
     Friend WithEvents CashMachine As Label
-    Friend WithEvents Button1 As Button
+    Friend WithEvents MasterButton As Button
     Friend WithEvents Banked As Label
     Friend WithEvents BankedYen As Label
+    Friend WithEvents MoneyClock As Timer
 End Class

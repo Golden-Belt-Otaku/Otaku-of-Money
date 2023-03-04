@@ -22,11 +22,13 @@ Partial Class FiveThousand
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Me.components = New System.ComponentModel.Container()
         Me.Banked = New System.Windows.Forms.Label()
         Me.BankedYen = New System.Windows.Forms.Label()
-        Me.Button1 = New System.Windows.Forms.Button()
+        Me.MasterButton = New System.Windows.Forms.Button()
         Me.CashMachine = New System.Windows.Forms.Label()
         Me.CashMachineYen = New System.Windows.Forms.Label()
+        Me.MoneyClock = New System.Windows.Forms.Timer(Me.components)
         Me.SuspendLayout()
         '
         'Banked
@@ -38,6 +40,7 @@ Partial Class FiveThousand
         Me.Banked.Size = New System.Drawing.Size(83, 91)
         Me.Banked.TabIndex = 9
         Me.Banked.Text = "0"
+        Me.Banked.Visible = False
         '
         'BankedYen
         '
@@ -48,16 +51,17 @@ Partial Class FiveThousand
         Me.BankedYen.Size = New System.Drawing.Size(83, 91)
         Me.BankedYen.TabIndex = 8
         Me.BankedYen.Text = "¥"
+        Me.BankedYen.Visible = False
         '
-        'Button1
+        'MasterButton
         '
-        Me.Button1.Font = New System.Drawing.Font("Microsoft Sans Serif", 60.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button1.Location = New System.Drawing.Point(188, 414)
-        Me.Button1.Name = "Button1"
-        Me.Button1.Size = New System.Drawing.Size(905, 178)
-        Me.Button1.TabIndex = 7
-        Me.Button1.Text = "Start the Machine"
-        Me.Button1.UseVisualStyleBackColor = True
+        Me.MasterButton.Font = New System.Drawing.Font("Microsoft Sans Serif", 60.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.MasterButton.Location = New System.Drawing.Point(188, 414)
+        Me.MasterButton.Name = "MasterButton"
+        Me.MasterButton.Size = New System.Drawing.Size(905, 178)
+        Me.MasterButton.TabIndex = 7
+        Me.MasterButton.Text = "Start the Machine"
+        Me.MasterButton.UseVisualStyleBackColor = True
         '
         'CashMachine
         '
@@ -79,6 +83,10 @@ Partial Class FiveThousand
         Me.CashMachineYen.TabIndex = 5
         Me.CashMachineYen.Text = "¥"
         '
+        'MoneyClock
+        '
+        Me.MoneyClock.Interval = 1000
+        '
         'FiveThousand
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -86,7 +94,7 @@ Partial Class FiveThousand
         Me.ClientSize = New System.Drawing.Size(1264, 681)
         Me.Controls.Add(Me.Banked)
         Me.Controls.Add(Me.BankedYen)
-        Me.Controls.Add(Me.Button1)
+        Me.Controls.Add(Me.MasterButton)
         Me.Controls.Add(Me.CashMachine)
         Me.Controls.Add(Me.CashMachineYen)
         Me.Name = "FiveThousand"
@@ -98,7 +106,8 @@ Partial Class FiveThousand
 
     Friend WithEvents Banked As Label
     Friend WithEvents BankedYen As Label
-    Friend WithEvents Button1 As Button
+    Friend WithEvents MasterButton As Button
     Friend WithEvents CashMachine As Label
     Friend WithEvents CashMachineYen As Label
+    Friend WithEvents MoneyClock As Timer
 End Class
