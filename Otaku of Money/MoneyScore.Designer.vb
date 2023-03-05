@@ -42,7 +42,7 @@ Partial Class MoneyScore
         Me.Button1 = New System.Windows.Forms.Button()
         Me.Button2 = New System.Windows.Forms.Button()
         Me.TargetYen = New System.Windows.Forms.Label()
-        Me.BankedYen = New System.Windows.Forms.Label()
+        Me.BankedCurrentcy = New System.Windows.Forms.Label()
         Me.NeededYen = New System.Windows.Forms.Label()
         Me.AverageYen = New System.Windows.Forms.Label()
         Me.TopMenu.SuspendLayout()
@@ -238,15 +238,15 @@ Partial Class MoneyScore
         Me.TargetYen.TabIndex = 21
         Me.TargetYen.Text = "¥"
         '
-        'BankedYen
+        'BankedCurrentcy
         '
-        Me.BankedYen.AutoSize = True
-        Me.BankedYen.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.BankedYen.Location = New System.Drawing.Point(227, 207)
-        Me.BankedYen.Name = "BankedYen"
-        Me.BankedYen.Size = New System.Drawing.Size(26, 29)
-        Me.BankedYen.TabIndex = 22
-        Me.BankedYen.Text = "¥"
+        Me.BankedCurrentcy.AutoSize = True
+        Me.BankedCurrentcy.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BankedCurrentcy.Location = New System.Drawing.Point(227, 207)
+        Me.BankedCurrentcy.Name = "BankedCurrentcy"
+        Me.BankedCurrentcy.Size = New System.Drawing.Size(26, 29)
+        Me.BankedCurrentcy.TabIndex = 22
+        Me.BankedCurrentcy.Text = "¥"
         '
         'NeededYen
         '
@@ -268,14 +268,14 @@ Partial Class MoneyScore
         Me.AverageYen.TabIndex = 24
         Me.AverageYen.Text = "¥"
         '
-        'Game1MoneyScore
+        'MoneyScore
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(704, 537)
         Me.Controls.Add(Me.AverageYen)
         Me.Controls.Add(Me.NeededYen)
-        Me.Controls.Add(Me.BankedYen)
+        Me.Controls.Add(Me.BankedCurrentcy)
         Me.Controls.Add(Me.TargetYen)
         Me.Controls.Add(Me.Button2)
         Me.Controls.Add(Me.Button1)
@@ -294,7 +294,7 @@ Partial Class MoneyScore
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Label1)
         Me.Controls.Add(Me.TopMenu)
-        Me.Name = "Game1MoneyScore"
+        Me.Name = "MoneyScore"
         Me.Text = "Game1MoneyScore"
         Me.TopMenu.ResumeLayout(False)
         Me.TopMenu.PerformLayout()
@@ -323,7 +323,7 @@ Partial Class MoneyScore
     Friend WithEvents Button1 As Button
     Friend WithEvents Button2 As Button
     Friend WithEvents TargetYen As Label
-    Friend WithEvents BankedYen As Label
+    Friend WithEvents BankedCurrentcy As Label
     Friend WithEvents NeededYen As Label
     Friend WithEvents AverageYen As Label
 End Class

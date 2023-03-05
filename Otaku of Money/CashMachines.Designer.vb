@@ -224,7 +224,7 @@ Partial Class CashMachines
         Me.Button20.Text = "Button20"
         Me.Button20.UseVisualStyleBackColor = True
         '
-        'Game1CashMachines
+        'CashMachines
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
@@ -250,8 +250,10 @@ Partial Class CashMachines
         Me.Controls.Add(Me.Button3)
         Me.Controls.Add(Me.Button2)
         Me.Controls.Add(Me.Button1)
-        Me.Name = "Game1CashMachines"
-        Me.Text = "Game1CashMachines"
+        Me.MaximizeBox = False
+        Me.MinimizeBox = False
+        Me.Name = "CashMachines"
+        Me.Text = "Cash Machines"
         Me.ResumeLayout(False)
 
     End Sub

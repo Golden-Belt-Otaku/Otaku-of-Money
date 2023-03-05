@@ -26,7 +26,6 @@ Partial Class EnterHost
         Me.FileToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.Game1Start = New System.Windows.Forms.Button()
-        Me.Button2 = New System.Windows.Forms.Button()
         Me.EndShow = New System.Windows.Forms.Button()
         Me.TopMenu.SuspendLayout()
         Me.SuspendLayout()
@@ -50,7 +49,7 @@ Partial Class EnterHost
         'ExitToolStripMenuItem
         '
         Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
-        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(93, 22)
         Me.ExitToolStripMenuItem.Text = "Exit"
         '
         'Game1Start
@@ -58,27 +57,17 @@ Partial Class EnterHost
         Me.Game1Start.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Game1Start.Location = New System.Drawing.Point(870, 81)
         Me.Game1Start.Name = "Game1Start"
-        Me.Game1Start.Size = New System.Drawing.Size(337, 160)
+        Me.Game1Start.Size = New System.Drawing.Size(337, 242)
         Me.Game1Start.TabIndex = 2
-        Me.Game1Start.Text = "Game 1 Start"
+        Me.Game1Start.Text = "Game Start"
         Me.Game1Start.UseVisualStyleBackColor = True
-        '
-        'Button2
-        '
-        Me.Button2.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button2.Location = New System.Drawing.Point(870, 303)
-        Me.Button2.Name = "Button2"
-        Me.Button2.Size = New System.Drawing.Size(337, 160)
-        Me.Button2.TabIndex = 3
-        Me.Button2.Text = "Game 2 Start"
-        Me.Button2.UseVisualStyleBackColor = True
         '
         'EndShow
         '
         Me.EndShow.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.EndShow.Location = New System.Drawing.Point(870, 494)
+        Me.EndShow.Location = New System.Drawing.Point(870, 379)
         Me.EndShow.Name = "EndShow"
-        Me.EndShow.Size = New System.Drawing.Size(337, 160)
+        Me.EndShow.Size = New System.Drawing.Size(337, 275)
         Me.EndShow.TabIndex = 4
         Me.EndShow.Text = "End Show"
         Me.EndShow.UseVisualStyleBackColor = True
@@ -89,7 +78,6 @@ Partial Class EnterHost
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1264, 681)
         Me.Controls.Add(Me.EndShow)
-        Me.Controls.Add(Me.Button2)
         Me.Controls.Add(Me.Game1Start)
         Me.Controls.Add(Me.TopMenu)
         Me.Name = "EnterHost"
@@ -105,6 +93,5 @@ Partial Class EnterHost
     Friend WithEvents FileToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents Game1Start As Button
-    Friend WithEvents Button2 As Button
     Friend WithEvents EndShow As Button
 End Class
