@@ -28,7 +28,8 @@ Partial Class Welcome
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.AboutToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.OpeningScreen = New System.Windows.Forms.Button()
-        Me.Button2 = New System.Windows.Forms.Button()
+        Me.ExitButton = New System.Windows.Forms.Button()
+        Me.CashMachine = New System.Windows.Forms.OpenFileDialog()
         Me.TopMenu.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -76,22 +77,27 @@ Partial Class Welcome
         Me.OpeningScreen.Text = "Load Data and Opening Screen"
         Me.OpeningScreen.UseVisualStyleBackColor = True
         '
-        'Button2
+        'ExitButton
         '
-        Me.Button2.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button2.Location = New System.Drawing.Point(818, 370)
-        Me.Button2.Name = "Button2"
-        Me.Button2.Size = New System.Drawing.Size(390, 205)
-        Me.Button2.TabIndex = 2
-        Me.Button2.Text = "Exit"
-        Me.Button2.UseVisualStyleBackColor = True
+        Me.ExitButton.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.ExitButton.Location = New System.Drawing.Point(818, 370)
+        Me.ExitButton.Name = "ExitButton"
+        Me.ExitButton.Size = New System.Drawing.Size(390, 205)
+        Me.ExitButton.TabIndex = 2
+        Me.ExitButton.Text = "Exit"
+        Me.ExitButton.UseVisualStyleBackColor = True
+        '
+        'CashMachine
+        '
+        Me.CashMachine.FileName = "Cash Machines"
+        Me.CashMachine.Title = "Cash Machine Names"
         '
         'Welcome
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1264, 681)
-        Me.Controls.Add(Me.Button2)
+        Me.Controls.Add(Me.ExitButton)
         Me.Controls.Add(Me.OpeningScreen)
         Me.Controls.Add(Me.TopMenu)
         Me.MainMenuStrip = Me.TopMenu
@@ -108,7 +114,8 @@ Partial Class Welcome
     Friend WithEvents FileToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents AboutToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents OpeningScreen As Button
-    Friend WithEvents Button2 As Button
+    Friend WithEvents ExitButton As Button
     Friend WithEvents LoadToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents CashMachine As OpenFileDialog
 End Class

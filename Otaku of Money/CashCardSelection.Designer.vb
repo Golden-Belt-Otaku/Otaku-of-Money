@@ -30,7 +30,7 @@ Partial Class CashCardSelection
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.TargetYen = New System.Windows.Forms.Label()
         Me.Target = New System.Windows.Forms.Label()
-        Me.Button1 = New System.Windows.Forms.Button()
+        Me.NextScreenButton = New System.Windows.Forms.Button()
         Me.TopMenu.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -89,47 +89,47 @@ Partial Class CashCardSelection
         'TargetYen
         '
         Me.TargetYen.AutoSize = True
-        Me.TargetYen.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TargetYen.Location = New System.Drawing.Point(346, 89)
+        Me.TargetYen.Font = New System.Drawing.Font("Microsoft Sans Serif", 60.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TargetYen.Location = New System.Drawing.Point(305, 89)
         Me.TargetYen.Name = "TargetYen"
-        Me.TargetYen.Size = New System.Drawing.Size(42, 46)
+        Me.TargetYen.Size = New System.Drawing.Size(83, 91)
         Me.TargetYen.TabIndex = 4
         Me.TargetYen.Text = "¥"
         '
         'Target
         '
         Me.Target.AutoSize = True
-        Me.Target.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Target.Font = New System.Drawing.Font("Microsoft Sans Serif", 60.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Target.Location = New System.Drawing.Point(394, 89)
         Me.Target.Name = "Target"
-        Me.Target.Size = New System.Drawing.Size(42, 46)
+        Me.Target.Size = New System.Drawing.Size(83, 91)
         Me.Target.TabIndex = 5
         Me.Target.Text = "0"
         '
-        'Button1
+        'NextScreenButton
         '
-        Me.Button1.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button1.Location = New System.Drawing.Point(467, 521)
-        Me.Button1.Name = "Button1"
-        Me.Button1.Size = New System.Drawing.Size(309, 138)
-        Me.Button1.TabIndex = 6
-        Me.Button1.Text = "Reval Cash Machines"
-        Me.Button1.UseVisualStyleBackColor = True
+        Me.NextScreenButton.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.NextScreenButton.Location = New System.Drawing.Point(467, 521)
+        Me.NextScreenButton.Name = "NextScreenButton"
+        Me.NextScreenButton.Size = New System.Drawing.Size(309, 138)
+        Me.NextScreenButton.TabIndex = 6
+        Me.NextScreenButton.Text = "Reval Cash Machines"
+        Me.NextScreenButton.UseVisualStyleBackColor = True
         '
-        'Game1CashCardSelection
+        'CashCardSelection
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1264, 681)
-        Me.Controls.Add(Me.Button1)
+        Me.Controls.Add(Me.NextScreenButton)
         Me.Controls.Add(Me.Target)
         Me.Controls.Add(Me.TargetYen)
         Me.Controls.Add(Me.TopMenu)
         Me.Controls.Add(Me.Card3)
         Me.Controls.Add(Me.Card2)
         Me.Controls.Add(Me.Card1)
-        Me.Name = "Game1CashCardSelection"
-        Me.Text = "Game 1 Cash Card Selection"
+        Me.Name = "CashCardSelection"
+        Me.Text = "Cash Card Selection"
         Me.TopMenu.ResumeLayout(False)
         Me.TopMenu.PerformLayout()
         Me.ResumeLayout(False)
@@ -145,5 +145,5 @@ Partial Class CashCardSelection
     Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents TargetYen As Label
     Friend WithEvents Target As Label
-    Friend WithEvents Button1 As Button
+    Friend WithEvents NextScreenButton As Button
 End Class

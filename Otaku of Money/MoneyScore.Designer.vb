@@ -25,16 +25,16 @@ Partial Class MoneyScore
         Me.TopMenu = New System.Windows.Forms.MenuStrip()
         Me.FileToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.Label2 = New System.Windows.Forms.Label()
-        Me.Label3 = New System.Windows.Forms.Label()
-        Me.Label4 = New System.Windows.Forms.Label()
-        Me.Label5 = New System.Windows.Forms.Label()
-        Me.Label6 = New System.Windows.Forms.Label()
-        Me.Label7 = New System.Windows.Forms.Label()
-        Me.Label8 = New System.Windows.Forms.Label()
-        Me.Label9 = New System.Windows.Forms.Label()
-        Me.Label10 = New System.Windows.Forms.Label()
+        Me.Money1 = New System.Windows.Forms.Label()
+        Me.Money5 = New System.Windows.Forms.Label()
+        Me.Money4 = New System.Windows.Forms.Label()
+        Me.Money3 = New System.Windows.Forms.Label()
+        Me.Money2 = New System.Windows.Forms.Label()
+        Me.Money6 = New System.Windows.Forms.Label()
+        Me.Money7 = New System.Windows.Forms.Label()
+        Me.Money8 = New System.Windows.Forms.Label()
+        Me.Money9 = New System.Windows.Forms.Label()
+        Me.Money10 = New System.Windows.Forms.Label()
         Me.Target = New System.Windows.Forms.Label()
         Me.Banked = New System.Windows.Forms.Label()
         Me.Needed = New System.Windows.Forms.Label()
@@ -70,105 +70,105 @@ Partial Class MoneyScore
         Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(93, 22)
         Me.ExitToolStripMenuItem.Text = "Exit"
         '
-        'Label1
+        'Money1
         '
-        Me.Label1.AutoSize = True
-        Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.Location = New System.Drawing.Point(35, 65)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(26, 29)
-        Me.Label1.TabIndex = 5
-        Me.Label1.Text = "0"
+        Me.Money1.AutoSize = True
+        Me.Money1.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Money1.Location = New System.Drawing.Point(35, 65)
+        Me.Money1.Name = "Money1"
+        Me.Money1.Size = New System.Drawing.Size(26, 29)
+        Me.Money1.TabIndex = 5
+        Me.Money1.Text = "0"
         '
-        'Label2
+        'Money5
         '
-        Me.Label2.AutoSize = True
-        Me.Label2.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.Location = New System.Drawing.Point(35, 397)
-        Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(26, 29)
-        Me.Label2.TabIndex = 6
-        Me.Label2.Text = "0"
+        Me.Money5.AutoSize = True
+        Me.Money5.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Money5.Location = New System.Drawing.Point(35, 397)
+        Me.Money5.Name = "Money5"
+        Me.Money5.Size = New System.Drawing.Size(26, 29)
+        Me.Money5.TabIndex = 6
+        Me.Money5.Text = "0"
         '
-        'Label3
+        'Money4
         '
-        Me.Label3.AutoSize = True
-        Me.Label3.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label3.Location = New System.Drawing.Point(35, 309)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(26, 29)
-        Me.Label3.TabIndex = 7
-        Me.Label3.Text = "0"
+        Me.Money4.AutoSize = True
+        Me.Money4.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Money4.Location = New System.Drawing.Point(35, 309)
+        Me.Money4.Name = "Money4"
+        Me.Money4.Size = New System.Drawing.Size(26, 29)
+        Me.Money4.TabIndex = 7
+        Me.Money4.Text = "0"
         '
-        'Label4
+        'Money3
         '
-        Me.Label4.AutoSize = True
-        Me.Label4.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label4.Location = New System.Drawing.Point(35, 234)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(26, 29)
-        Me.Label4.TabIndex = 8
-        Me.Label4.Text = "0"
+        Me.Money3.AutoSize = True
+        Me.Money3.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Money3.Location = New System.Drawing.Point(35, 234)
+        Me.Money3.Name = "Money3"
+        Me.Money3.Size = New System.Drawing.Size(26, 29)
+        Me.Money3.TabIndex = 8
+        Me.Money3.Text = "0"
         '
-        'Label5
+        'Money2
         '
-        Me.Label5.AutoSize = True
-        Me.Label5.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label5.Location = New System.Drawing.Point(35, 145)
-        Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(26, 29)
-        Me.Label5.TabIndex = 9
-        Me.Label5.Text = "0"
+        Me.Money2.AutoSize = True
+        Me.Money2.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Money2.Location = New System.Drawing.Point(35, 145)
+        Me.Money2.Name = "Money2"
+        Me.Money2.Size = New System.Drawing.Size(26, 29)
+        Me.Money2.TabIndex = 9
+        Me.Money2.Text = "0"
         '
-        'Label6
+        'Money6
         '
-        Me.Label6.AutoSize = True
-        Me.Label6.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label6.Location = New System.Drawing.Point(528, 65)
-        Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(26, 29)
-        Me.Label6.TabIndex = 10
-        Me.Label6.Text = "0"
+        Me.Money6.AutoSize = True
+        Me.Money6.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Money6.Location = New System.Drawing.Point(528, 65)
+        Me.Money6.Name = "Money6"
+        Me.Money6.Size = New System.Drawing.Size(26, 29)
+        Me.Money6.TabIndex = 10
+        Me.Money6.Text = "0"
         '
-        'Label7
+        'Money7
         '
-        Me.Label7.AutoSize = True
-        Me.Label7.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label7.Location = New System.Drawing.Point(528, 145)
-        Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(26, 29)
-        Me.Label7.TabIndex = 11
-        Me.Label7.Text = "0"
+        Me.Money7.AutoSize = True
+        Me.Money7.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Money7.Location = New System.Drawing.Point(528, 145)
+        Me.Money7.Name = "Money7"
+        Me.Money7.Size = New System.Drawing.Size(26, 29)
+        Me.Money7.TabIndex = 11
+        Me.Money7.Text = "0"
         '
-        'Label8
+        'Money8
         '
-        Me.Label8.AutoSize = True
-        Me.Label8.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label8.Location = New System.Drawing.Point(528, 234)
-        Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(26, 29)
-        Me.Label8.TabIndex = 12
-        Me.Label8.Text = "0"
+        Me.Money8.AutoSize = True
+        Me.Money8.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Money8.Location = New System.Drawing.Point(528, 234)
+        Me.Money8.Name = "Money8"
+        Me.Money8.Size = New System.Drawing.Size(26, 29)
+        Me.Money8.TabIndex = 12
+        Me.Money8.Text = "0"
         '
-        'Label9
+        'Money9
         '
-        Me.Label9.AutoSize = True
-        Me.Label9.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label9.Location = New System.Drawing.Point(528, 309)
-        Me.Label9.Name = "Label9"
-        Me.Label9.Size = New System.Drawing.Size(26, 29)
-        Me.Label9.TabIndex = 13
-        Me.Label9.Text = "0"
+        Me.Money9.AutoSize = True
+        Me.Money9.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Money9.Location = New System.Drawing.Point(528, 309)
+        Me.Money9.Name = "Money9"
+        Me.Money9.Size = New System.Drawing.Size(26, 29)
+        Me.Money9.TabIndex = 13
+        Me.Money9.Text = "0"
         '
-        'Label10
+        'Money10
         '
-        Me.Label10.AutoSize = True
-        Me.Label10.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label10.Location = New System.Drawing.Point(528, 397)
-        Me.Label10.Name = "Label10"
-        Me.Label10.Size = New System.Drawing.Size(26, 29)
-        Me.Label10.TabIndex = 14
-        Me.Label10.Text = "0"
+        Me.Money10.AutoSize = True
+        Me.Money10.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Money10.Location = New System.Drawing.Point(528, 397)
+        Me.Money10.Name = "Money10"
+        Me.Money10.Size = New System.Drawing.Size(26, 29)
+        Me.Money10.TabIndex = 14
+        Me.Money10.Text = "0"
         '
         'Target
         '
@@ -283,16 +283,16 @@ Partial Class MoneyScore
         Me.Controls.Add(Me.Needed)
         Me.Controls.Add(Me.Banked)
         Me.Controls.Add(Me.Target)
-        Me.Controls.Add(Me.Label10)
-        Me.Controls.Add(Me.Label9)
-        Me.Controls.Add(Me.Label8)
-        Me.Controls.Add(Me.Label7)
-        Me.Controls.Add(Me.Label6)
-        Me.Controls.Add(Me.Label5)
-        Me.Controls.Add(Me.Label4)
-        Me.Controls.Add(Me.Label3)
-        Me.Controls.Add(Me.Label2)
-        Me.Controls.Add(Me.Label1)
+        Me.Controls.Add(Me.Money10)
+        Me.Controls.Add(Me.Money9)
+        Me.Controls.Add(Me.Money8)
+        Me.Controls.Add(Me.Money7)
+        Me.Controls.Add(Me.Money6)
+        Me.Controls.Add(Me.Money2)
+        Me.Controls.Add(Me.Money3)
+        Me.Controls.Add(Me.Money4)
+        Me.Controls.Add(Me.Money5)
+        Me.Controls.Add(Me.Money1)
         Me.Controls.Add(Me.TopMenu)
         Me.Name = "MoneyScore"
         Me.Text = "Game1MoneyScore"
@@ -306,16 +306,16 @@ Partial Class MoneyScore
     Friend WithEvents TopMenu As MenuStrip
     Friend WithEvents FileToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Label5 As Label
-    Friend WithEvents Label6 As Label
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Label8 As Label
-    Friend WithEvents Label9 As Label
-    Friend WithEvents Label10 As Label
+    Friend WithEvents Money1 As Label
+    Friend WithEvents Money5 As Label
+    Friend WithEvents Money4 As Label
+    Friend WithEvents Money3 As Label
+    Friend WithEvents Money2 As Label
+    Friend WithEvents Money6 As Label
+    Friend WithEvents Money7 As Label
+    Friend WithEvents Money8 As Label
+    Friend WithEvents Money9 As Label
+    Friend WithEvents Money10 As Label
     Friend WithEvents Target As Label
     Friend WithEvents Banked As Label
     Friend WithEvents Needed As Label

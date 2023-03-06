@@ -22,227 +22,227 @@ Partial Class CashMachinePlayer
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.Label2 = New System.Windows.Forms.Label()
-        Me.Label3 = New System.Windows.Forms.Label()
-        Me.Label4 = New System.Windows.Forms.Label()
-        Me.Label5 = New System.Windows.Forms.Label()
-        Me.Label6 = New System.Windows.Forms.Label()
-        Me.Label7 = New System.Windows.Forms.Label()
-        Me.Label8 = New System.Windows.Forms.Label()
-        Me.Label9 = New System.Windows.Forms.Label()
-        Me.Label10 = New System.Windows.Forms.Label()
-        Me.Label11 = New System.Windows.Forms.Label()
-        Me.Label12 = New System.Windows.Forms.Label()
-        Me.Label13 = New System.Windows.Forms.Label()
-        Me.Label14 = New System.Windows.Forms.Label()
-        Me.Label15 = New System.Windows.Forms.Label()
-        Me.Label16 = New System.Windows.Forms.Label()
-        Me.Label17 = New System.Windows.Forms.Label()
-        Me.Label18 = New System.Windows.Forms.Label()
-        Me.Label19 = New System.Windows.Forms.Label()
-        Me.Label20 = New System.Windows.Forms.Label()
+        Me.CashMachine1 = New System.Windows.Forms.Label()
+        Me.CashMachine2 = New System.Windows.Forms.Label()
+        Me.CashMachine3 = New System.Windows.Forms.Label()
+        Me.CashMachine4 = New System.Windows.Forms.Label()
+        Me.CashMachine5 = New System.Windows.Forms.Label()
+        Me.CashMachine6 = New System.Windows.Forms.Label()
+        Me.CashMachine7 = New System.Windows.Forms.Label()
+        Me.CashMachine8 = New System.Windows.Forms.Label()
+        Me.CashMachine9 = New System.Windows.Forms.Label()
+        Me.CashMachine10 = New System.Windows.Forms.Label()
+        Me.CashMachine11 = New System.Windows.Forms.Label()
+        Me.CashMachine12 = New System.Windows.Forms.Label()
+        Me.CashMachine13 = New System.Windows.Forms.Label()
+        Me.CashMachine14 = New System.Windows.Forms.Label()
+        Me.CashMachine15 = New System.Windows.Forms.Label()
+        Me.CashMachine16 = New System.Windows.Forms.Label()
+        Me.CashMachine17 = New System.Windows.Forms.Label()
+        Me.CashMachine18 = New System.Windows.Forms.Label()
+        Me.CashMachine19 = New System.Windows.Forms.Label()
+        Me.CashMachine20 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
-        'Label1
+        'CashMachine1
         '
-        Me.Label1.AutoSize = True
-        Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.Location = New System.Drawing.Point(0, 20)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(86, 29)
-        Me.Label1.TabIndex = 0
-        Me.Label1.Text = "Label1"
+        Me.CashMachine1.AutoSize = True
+        Me.CashMachine1.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine1.Location = New System.Drawing.Point(0, 20)
+        Me.CashMachine1.Name = "CashMachine1"
+        Me.CashMachine1.Size = New System.Drawing.Size(86, 29)
+        Me.CashMachine1.TabIndex = 0
+        Me.CashMachine1.Text = "Label1"
         '
-        'Label2
+        'CashMachine2
         '
-        Me.Label2.AutoSize = True
-        Me.Label2.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.Location = New System.Drawing.Point(0, 49)
-        Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(86, 29)
-        Me.Label2.TabIndex = 1
-        Me.Label2.Text = "Label2"
+        Me.CashMachine2.AutoSize = True
+        Me.CashMachine2.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine2.Location = New System.Drawing.Point(0, 49)
+        Me.CashMachine2.Name = "CashMachine2"
+        Me.CashMachine2.Size = New System.Drawing.Size(86, 29)
+        Me.CashMachine2.TabIndex = 1
+        Me.CashMachine2.Text = "Label2"
         '
-        'Label3
+        'CashMachine3
         '
-        Me.Label3.AutoSize = True
-        Me.Label3.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label3.Location = New System.Drawing.Point(0, 78)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(86, 29)
-        Me.Label3.TabIndex = 2
-        Me.Label3.Text = "Label3"
+        Me.CashMachine3.AutoSize = True
+        Me.CashMachine3.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine3.Location = New System.Drawing.Point(0, 78)
+        Me.CashMachine3.Name = "CashMachine3"
+        Me.CashMachine3.Size = New System.Drawing.Size(86, 29)
+        Me.CashMachine3.TabIndex = 2
+        Me.CashMachine3.Text = "Label3"
         '
-        'Label4
+        'CashMachine4
         '
-        Me.Label4.AutoSize = True
-        Me.Label4.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label4.Location = New System.Drawing.Point(0, 107)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(86, 29)
-        Me.Label4.TabIndex = 3
-        Me.Label4.Text = "Label4"
+        Me.CashMachine4.AutoSize = True
+        Me.CashMachine4.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine4.Location = New System.Drawing.Point(0, 107)
+        Me.CashMachine4.Name = "CashMachine4"
+        Me.CashMachine4.Size = New System.Drawing.Size(86, 29)
+        Me.CashMachine4.TabIndex = 3
+        Me.CashMachine4.Text = "Label4"
         '
-        'Label5
+        'CashMachine5
         '
-        Me.Label5.AutoSize = True
-        Me.Label5.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label5.Location = New System.Drawing.Point(0, 136)
-        Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(86, 29)
-        Me.Label5.TabIndex = 4
-        Me.Label5.Text = "Label5"
+        Me.CashMachine5.AutoSize = True
+        Me.CashMachine5.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine5.Location = New System.Drawing.Point(0, 136)
+        Me.CashMachine5.Name = "CashMachine5"
+        Me.CashMachine5.Size = New System.Drawing.Size(86, 29)
+        Me.CashMachine5.TabIndex = 4
+        Me.CashMachine5.Text = "Label5"
         '
-        'Label6
+        'CashMachine6
         '
-        Me.Label6.AutoSize = True
-        Me.Label6.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label6.Location = New System.Drawing.Point(0, 165)
-        Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(86, 29)
-        Me.Label6.TabIndex = 5
-        Me.Label6.Text = "Label6"
+        Me.CashMachine6.AutoSize = True
+        Me.CashMachine6.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine6.Location = New System.Drawing.Point(0, 165)
+        Me.CashMachine6.Name = "CashMachine6"
+        Me.CashMachine6.Size = New System.Drawing.Size(86, 29)
+        Me.CashMachine6.TabIndex = 5
+        Me.CashMachine6.Text = "Label6"
         '
-        'Label7
+        'CashMachine7
         '
-        Me.Label7.AutoSize = True
-        Me.Label7.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label7.Location = New System.Drawing.Point(0, 194)
-        Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(86, 29)
-        Me.Label7.TabIndex = 6
-        Me.Label7.Text = "Label7"
+        Me.CashMachine7.AutoSize = True
+        Me.CashMachine7.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine7.Location = New System.Drawing.Point(0, 194)
+        Me.CashMachine7.Name = "CashMachine7"
+        Me.CashMachine7.Size = New System.Drawing.Size(86, 29)
+        Me.CashMachine7.TabIndex = 6
+        Me.CashMachine7.Text = "Label7"
         '
-        'Label8
+        'CashMachine8
         '
-        Me.Label8.AutoSize = True
-        Me.Label8.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label8.Location = New System.Drawing.Point(0, 223)
-        Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(86, 29)
-        Me.Label8.TabIndex = 7
-        Me.Label8.Text = "Label8"
+        Me.CashMachine8.AutoSize = True
+        Me.CashMachine8.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine8.Location = New System.Drawing.Point(0, 223)
+        Me.CashMachine8.Name = "CashMachine8"
+        Me.CashMachine8.Size = New System.Drawing.Size(86, 29)
+        Me.CashMachine8.TabIndex = 7
+        Me.CashMachine8.Text = "Label8"
         '
-        'Label9
+        'CashMachine9
         '
-        Me.Label9.AutoSize = True
-        Me.Label9.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label9.Location = New System.Drawing.Point(0, 252)
-        Me.Label9.Name = "Label9"
-        Me.Label9.Size = New System.Drawing.Size(86, 29)
-        Me.Label9.TabIndex = 8
-        Me.Label9.Text = "Label9"
+        Me.CashMachine9.AutoSize = True
+        Me.CashMachine9.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine9.Location = New System.Drawing.Point(0, 252)
+        Me.CashMachine9.Name = "CashMachine9"
+        Me.CashMachine9.Size = New System.Drawing.Size(86, 29)
+        Me.CashMachine9.TabIndex = 8
+        Me.CashMachine9.Text = "Label9"
         '
-        'Label10
+        'CashMachine10
         '
-        Me.Label10.AutoSize = True
-        Me.Label10.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label10.Location = New System.Drawing.Point(0, 281)
-        Me.Label10.Name = "Label10"
-        Me.Label10.Size = New System.Drawing.Size(99, 29)
-        Me.Label10.TabIndex = 9
-        Me.Label10.Text = "Label10"
+        Me.CashMachine10.AutoSize = True
+        Me.CashMachine10.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine10.Location = New System.Drawing.Point(0, 281)
+        Me.CashMachine10.Name = "CashMachine10"
+        Me.CashMachine10.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine10.TabIndex = 9
+        Me.CashMachine10.Text = "Label10"
         '
-        'Label11
+        'CashMachine11
         '
-        Me.Label11.AutoSize = True
-        Me.Label11.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label11.Location = New System.Drawing.Point(0, 310)
-        Me.Label11.Name = "Label11"
-        Me.Label11.Size = New System.Drawing.Size(99, 29)
-        Me.Label11.TabIndex = 19
-        Me.Label11.Text = "Label11"
+        Me.CashMachine11.AutoSize = True
+        Me.CashMachine11.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine11.Location = New System.Drawing.Point(0, 310)
+        Me.CashMachine11.Name = "CashMachine11"
+        Me.CashMachine11.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine11.TabIndex = 19
+        Me.CashMachine11.Text = "Label11"
         '
-        'Label12
+        'CashMachine12
         '
-        Me.Label12.AutoSize = True
-        Me.Label12.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label12.Location = New System.Drawing.Point(0, 339)
-        Me.Label12.Name = "Label12"
-        Me.Label12.Size = New System.Drawing.Size(99, 29)
-        Me.Label12.TabIndex = 18
-        Me.Label12.Text = "Label12"
+        Me.CashMachine12.AutoSize = True
+        Me.CashMachine12.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine12.Location = New System.Drawing.Point(0, 339)
+        Me.CashMachine12.Name = "CashMachine12"
+        Me.CashMachine12.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine12.TabIndex = 18
+        Me.CashMachine12.Text = "Label12"
         '
-        'Label13
+        'CashMachine13
         '
-        Me.Label13.AutoSize = True
-        Me.Label13.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label13.Location = New System.Drawing.Point(0, 368)
-        Me.Label13.Name = "Label13"
-        Me.Label13.Size = New System.Drawing.Size(99, 29)
-        Me.Label13.TabIndex = 17
-        Me.Label13.Text = "Label13"
+        Me.CashMachine13.AutoSize = True
+        Me.CashMachine13.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine13.Location = New System.Drawing.Point(0, 368)
+        Me.CashMachine13.Name = "CashMachine13"
+        Me.CashMachine13.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine13.TabIndex = 17
+        Me.CashMachine13.Text = "Label13"
         '
-        'Label14
+        'CashMachine14
         '
-        Me.Label14.AutoSize = True
-        Me.Label14.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label14.Location = New System.Drawing.Point(0, 397)
-        Me.Label14.Name = "Label14"
-        Me.Label14.Size = New System.Drawing.Size(99, 29)
-        Me.Label14.TabIndex = 16
-        Me.Label14.Text = "Label14"
+        Me.CashMachine14.AutoSize = True
+        Me.CashMachine14.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine14.Location = New System.Drawing.Point(0, 397)
+        Me.CashMachine14.Name = "CashMachine14"
+        Me.CashMachine14.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine14.TabIndex = 16
+        Me.CashMachine14.Text = "Label14"
         '
-        'Label15
+        'CashMachine15
         '
-        Me.Label15.AutoSize = True
-        Me.Label15.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label15.Location = New System.Drawing.Point(0, 426)
-        Me.Label15.Name = "Label15"
-        Me.Label15.Size = New System.Drawing.Size(99, 29)
-        Me.Label15.TabIndex = 15
-        Me.Label15.Text = "Label15"
+        Me.CashMachine15.AutoSize = True
+        Me.CashMachine15.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine15.Location = New System.Drawing.Point(0, 426)
+        Me.CashMachine15.Name = "CashMachine15"
+        Me.CashMachine15.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine15.TabIndex = 15
+        Me.CashMachine15.Text = "Label15"
         '
-        'Label16
+        'CashMachine16
         '
-        Me.Label16.AutoSize = True
-        Me.Label16.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label16.Location = New System.Drawing.Point(0, 455)
-        Me.Label16.Name = "Label16"
-        Me.Label16.Size = New System.Drawing.Size(99, 29)
-        Me.Label16.TabIndex = 14
-        Me.Label16.Text = "Label16"
+        Me.CashMachine16.AutoSize = True
+        Me.CashMachine16.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine16.Location = New System.Drawing.Point(0, 455)
+        Me.CashMachine16.Name = "CashMachine16"
+        Me.CashMachine16.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine16.TabIndex = 14
+        Me.CashMachine16.Text = "Label16"
         '
-        'Label17
+        'CashMachine17
         '
-        Me.Label17.AutoSize = True
-        Me.Label17.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label17.Location = New System.Drawing.Point(0, 484)
-        Me.Label17.Name = "Label17"
-        Me.Label17.Size = New System.Drawing.Size(99, 29)
-        Me.Label17.TabIndex = 13
-        Me.Label17.Text = "Label17"
+        Me.CashMachine17.AutoSize = True
+        Me.CashMachine17.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine17.Location = New System.Drawing.Point(0, 484)
+        Me.CashMachine17.Name = "CashMachine17"
+        Me.CashMachine17.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine17.TabIndex = 13
+        Me.CashMachine17.Text = "Label17"
         '
-        'Label18
+        'CashMachine18
         '
-        Me.Label18.AutoSize = True
-        Me.Label18.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label18.Location = New System.Drawing.Point(0, 513)
-        Me.Label18.Name = "Label18"
-        Me.Label18.Size = New System.Drawing.Size(99, 29)
-        Me.Label18.TabIndex = 12
-        Me.Label18.Text = "Label18"
+        Me.CashMachine18.AutoSize = True
+        Me.CashMachine18.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine18.Location = New System.Drawing.Point(0, 513)
+        Me.CashMachine18.Name = "CashMachine18"
+        Me.CashMachine18.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine18.TabIndex = 12
+        Me.CashMachine18.Text = "Label18"
         '
-        'Label19
+        'CashMachine19
         '
-        Me.Label19.AutoSize = True
-        Me.Label19.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label19.Location = New System.Drawing.Point(0, 542)
-        Me.Label19.Name = "Label19"
-        Me.Label19.Size = New System.Drawing.Size(99, 29)
-        Me.Label19.TabIndex = 11
-        Me.Label19.Text = "Label19"
+        Me.CashMachine19.AutoSize = True
+        Me.CashMachine19.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine19.Location = New System.Drawing.Point(0, 542)
+        Me.CashMachine19.Name = "CashMachine19"
+        Me.CashMachine19.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine19.TabIndex = 11
+        Me.CashMachine19.Text = "Label19"
         '
-        'Label20
+        'CashMachine20
         '
-        Me.Label20.AutoSize = True
-        Me.Label20.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label20.Location = New System.Drawing.Point(0, 571)
-        Me.Label20.Name = "Label20"
-        Me.Label20.Size = New System.Drawing.Size(99, 29)
-        Me.Label20.TabIndex = 10
-        Me.Label20.Text = "Label20"
+        Me.CashMachine20.AutoSize = True
+        Me.CashMachine20.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CashMachine20.Location = New System.Drawing.Point(0, 571)
+        Me.CashMachine20.Name = "CashMachine20"
+        Me.CashMachine20.Size = New System.Drawing.Size(99, 29)
+        Me.CashMachine20.TabIndex = 10
+        Me.CashMachine20.Text = "Label20"
         '
         'CashMachinePlayer
         '
@@ -250,26 +250,26 @@ Partial Class CashMachinePlayer
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(284, 681)
         Me.ControlBox = False
-        Me.Controls.Add(Me.Label11)
-        Me.Controls.Add(Me.Label12)
-        Me.Controls.Add(Me.Label13)
-        Me.Controls.Add(Me.Label14)
-        Me.Controls.Add(Me.Label15)
-        Me.Controls.Add(Me.Label16)
-        Me.Controls.Add(Me.Label17)
-        Me.Controls.Add(Me.Label18)
-        Me.Controls.Add(Me.Label19)
-        Me.Controls.Add(Me.Label20)
-        Me.Controls.Add(Me.Label10)
-        Me.Controls.Add(Me.Label9)
-        Me.Controls.Add(Me.Label8)
-        Me.Controls.Add(Me.Label7)
-        Me.Controls.Add(Me.Label6)
-        Me.Controls.Add(Me.Label5)
-        Me.Controls.Add(Me.Label4)
-        Me.Controls.Add(Me.Label3)
-        Me.Controls.Add(Me.Label2)
-        Me.Controls.Add(Me.Label1)
+        Me.Controls.Add(Me.CashMachine11)
+        Me.Controls.Add(Me.CashMachine12)
+        Me.Controls.Add(Me.CashMachine13)
+        Me.Controls.Add(Me.CashMachine14)
+        Me.Controls.Add(Me.CashMachine15)
+        Me.Controls.Add(Me.CashMachine16)
+        Me.Controls.Add(Me.CashMachine17)
+        Me.Controls.Add(Me.CashMachine18)
+        Me.Controls.Add(Me.CashMachine19)
+        Me.Controls.Add(Me.CashMachine20)
+        Me.Controls.Add(Me.CashMachine10)
+        Me.Controls.Add(Me.CashMachine9)
+        Me.Controls.Add(Me.CashMachine8)
+        Me.Controls.Add(Me.CashMachine7)
+        Me.Controls.Add(Me.CashMachine6)
+        Me.Controls.Add(Me.CashMachine5)
+        Me.Controls.Add(Me.CashMachine4)
+        Me.Controls.Add(Me.CashMachine3)
+        Me.Controls.Add(Me.CashMachine2)
+        Me.Controls.Add(Me.CashMachine1)
         Me.Name = "CashMachinePlayer"
         Me.Text = "Cash Machine Player"
         Me.ResumeLayout(False)
@@ -277,24 +277,24 @@ Partial Class CashMachinePlayer
 
     End Sub
 
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Label5 As Label
-    Friend WithEvents Label6 As Label
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Label8 As Label
-    Friend WithEvents Label9 As Label
-    Friend WithEvents Label10 As Label
-    Friend WithEvents Label11 As Label
-    Friend WithEvents Label12 As Label
-    Friend WithEvents Label13 As Label
-    Friend WithEvents Label14 As Label
-    Friend WithEvents Label15 As Label
-    Friend WithEvents Label16 As Label
-    Friend WithEvents Label17 As Label
-    Friend WithEvents Label18 As Label
-    Friend WithEvents Label19 As Label
-    Friend WithEvents Label20 As Label
+    Friend WithEvents CashMachine1 As Label
+    Friend WithEvents CashMachine2 As Label
+    Friend WithEvents CashMachine3 As Label
+    Friend WithEvents CashMachine4 As Label
+    Friend WithEvents CashMachine5 As Label
+    Friend WithEvents CashMachine6 As Label
+    Friend WithEvents CashMachine7 As Label
+    Friend WithEvents CashMachine8 As Label
+    Friend WithEvents CashMachine9 As Label
+    Friend WithEvents CashMachine10 As Label
+    Friend WithEvents CashMachine11 As Label
+    Friend WithEvents CashMachine12 As Label
+    Friend WithEvents CashMachine13 As Label
+    Friend WithEvents CashMachine14 As Label
+    Friend WithEvents CashMachine15 As Label
+    Friend WithEvents CashMachine16 As Label
+    Friend WithEvents CashMachine17 As Label
+    Friend WithEvents CashMachine18 As Label
+    Friend WithEvents CashMachine19 As Label
+    Friend WithEvents CashMachine20 As Label
 End Class

@@ -6,7 +6,8 @@
 
     Private Sub MoneyScore_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         'transfer target amount from cash card selection
-        'targetamount=cashcardselection.targetamount
+        TargetAmount = CashCardSelection.targetamount
+        Target.Text = CStr(TargetAmount) + ",000"
 
         'open up the cash Machines
         CashMachinePlayer.Show()
