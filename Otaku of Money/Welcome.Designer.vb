@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class Welcome
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,7 +20,7 @@ Partial Class Welcome
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
     'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Me.TopMenu = New System.Windows.Forms.MenuStrip()
         Me.FileToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
@@ -30,6 +30,7 @@ Partial Class Welcome
         Me.OpeningScreen = New System.Windows.Forms.Button()
         Me.ExitButton = New System.Windows.Forms.Button()
         Me.CashMachine = New System.Windows.Forms.OpenFileDialog()
+        Me.Money = New System.Windows.Forms.OpenFileDialog()
         Me.TopMenu.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -92,6 +93,11 @@ Partial Class Welcome
         Me.CashMachine.FileName = "Cash Machines"
         Me.CashMachine.Title = "Cash Machine Names"
         '
+        'Money
+        '
+        Me.Money.FileName = "Cash Machines 1"
+        Me.Money.Title = "Cash Machine Amounts"
+        '
         'Welcome
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -118,4 +124,5 @@ Partial Class Welcome
     Friend WithEvents LoadToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents CashMachine As OpenFileDialog
+    Friend WithEvents Money As OpenFileDialog
 End Class

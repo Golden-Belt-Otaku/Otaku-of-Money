@@ -27,6 +27,17 @@
         CashMachines.cashmachinename = IO.File.ReadAllLines(CashMachine.FileName)
         CashMachinePlayer.cashmachinename = IO.File.ReadAllLines(CashMachine.FileName)
 
+        'open cash machine amount 1
+        Money.ShowDialog()
+    End Sub
+
+    Private Sub Money_FileOk(sender As Object, e As System.ComponentModel.CancelEventArgs) Handles Money.FileOk
+        'open the file
+        Money.OpenFile()
+
+        'read the amounts of the file name
+        CashMachines.cashmachineamounts = IO.File.ReadAllLines(Money.FileName)
+
         'open the opening screen
         OpeningScreen.Show()
 
