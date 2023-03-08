@@ -23,25 +23,48 @@
                     'transfer Banked Amount to Game Board
                     Select Case MoneyScore.CashMachineCount
                         Case 1
+                            MoneyScore.CashMachinesAmounts(0) = 0
 
+                            MoneyScore.Money1.Text = CStr(MoneyScore.CashMachinesAmounts(0))
                         Case 2
+                            MoneyScore.CashMachinesAmounts(1) = 0
 
+                            MoneyScore.Money2.Text = CStr(MoneyScore.CashMachinesAmounts(1))
                         Case 3
+                            MoneyScore.CashMachinesAmounts(2) = 0
 
+                            MoneyScore.Money3.Text = CStr(MoneyScore.CashMachinesAmounts(2))
                         Case 4
+                            MoneyScore.CashMachinesAmounts(3) = 0
 
+                            MoneyScore.Money4.Text = CStr(MoneyScore.CashMachinesAmounts(3))
                         Case 5
+                            MoneyScore.CashMachinesAmounts(4) = 0
 
+                            MoneyScore.Money5.Text = CStr(MoneyScore.CashMachinesAmounts(4))
                         Case 6
+                            MoneyScore.CashMachinesAmounts(5) = 0
 
+                            MoneyScore.Money6.Text = CStr(MoneyScore.CashMachinesAmounts(5))
                         Case 7
+                            MoneyScore.CashMachinesAmounts(6) = 0
 
+                            MoneyScore.Money7.Text = CStr(MoneyScore.CashMachinesAmounts(6))
                         Case 8
+                            MoneyScore.CashMachinesAmounts(7) = 0
 
+                            MoneyScore.Money8.Text = CStr(MoneyScore.CashMachinesAmounts(7))
                         Case 9
+                            MoneyScore.CashMachinesAmounts(8) = 0
 
+                            MoneyScore.Money9.Text = CStr(MoneyScore.CashMachinesAmounts(8))
                         Case 10
+                            MoneyScore.CashMachinesAmounts(9) = 0
 
+                            MoneyScore.Money10.Text = CStr(MoneyScore.CashMachinesAmounts(9))
+
+                            'perform end game
+                            MoneyScore.GameEnd()
                     End Select
 
                     'close the window

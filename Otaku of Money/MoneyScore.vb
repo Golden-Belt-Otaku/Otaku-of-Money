@@ -34,7 +34,7 @@
     End Sub
 
     Friend Sub GameEnd()
-        If CashMachinesAmounts.Sum() > TargetAmount Then
+        If CashMachinesAmounts.Sum() >= TargetAmount Then
             'perform win
             Victory()
         Else
