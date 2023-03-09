@@ -76,18 +76,6 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="CashAmount.Designer.vb">
-      <DependentUpon>CashAmount.vb</DependentUpon>
-    </Compile>
-    <Compile Include="CashAmount.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="CashAmountPlayer.Designer.vb">
-      <DependentUpon>CashAmountPlayer.vb</DependentUpon>
-    </Compile>
-    <Compile Include="CashAmountPlayer.vb">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="CashMachinePlayer.Designer.vb">
       <DependentUpon>CashMachinePlayer.vb</DependentUpon>
     </Compile>
@@ -275,12 +263,6 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="CashAmount.resx">
-      <DependentUpon>CashAmount.vb</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="CashAmountPlayer.resx">
-      <DependentUpon>CashAmountPlayer.vb</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="CashMachinePlayer.resx">
       <DependentUpon>CashMachinePlayer.vb</DependentUpon>
     </EmbeddedResource>

@@ -15,10 +15,6 @@
         GameViewingScreen.Choice2.Visible = False
         GameViewingScreen.Choice3.Visible = False
 
-        'show the cash amount player
-        CashAmountPlayer.Show()
-        CashAmount.Show()
-
         'show cash machine button
         NextScreenButton.Visible = True
     End Sub
@@ -37,10 +33,6 @@
         GameViewingScreen.Choice2.Visible = False
         GameViewingScreen.Choice3.Visible = False
 
-        'show the cash amount player
-        CashAmountPlayer.Show()
-        CashAmount.Show()
-
         'show cash machine button
         NextScreenButton.Visible = True
     End Sub
@@ -58,10 +50,6 @@
         GameViewingScreen.Choice1.Visible = False
         GameViewingScreen.Choice2.Visible = False
         GameViewingScreen.Choice3.Visible = False
-
-        'show the cash amount player
-        CashAmountPlayer.Show()
-        CashAmount.Show()
 
         'show cash machine button
         NextScreenButton.Visible = True

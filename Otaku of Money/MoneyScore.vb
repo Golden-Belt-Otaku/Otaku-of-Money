@@ -113,8 +113,6 @@
         'closed the cash machines
         CashMachinePlayer.Close()
         CashMachines.Close()
-        CashAmountPlayer.Close()
-        CashAmount.Close()
 
         'hide the play on and walk away
         PlayOn.Visible = False

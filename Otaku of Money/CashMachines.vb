@@ -90,6 +90,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 1
+        CashMachine1.Visible = False
+        CashMachinePlayer.CashMachine1.Visible = False
     End Sub
 
     Private Sub CashMachine2_Click(sender As Object, e As EventArgs) Handles CashMachine2.Click
@@ -156,6 +160,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 2
+        CashMachine2.Visible = False
+        CashMachinePlayer.CashMachine2.Visible = False
     End Sub
 
     Private Sub CashMachine3_Click(sender As Object, e As EventArgs) Handles CashMachine3.Click
@@ -222,6 +230,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 3
+        CashMachine3.Visible = False
+        CashMachinePlayer.CashMachine3.Visible = False
     End Sub
 
     Private Sub CashMachine4_Click(sender As Object, e As EventArgs) Handles CashMachine4.Click
@@ -288,6 +300,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 4
+        CashMachine4.Visible = False
+        CashMachinePlayer.CashMachine4.Visible = False
     End Sub
 
     Private Sub CashMachine5_Click(sender As Object, e As EventArgs) Handles CashMachine5.Click
@@ -354,6 +370,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 5
+        CashMachine5.Visible = False
+        CashMachinePlayer.CashMachine5.Visible = False
     End Sub
 
     Private Sub CashMachine6_Click(sender As Object, e As EventArgs) Handles CashMachine6.Click
@@ -420,6 +440,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 6
+        CashMachine6.Visible = False
+        CashMachinePlayer.CashMachine6.Visible = False
     End Sub
 
     Private Sub CashMachine7_Click(sender As Object, e As EventArgs) Handles CashMachine7.Click
@@ -486,6 +510,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 7
+        CashMachine7.Visible = False
+        CashMachinePlayer.CashMachine7.Visible = False
     End Sub
 
     Private Sub CashMachine8_Click(sender As Object, e As EventArgs) Handles CashMachine8.Click
@@ -552,6 +580,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 8
+        CashMachine8.Visible = False
+        CashMachinePlayer.CashMachine8.Visible = False
     End Sub
 
     Private Sub CashMachine9_Click(sender As Object, e As EventArgs) Handles CashMachine9.Click
@@ -618,6 +650,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 9
+        CashMachine9.Visible = False
+        CashMachinePlayer.CashMachine9.Visible = False
     End Sub
 
     Private Sub CashMachine10_Click(sender As Object, e As EventArgs) Handles CashMachine10.Click
@@ -684,6 +720,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 10
+        CashMachine10.Visible = False
+        CashMachinePlayer.CashMachine10.Visible = False
     End Sub
 
     Private Sub CashMachine11_Click(sender As Object, e As EventArgs) Handles CashMachine11.Click
@@ -750,6 +790,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 11
+        CashMachine11.Visible = False
+        CashMachinePlayer.CashMachine11.Visible = False
     End Sub
 
     Private Sub CashMachine12_Click(sender As Object, e As EventArgs) Handles CashMachine12.Click
@@ -816,6 +860,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 12
+        CashMachine12.Visible = False
+        CashMachinePlayer.CashMachine12.Visible = False
     End Sub
 
     Private Sub CashMachine13_Click(sender As Object, e As EventArgs) Handles CashMachine13.Click
@@ -882,6 +930,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 13
+        CashMachine13.Visible = False
+        CashMachinePlayer.CashMachine13.Visible = False
     End Sub
 
     Private Sub CashMachine14_Click(sender As Object, e As EventArgs) Handles CashMachine14.Click
@@ -948,6 +1000,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 14
+        CashMachine14.Visible = False
+        CashMachinePlayer.CashMachine14.Visible = False
     End Sub
 
     Private Sub CashMachine15_Click(sender As Object, e As EventArgs) Handles CashMachine15.Click
@@ -1014,6 +1070,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 15
+        CashMachine15.Visible = False
+        CashMachinePlayer.CashMachine15.Visible = False
     End Sub
 
     Private Sub CashMachine16_Click(sender As Object, e As EventArgs) Handles CashMachine16.Click
@@ -1080,6 +1140,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 16
+        CashMachine16.Visible = False
+        CashMachinePlayer.CashMachine16.Visible = False
     End Sub
 
     Private Sub CashMachine17_Click(sender As Object, e As EventArgs) Handles CashMachine17.Click
@@ -1146,6 +1210,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 17
+        CashMachine17.Visible = False
+        CashMachinePlayer.CashMachine17.Visible = False
     End Sub
 
     Private Sub CashMachine18_Click(sender As Object, e As EventArgs) Handles CashMachine18.Click
@@ -1212,6 +1280,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 18
+        CashMachine18.Visible = False
+        CashMachinePlayer.CashMachine18.Visible = False
     End Sub
 
     Private Sub CashMachine19_Click(sender As Object, e As EventArgs) Handles CashMachine19.Click
@@ -1278,6 +1350,10 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 19
+        CashMachine19.Visible = False
+        CashMachinePlayer.CashMachine19.Visible = False
     End Sub
 
     Private Sub CashMachine20_Click(sender As Object, e As EventArgs) Handles CashMachine20.Click
@@ -1344,5 +1420,9 @@
                 'open twenty thousand
                 TwentyThousand.Show()
         End Select
+
+        'hide Cash Machine 20
+        CashMachine20.Visible = False
+        CashMachinePlayer.CashMachine20.Visible = False
     End Sub
 End Class
