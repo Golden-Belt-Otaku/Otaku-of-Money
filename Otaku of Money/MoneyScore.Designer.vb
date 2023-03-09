@@ -39,12 +39,17 @@ Partial Class MoneyScore
         Me.Banked = New System.Windows.Forms.Label()
         Me.Needed = New System.Windows.Forms.Label()
         Me.Avgerage = New System.Windows.Forms.Label()
-        Me.Button1 = New System.Windows.Forms.Button()
-        Me.Button2 = New System.Windows.Forms.Button()
+        Me.Yes = New System.Windows.Forms.Button()
+        Me.No = New System.Windows.Forms.Button()
         Me.TargetYen = New System.Windows.Forms.Label()
         Me.BankedCurrentcy = New System.Windows.Forms.Label()
         Me.NeededYen = New System.Windows.Forms.Label()
         Me.AverageYen = New System.Windows.Forms.Label()
+        Me.PlayOn = New System.Windows.Forms.Button()
+        Me.WalkAway = New System.Windows.Forms.Button()
+        Me.EnterHostButton = New System.Windows.Forms.Button()
+        Me.PrizeDollar = New System.Windows.Forms.Label()
+        Me.Prize = New System.Windows.Forms.Label()
         Me.TopMenu.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -210,23 +215,23 @@ Partial Class MoneyScore
         Me.Avgerage.TabIndex = 18
         Me.Avgerage.Text = "0"
         '
-        'Button1
+        'Yes
         '
-        Me.Button1.Location = New System.Drawing.Point(75, 466)
-        Me.Button1.Name = "Button1"
-        Me.Button1.Size = New System.Drawing.Size(225, 23)
-        Me.Button1.TabIndex = 19
-        Me.Button1.Text = "Button1"
-        Me.Button1.UseVisualStyleBackColor = True
+        Me.Yes.Location = New System.Drawing.Point(75, 466)
+        Me.Yes.Name = "Yes"
+        Me.Yes.Size = New System.Drawing.Size(225, 23)
+        Me.Yes.TabIndex = 19
+        Me.Yes.Text = "Yes"
+        Me.Yes.UseVisualStyleBackColor = True
         '
-        'Button2
+        'No
         '
-        Me.Button2.Location = New System.Drawing.Point(371, 466)
-        Me.Button2.Name = "Button2"
-        Me.Button2.Size = New System.Drawing.Size(225, 23)
-        Me.Button2.TabIndex = 20
-        Me.Button2.Text = "Button2"
-        Me.Button2.UseVisualStyleBackColor = True
+        Me.No.Location = New System.Drawing.Point(371, 466)
+        Me.No.Name = "No"
+        Me.No.Size = New System.Drawing.Size(225, 23)
+        Me.No.TabIndex = 20
+        Me.No.Text = "No"
+        Me.No.UseVisualStyleBackColor = True
         '
         'TargetYen
         '
@@ -268,17 +273,67 @@ Partial Class MoneyScore
         Me.AverageYen.TabIndex = 24
         Me.AverageYen.Text = "¥"
         '
+        'PlayOn
+        '
+        Me.PlayOn.Location = New System.Drawing.Point(75, 466)
+        Me.PlayOn.Name = "PlayOn"
+        Me.PlayOn.Size = New System.Drawing.Size(225, 23)
+        Me.PlayOn.TabIndex = 26
+        Me.PlayOn.Text = "Go On"
+        Me.PlayOn.UseVisualStyleBackColor = True
+        Me.PlayOn.Visible = False
+        '
+        'WalkAway
+        '
+        Me.WalkAway.Location = New System.Drawing.Point(371, 466)
+        Me.WalkAway.Name = "WalkAway"
+        Me.WalkAway.Size = New System.Drawing.Size(225, 23)
+        Me.WalkAway.TabIndex = 25
+        Me.WalkAway.Text = "Quit"
+        Me.WalkAway.UseVisualStyleBackColor = True
+        Me.WalkAway.Visible = False
+        '
+        'EnterHostButton
+        '
+        Me.EnterHostButton.Location = New System.Drawing.Point(232, 502)
+        Me.EnterHostButton.Name = "EnterHostButton"
+        Me.EnterHostButton.Size = New System.Drawing.Size(225, 23)
+        Me.EnterHostButton.TabIndex = 28
+        Me.EnterHostButton.Text = "Back to Enter Host"
+        Me.EnterHostButton.UseVisualStyleBackColor = True
+        '
+        'PrizeDollar
+        '
+        Me.PrizeDollar.AutoSize = True
+        Me.PrizeDollar.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.PrizeDollar.Location = New System.Drawing.Point(227, 40)
+        Me.PrizeDollar.Name = "PrizeDollar"
+        Me.PrizeDollar.Size = New System.Drawing.Size(26, 29)
+        Me.PrizeDollar.TabIndex = 30
+        Me.PrizeDollar.Text = "$"
+        '
+        'Prize
+        '
+        Me.Prize.AutoSize = True
+        Me.Prize.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Prize.Location = New System.Drawing.Point(259, 40)
+        Me.Prize.Name = "Prize"
+        Me.Prize.Size = New System.Drawing.Size(26, 29)
+        Me.Prize.TabIndex = 29
+        Me.Prize.Text = "0"
+        '
         'MoneyScore
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(704, 537)
+        Me.Controls.Add(Me.PrizeDollar)
+        Me.Controls.Add(Me.Prize)
+        Me.Controls.Add(Me.EnterHostButton)
         Me.Controls.Add(Me.AverageYen)
         Me.Controls.Add(Me.NeededYen)
         Me.Controls.Add(Me.BankedCurrentcy)
         Me.Controls.Add(Me.TargetYen)
-        Me.Controls.Add(Me.Button2)
-        Me.Controls.Add(Me.Button1)
         Me.Controls.Add(Me.Avgerage)
         Me.Controls.Add(Me.Needed)
         Me.Controls.Add(Me.Banked)
@@ -294,6 +349,10 @@ Partial Class MoneyScore
         Me.Controls.Add(Me.Money5)
         Me.Controls.Add(Me.Money1)
         Me.Controls.Add(Me.TopMenu)
+        Me.Controls.Add(Me.WalkAway)
+        Me.Controls.Add(Me.PlayOn)
+        Me.Controls.Add(Me.Yes)
+        Me.Controls.Add(Me.No)
         Me.Name = "MoneyScore"
         Me.Text = "Game1MoneyScore"
         Me.TopMenu.ResumeLayout(False)
@@ -320,10 +379,15 @@ Partial Class MoneyScore
     Friend WithEvents Banked As Label
     Friend WithEvents Needed As Label
     Friend WithEvents Avgerage As Label
-    Friend WithEvents Button1 As Button
-    Friend WithEvents Button2 As Button
+    Friend WithEvents Yes As Button
+    Friend WithEvents No As Button
     Friend WithEvents TargetYen As Label
     Friend WithEvents BankedCurrentcy As Label
     Friend WithEvents NeededYen As Label
     Friend WithEvents AverageYen As Label
+    Friend WithEvents PlayOn As Button
+    Friend WithEvents WalkAway As Button
+    Friend WithEvents EnterHostButton As Button
+    Friend WithEvents PrizeDollar As Label
+    Friend WithEvents Prize As Label
 End Class

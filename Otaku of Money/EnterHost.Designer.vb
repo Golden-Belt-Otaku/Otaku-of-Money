@@ -25,7 +25,7 @@ Partial Class EnterHost
         Me.TopMenu = New System.Windows.Forms.MenuStrip()
         Me.FileToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.Game1Start = New System.Windows.Forms.Button()
+        Me.GameStart = New System.Windows.Forms.Button()
         Me.EndShow = New System.Windows.Forms.Button()
         Me.TopMenu.SuspendLayout()
         Me.SuspendLayout()
@@ -52,15 +52,15 @@ Partial Class EnterHost
         Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(93, 22)
         Me.ExitToolStripMenuItem.Text = "Exit"
         '
-        'Game1Start
+        'GameStart
         '
-        Me.Game1Start.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Game1Start.Location = New System.Drawing.Point(870, 81)
-        Me.Game1Start.Name = "Game1Start"
-        Me.Game1Start.Size = New System.Drawing.Size(337, 242)
-        Me.Game1Start.TabIndex = 2
-        Me.Game1Start.Text = "Game Start"
-        Me.Game1Start.UseVisualStyleBackColor = True
+        Me.GameStart.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.GameStart.Location = New System.Drawing.Point(870, 81)
+        Me.GameStart.Name = "GameStart"
+        Me.GameStart.Size = New System.Drawing.Size(337, 242)
+        Me.GameStart.TabIndex = 2
+        Me.GameStart.Text = "Game Start"
+        Me.GameStart.UseVisualStyleBackColor = True
         '
         'EndShow
         '
@@ -78,7 +78,7 @@ Partial Class EnterHost
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1264, 681)
         Me.Controls.Add(Me.EndShow)
-        Me.Controls.Add(Me.Game1Start)
+        Me.Controls.Add(Me.GameStart)
         Me.Controls.Add(Me.TopMenu)
         Me.Name = "EnterHost"
         Me.Text = "Enter Host"
@@ -92,6 +92,6 @@ Partial Class EnterHost
     Friend WithEvents TopMenu As MenuStrip
     Friend WithEvents FileToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
-    Friend WithEvents Game1Start As Button
+    Friend WithEvents GameStart As Button
     Friend WithEvents EndShow As Button
 End Class

@@ -38,10 +38,7 @@
         'read the amounts of the file name
         CashMachines.cashmachineamounts = IO.File.ReadAllLines(Money.FileName)
 
-        'open the opening screen
-        OpeningScreen.Show()
-
-        'close the window
-        Close()
+        'open the enter host
+        EnterHost.Show()
     End Sub
 End Class

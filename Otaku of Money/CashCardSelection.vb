@@ -17,6 +17,7 @@
 
         'show the cash amount player
         CashAmountPlayer.Show()
+        CashAmount.Show()
 
         'show cash machine button
         NextScreenButton.Visible = True
@@ -38,6 +39,7 @@
 
         'show the cash amount player
         CashAmountPlayer.Show()
+        CashAmount.Show()
 
         'show cash machine button
         NextScreenButton.Visible = True
@@ -59,6 +61,7 @@
 
         'show the cash amount player
         CashAmountPlayer.Show()
+        CashAmount.Show()
 
         'show cash machine button
         NextScreenButton.Visible = True
