@@ -118,7 +118,7 @@
     End Sub
 
     Private Sub MoneyClock_Tick(sender As Object, e As EventArgs) Handles MoneyClock.Tick
-        If clock > TopMoneyAmount Then
+        If clock = TopMoneyAmount Then
             'stop the clock
             MoneyClock.Stop()
 

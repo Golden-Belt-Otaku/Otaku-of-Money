@@ -28,10 +28,18 @@
         remaining = TargetAmount - CashMachinesAmounts.Sum()
         Needed.Text = CStr(remaining) + ",000"
 
-        Dim averageAmount As Double
+        If remaining > 0 Then
+            Dim averageAmount As Double
 
-        averageAmount = remaining / (10 - CashMachineCount)
-        Avgerage.Text = CStr(averageAmount)
+            averageAmount = remaining / (10 - CashMachineCount)
+            Avgerage.Text = CStr(averageAmount)
+
+            If averageAmount > remaining Then
+                GameEnd()
+            End If
+        Else
+            GameEnd()
+        End If
     End Sub
 
     Friend Sub GameEnd()
@@ -59,6 +67,11 @@
     Private Sub EnterHostButton_Click(sender As Object, e As EventArgs) Handles EnterHostButton.Click
         'open EnterHost
         EnterHost.Show()
+
+        'close the Money and Machine windows
+        CashMachinePlayer.Close()
+        CashMachines.Close()
+        Close()
     End Sub
 
     Private Sub Yes_Click(sender As Object, e As EventArgs) Handles Yes.Click
