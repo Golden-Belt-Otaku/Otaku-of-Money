@@ -21,18 +21,49 @@
     Friend Sub SelectionEnd()
         'transfer to banked
         Banked.Text = CStr(CashMachinesAmounts.Sum()) + ",000"
+        GameViewingScreen.Banked.Text = Banked.Text
+
+        'show Money score info on player view
+        GameViewingScreen.Money1.Visible = True
+        GameViewingScreen.Money2.Visible = True
+        GameViewingScreen.Money3.Visible = True
+        GameViewingScreen.Money4.Visible = True
+        GameViewingScreen.Money5.Visible = True
+        GameViewingScreen.Money6.Visible = True
+        GameViewingScreen.Money7.Visible = True
+        GameViewingScreen.Money8.Visible = True
+        GameViewingScreen.Money9.Visible = True
+        GameViewingScreen.Money10.Visible = True
+        GameViewingScreen.TargetYen.Visible = True
+        GameViewingScreen.Target.Visible = True
+        GameViewingScreen.BankedCurrentcy.Visible = True
+        GameViewingScreen.Banked.Visible = True
+        GameViewingScreen.NeededYen.Visible = True
+        GameViewingScreen.Needed.Visible = True
+        GameViewingScreen.AverageYen.Visible = True
+        GameViewingScreen.Avgerage.Visible = True
+
+        'hide the Cash Machine
+        GameViewingScreen.CashMachineYen.Visible = False
+        GameViewingScreen.CashMachine.Visible = False
+
+        'hide banked amount
+        GameViewingScreen.BankedYen.Visible = False
+        GameViewingScreen.CashMachineBanked.Visible = False
 
         'dim remaining
         Dim remaining As Double
 
         remaining = TargetAmount - CashMachinesAmounts.Sum()
         Needed.Text = CStr(remaining) + ",000"
+        GameViewingScreen.Needed.Text = Needed.Text
 
         If remaining > 0 Then
             Dim averageAmount As Double
 
             averageAmount = remaining / (10 - CashMachineCount)
-            Avgerage.Text = CStr(averageAmount)
+            Avgerage.Text = CStr(Math.Round(averageAmount * 1000, 0))
+            GameViewingScreen.Avgerage.Text = Avgerage.Text
 
             If averageAmount > remaining Then
                 GameEnd()

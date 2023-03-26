@@ -65,42 +65,52 @@
                         MoneyScore.CashMachinesAmounts(0) = BankedAmount
 
                         MoneyScore.Money1.Text = Banked.Text
+                        GameViewingScreen.Money1.Text = Banked.Text
                     Case 2
                         MoneyScore.CashMachinesAmounts(1) = BankedAmount
 
                         MoneyScore.Money2.Text = Banked.Text
+                        GameViewingScreen.Money2.Text = Banked.Text
                     Case 3
                         MoneyScore.CashMachinesAmounts(2) = BankedAmount
 
                         MoneyScore.Money3.Text = Banked.Text
+                        GameViewingScreen.Money3.Text = Banked.Text
                     Case 4
                         MoneyScore.CashMachinesAmounts(3) = BankedAmount
 
                         MoneyScore.Money4.Text = Banked.Text
+                        GameViewingScreen.Money4.Text = Banked.Text
                     Case 5
                         MoneyScore.CashMachinesAmounts(4) = BankedAmount
 
                         MoneyScore.Money5.Text = Banked.Text
+                        GameViewingScreen.Money5.Text = Banked.Text
                     Case 6
                         MoneyScore.CashMachinesAmounts(5) = BankedAmount
 
                         MoneyScore.Money6.Text = Banked.Text
+                        GameViewingScreen.Money6.Text = Banked.Text
                     Case 7
                         MoneyScore.CashMachinesAmounts(6) = BankedAmount
 
                         MoneyScore.Money7.Text = Banked.Text
+                        GameViewingScreen.Money7.Text = Banked.Text
                     Case 8
                         MoneyScore.CashMachinesAmounts(7) = BankedAmount
 
                         MoneyScore.Money8.Text = Banked.Text
+                        GameViewingScreen.Money8.Text = Banked.Text
                     Case 9
                         MoneyScore.CashMachinesAmounts(8) = BankedAmount
 
                         MoneyScore.Money9.Text = Banked.Text
+                        GameViewingScreen.Money9.Text = Banked.Text
                     Case 10
                         MoneyScore.CashMachinesAmounts(9) = BankedAmount
 
                         MoneyScore.Money10.Text = Banked.Text
+                        GameViewingScreen.Money10.Text = Banked.Text
 
                         'perform end game
                         MoneyScore.GameEnd()
@@ -129,71 +139,57 @@
                         MoneyScore.CashMachinesAmounts(0) = BankedAmount
 
                         MoneyScore.Money1.Text = Banked.Text
+                        GameViewingScreen.Money1.Text = Banked.Text
                     Case 2
                         MoneyScore.CashMachinesAmounts(1) = BankedAmount
 
                         MoneyScore.Money2.Text = Banked.Text
+                        GameViewingScreen.Money2.Text = Banked.Text
                     Case 3
                         MoneyScore.CashMachinesAmounts(2) = BankedAmount
 
                         MoneyScore.Money3.Text = Banked.Text
+                        GameViewingScreen.Money3.Text = Banked.Text
                     Case 4
                         MoneyScore.CashMachinesAmounts(3) = BankedAmount
 
                         MoneyScore.Money4.Text = Banked.Text
+                        GameViewingScreen.Money4.Text = Banked.Text
                     Case 5
                         MoneyScore.CashMachinesAmounts(4) = BankedAmount
 
                         MoneyScore.Money5.Text = Banked.Text
+                        GameViewingScreen.Money5.Text = Banked.Text
                     Case 6
                         MoneyScore.CashMachinesAmounts(5) = BankedAmount
 
                         MoneyScore.Money6.Text = Banked.Text
+                        GameViewingScreen.Money6.Text = Banked.Text
                     Case 7
                         MoneyScore.CashMachinesAmounts(6) = BankedAmount
 
                         MoneyScore.Money7.Text = Banked.Text
+                        GameViewingScreen.Money7.Text = Banked.Text
                     Case 8
                         MoneyScore.CashMachinesAmounts(7) = BankedAmount
 
                         MoneyScore.Money8.Text = Banked.Text
+                        GameViewingScreen.Money8.Text = Banked.Text
                     Case 9
                         MoneyScore.CashMachinesAmounts(8) = BankedAmount
 
                         MoneyScore.Money9.Text = Banked.Text
+                        GameViewingScreen.Money9.Text = Banked.Text
                     Case 10
                         MoneyScore.CashMachinesAmounts(9) = BankedAmount
 
                         MoneyScore.Money10.Text = Banked.Text
+                        GameViewingScreen.Money10.Text = Banked.Text
 
                         'perform end game
                         MoneyScore.GameEnd()
                 End Select
             End If
-
-            'show Money score info on player view
-            GameViewingScreen.Money1.Visible = True
-            GameViewingScreen.Money2.Visible = True
-            GameViewingScreen.Money3.Visible = True
-            GameViewingScreen.Money4.Visible = True
-            GameViewingScreen.Money5.Visible = True
-            GameViewingScreen.Money6.Visible = True
-            GameViewingScreen.Money7.Visible = True
-            GameViewingScreen.Money8.Visible = True
-            GameViewingScreen.Money9.Visible = True
-            GameViewingScreen.Money10.Visible = True
-            GameViewingScreen.TargetYen.Visible = True
-            GameViewingScreen.Target.Visible = True
-            GameViewingScreen.BankedCurrentcy.Visible = True
-            GameViewingScreen.Banked.Visible = True
-            GameViewingScreen.NeededYen.Visible = True
-            GameViewingScreen.Needed.Visible = True
-            GameViewingScreen.AverageYen.Visible = True
-            GameViewingScreen.Avgerage.Visible = True
-
-            'hide the Cash Machine
-            GameViewingScreen.CashMachineYen.Visible = False
-            GameViewingScreen.CashMachine.Visible = False
 
             MoneyScore.SelectionEnd()
 
