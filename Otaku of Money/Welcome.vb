@@ -38,6 +38,9 @@
         'read the amounts of the file name
         CashMachines.cashmachineamounts = IO.File.ReadAllLines(Money.FileName)
 
+        'perform opening theme
+        My.Computer.Audio.Play(My.Resources.The_Otaku_of_Money_Theme, AudioPlayMode.WaitToComplete)
+
         'open the enter host
         EnterHost.Show()
     End Sub

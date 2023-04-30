@@ -14,6 +14,38 @@
         CashMachinePlayer.Show()
         CashMachines.show()
 
+        'show Money score info on player view
+        GameViewingScreen.Money1.Visible = True
+        GameViewingScreen.Money2.Visible = True
+        GameViewingScreen.Money3.Visible = True
+        GameViewingScreen.Money4.Visible = True
+        GameViewingScreen.Money5.Visible = True
+        GameViewingScreen.Money6.Visible = True
+        GameViewingScreen.Money7.Visible = True
+        GameViewingScreen.Money8.Visible = True
+        GameViewingScreen.Money9.Visible = True
+        GameViewingScreen.Money10.Visible = True
+        GameViewingScreen.TargetYen.Visible = True
+        GameViewingScreen.Target.Visible = True
+        GameViewingScreen.BankedCurrentcy.Visible = True
+        GameViewingScreen.Banked.Visible = True
+        GameViewingScreen.NeededYen.Visible = True
+        GameViewingScreen.Needed.Visible = True
+        GameViewingScreen.AverageYen.Visible = True
+        GameViewingScreen.Avgerage.Visible = True
+
+        Dim remaining As Double
+
+        remaining = TargetAmount - CashMachinesAmounts.Sum()
+        Needed.Text = CStr(remaining) + ",000"
+        GameViewingScreen.Needed.Text = Needed.Text
+
+        Dim averageAmount As Double
+
+        averageAmount = remaining / (10 - CashMachineCount)
+        Avgerage.Text = CStr(Math.Round(averageAmount * 1000, 0))
+        GameViewingScreen.Avgerage.Text = Avgerage.Text
+
         'close Cash card selection
         CashCardSelection.Close()
     End Sub
@@ -161,5 +193,9 @@
         'hide the play on and walk away
         PlayOn.Visible = False
         WalkAway.Visible = False
+    End Sub
+
+    Private Sub ExitToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ExitToolStripMenuItem.Click
+        End
     End Sub
 End Class

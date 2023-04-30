@@ -119,6 +119,8 @@
         'set target on screen to display
         Target.Text = CStr(targetamount) + ",000"
         GameViewingScreen.Target.Text = Target.Text
+        GameViewingScreen.TargetYen.Visible = True
+        GameViewingScreen.Target.Visible = True
     End Sub
 
     Sub Targetamountneeded2()
@@ -129,6 +131,8 @@
         'set target on screen to display
         Target.Text = CStr(targetamount) + ",000"
         GameViewingScreen.Target.Text = Target.Text
+        GameViewingScreen.TargetYen.Visible = True
+        GameViewingScreen.Target.Visible = True
     End Sub
 
     Sub Targetamountneeded3()
@@ -139,10 +143,16 @@
         'set target on screen to display
         Target.Text = CStr(targetamount) + ",000"
         GameViewingScreen.Target.Text = Target.Text
+        GameViewingScreen.TargetYen.Visible = True
+        GameViewingScreen.Target.Visible = True
     End Sub
 
     Private Sub NextScreenButton_Click(sender As Object, e As EventArgs) Handles NextScreenButton.Click
         'launch cash machine
         MoneyScore.Show()
+    End Sub
+
+    Private Sub ExitToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ExitToolStripMenuItem.Click
+        End
     End Sub
 End Class

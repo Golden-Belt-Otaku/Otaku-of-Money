@@ -49,6 +49,8 @@ Partial Class GameViewingScreen
         Me.CashMachineYen = New System.Windows.Forms.Label()
         Me.PrizeDollar = New System.Windows.Forms.Label()
         Me.Prize = New System.Windows.Forms.Label()
+        Me.ShowLogo = New System.Windows.Forms.PictureBox()
+        CType(Me.ShowLogo, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'AverageYen
@@ -343,12 +345,23 @@ Partial Class GameViewingScreen
         Me.Prize.TabIndex = 50
         Me.Prize.Text = "0"
         '
+        'ShowLogo
+        '
+        Me.ShowLogo.Image = Global.Otaku_of_Money.My.Resources.Resources.Otaku_of_Money
+        Me.ShowLogo.Location = New System.Drawing.Point(120, 12)
+        Me.ShowLogo.Name = "ShowLogo"
+        Me.ShowLogo.Size = New System.Drawing.Size(942, 609)
+        Me.ShowLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
+        Me.ShowLogo.TabIndex = 52
+        Me.ShowLogo.TabStop = False
+        '
         'GameViewingScreen
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1264, 681)
         Me.ControlBox = False
+        Me.Controls.Add(Me.ShowLogo)
         Me.Controls.Add(Me.PrizeDollar)
         Me.Controls.Add(Me.Prize)
         Me.Controls.Add(Me.CashMachineBanked)
@@ -379,6 +392,7 @@ Partial Class GameViewingScreen
         Me.MaximizeBox = False
         Me.Name = "GameViewingScreen"
         Me.Text = "Game Viewing Screen"
+        CType(Me.ShowLogo, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
@@ -411,4 +425,5 @@ Partial Class GameViewingScreen
     Friend WithEvents CashMachineYen As Label
     Friend WithEvents PrizeDollar As Label
     Friend WithEvents Prize As Label
+    Friend WithEvents ShowLogo As PictureBox
 End Class

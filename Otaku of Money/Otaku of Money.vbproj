@@ -172,12 +172,6 @@
     <Compile Include="OneThousand.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="OpeningScreen.Designer.vb">
-      <DependentUpon>OpeningScreen.vb</DependentUpon>
-    </Compile>
-    <Compile Include="OpeningScreen.vb">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="SeventeenThousand.Designer.vb">
       <DependentUpon>SeventeenThousand.vb</DependentUpon>
     </Compile>
@@ -311,9 +305,6 @@
     <EmbeddedResource Include="OneThousand.resx">
       <DependentUpon>OneThousand.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="OpeningScreen.resx">
-      <DependentUpon>OpeningScreen.vb</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="SeventeenThousand.resx">
       <DependentUpon>SeventeenThousand.vb</DependentUpon>
     </EmbeddedResource>
@@ -366,6 +357,12 @@
       <LastGenOutput>Settings.Designer.vb</LastGenOutput>
     </None>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\The Otaku of Money Theme.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Otaku of Money.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
 </Project>

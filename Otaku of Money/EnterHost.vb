@@ -11,6 +11,9 @@
         'open cash card selection
         CashCardSelection.Show()
 
+        'hide logo
+        GameViewingScreen.ShowLogo.Visible = False
+
         'hide the screen
         Hide()
     End Sub

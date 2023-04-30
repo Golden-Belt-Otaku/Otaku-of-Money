@@ -27,7 +27,9 @@ Partial Class EnterHost
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.GameStart = New System.Windows.Forms.Button()
         Me.EndShow = New System.Windows.Forms.Button()
+        Me.PictureBox1 = New System.Windows.Forms.PictureBox()
         Me.TopMenu.SuspendLayout()
+        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'TopMenu
@@ -72,11 +74,22 @@ Partial Class EnterHost
         Me.EndShow.Text = "End Show"
         Me.EndShow.UseVisualStyleBackColor = True
         '
+        'PictureBox1
+        '
+        Me.PictureBox1.Image = Global.Otaku_of_Money.My.Resources.Resources.Otaku_of_Money
+        Me.PictureBox1.Location = New System.Drawing.Point(30, 81)
+        Me.PictureBox1.Name = "PictureBox1"
+        Me.PictureBox1.Size = New System.Drawing.Size(713, 529)
+        Me.PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
+        Me.PictureBox1.TabIndex = 5
+        Me.PictureBox1.TabStop = False
+        '
         'EnterHost
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1264, 681)
+        Me.Controls.Add(Me.PictureBox1)
         Me.Controls.Add(Me.EndShow)
         Me.Controls.Add(Me.GameStart)
         Me.Controls.Add(Me.TopMenu)
@@ -84,6 +97,7 @@ Partial Class EnterHost
         Me.Text = "Enter Host"
         Me.TopMenu.ResumeLayout(False)
         Me.TopMenu.PerformLayout()
+        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
@@ -94,4 +108,5 @@ Partial Class EnterHost
     Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents GameStart As Button
     Friend WithEvents EndShow As Button
+    Friend WithEvents PictureBox1 As PictureBox
 End Class
