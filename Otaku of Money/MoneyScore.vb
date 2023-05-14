@@ -3,6 +3,7 @@
     Friend CashMachinesAmounts(10) As Double
     Friend TargetAmount As Double
     Friend Gift As Integer
+    Friend machineNumber As Integer = 1
     Dim correct As Integer
 
     Private Sub MoneyScore_Load(sender As Object, e As EventArgs) Handles MyBase.Load
@@ -96,11 +97,17 @@
             Avgerage.Text = CStr(Math.Round(averageAmount * 1000, 0))
             GameViewingScreen.Avgerage.Text = Avgerage.Text
 
-            If averageAmount > remaining Then
+            If averageAmount > (remaining / (10 - machineNumber)) Then
                 GameEnd()
             End If
         Else
             GameEnd()
+        End If
+
+        If machineNumber <> 3 And machineNumber <> 6 And machineNumber <> 9 Then
+            machineNumber += 1
+        Else
+            CashMachines.questionResult(machineNumber)
         End If
     End Sub
 
@@ -115,6 +122,11 @@
     End Sub
 
     Friend Sub GameOverZero()
+        AverageYen.Visible = False
+        Avgerage.Visible = False
+        GameViewingScreen.AverageYen.Visible = False
+        GameViewingScreen.Avgerage.Visible = False
+
         'turn banked to zero
         Prize.Text = "0"
         GameViewingScreen.Prize.Text = Prize.Text
@@ -169,13 +181,18 @@
     End Sub
 
     Private Sub No_Click(sender As Object, e As EventArgs) Handles No.Click
-        'show the play on and walk away
-        PlayOn.Visible = True
-        WalkAway.Visible = True
+        If Prize.Text <> "0" Then
+            'show the play on and walk away
+            PlayOn.Visible = True
+            WalkAway.Visible = True
 
-        'hide the yes and no
-        Yes.Visible = False
-        No.Visible = False
+            'hide the yes and no
+            Yes.Visible = False
+            No.Visible = False
+        Else
+            machineNumber += 1
+            CashMachines.questionResult(machineNumber)
+        End If
     End Sub
 
     Private Sub PlayOn_Click(sender As Object, e As EventArgs) Handles PlayOn.Click
@@ -186,6 +203,9 @@
         'show the yes and no
         Yes.Visible = True
         No.Visible = True
+
+        machineNumber += 1
+        CashMachines.questionResult(machineNumber)
     End Sub
 
     Private Sub WalkAway_Click(sender As Object, e As EventArgs) Handles WalkAway.Click

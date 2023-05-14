@@ -1405,4 +1405,52 @@
         'hide Cash Machine 20
         CashMachine20.Visible = False
     End Sub
+
+    Friend Sub questionResult(cashmachine As Integer)
+        If cashmachine = 3 Or cashmachine = 6 Or cashmachine = 9 Then
+            'disable all buttons
+            CashMachine1.Enabled = False
+            CashMachine2.Enabled = False
+            CashMachine3.Enabled = False
+            CashMachine4.Enabled = False
+            CashMachine5.Enabled = False
+            CashMachine6.Enabled = False
+            CashMachine7.Enabled = False
+            CashMachine8.Enabled = False
+            CashMachine9.Enabled = False
+            CashMachine10.Enabled = False
+            CashMachine11.Enabled = False
+            CashMachine12.Enabled = False
+            CashMachine13.Enabled = False
+            CashMachine14.Enabled = False
+            CashMachine15.Enabled = False
+            CashMachine16.Enabled = False
+            CashMachine17.Enabled = False
+            CashMachine18.Enabled = False
+            CashMachine19.Enabled = False
+            CashMachine20.Enabled = False
+        Else
+            'enable all buttons
+            CashMachine1.Enabled = True
+            CashMachine2.Enabled = True
+            CashMachine3.Enabled = True
+            CashMachine4.Enabled = True
+            CashMachine5.Enabled = True
+            CashMachine6.Enabled = True
+            CashMachine7.Enabled = True
+            CashMachine8.Enabled = True
+            CashMachine9.Enabled = True
+            CashMachine10.Enabled = True
+            CashMachine11.Enabled = True
+            CashMachine12.Enabled = True
+            CashMachine13.Enabled = True
+            CashMachine14.Enabled = True
+            CashMachine15.Enabled = True
+            CashMachine16.Enabled = True
+            CashMachine17.Enabled = True
+            CashMachine18.Enabled = True
+            CashMachine19.Enabled = True
+            CashMachine20.Enabled = True
+        End If
+    End Sub
 End Class

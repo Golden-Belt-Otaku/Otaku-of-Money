@@ -72,7 +72,7 @@ Partial Class MoneyScore
         'ExitToolStripMenuItem
         '
         Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
-        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(93, 22)
         Me.ExitToolStripMenuItem.Text = "Exit"
         '
         'Money1
@@ -349,10 +349,10 @@ Partial Class MoneyScore
         Me.Controls.Add(Me.Money5)
         Me.Controls.Add(Me.Money1)
         Me.Controls.Add(Me.TopMenu)
-        Me.Controls.Add(Me.WalkAway)
-        Me.Controls.Add(Me.PlayOn)
         Me.Controls.Add(Me.Yes)
         Me.Controls.Add(Me.No)
+        Me.Controls.Add(Me.WalkAway)
+        Me.Controls.Add(Me.PlayOn)
         Me.Name = "MoneyScore"
         Me.Text = "Game1MoneyScore"
         Me.TopMenu.ResumeLayout(False)

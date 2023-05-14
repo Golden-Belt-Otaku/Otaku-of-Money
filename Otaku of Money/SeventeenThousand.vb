@@ -32,6 +32,7 @@
         'show the Cash Machine
         GameViewingScreen.CashMachineYen.Visible = True
         GameViewingScreen.CashMachine.Visible = True
+        GameViewingScreen.CashMachine.Text = "0"
     End Sub
 
     Private Sub MasterButton_Click(sender As Object, e As EventArgs) Handles MasterButton.Click
