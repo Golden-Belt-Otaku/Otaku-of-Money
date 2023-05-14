@@ -76,12 +76,6 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="CashMachinePlayer.Designer.vb">
-      <DependentUpon>CashMachinePlayer.vb</DependentUpon>
-    </Compile>
-    <Compile Include="CashMachinePlayer.vb">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="EighteenThousand.Designer.vb">
       <DependentUpon>EighteenThousand.vb</DependentUpon>
     </Compile>
@@ -257,9 +251,6 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="CashMachinePlayer.resx">
-      <DependentUpon>CashMachinePlayer.vb</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="EighteenThousand.resx">
       <DependentUpon>EighteenThousand.vb</DependentUpon>
     </EmbeddedResource>

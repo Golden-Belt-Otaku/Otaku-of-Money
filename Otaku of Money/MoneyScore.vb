@@ -11,8 +11,7 @@
         Target.Text = CStr(TargetAmount) + ",000"
 
         'open up the cash Machines
-        CashMachinePlayer.Show()
-        CashMachines.show()
+        CashMachines.Show()
 
         'show Money score info on player view
         GameViewingScreen.Money1.Visible = True
@@ -122,6 +121,11 @@
     End Sub
 
     Sub Victory()
+        AverageYen.Visible = False
+        Avgerage.Visible = False
+        GameViewingScreen.AverageYen.Visible = False
+        GameViewingScreen.Avgerage.Visible = False
+
         'turn banked to $100
         Prize.Text = "100"
         GameViewingScreen.Prize.Text = Prize.Text
@@ -132,7 +136,6 @@
         EnterHost.Show()
 
         'close the Money and Machine windows
-        CashMachinePlayer.Close()
         CashMachines.Close()
         Close()
     End Sub
@@ -187,7 +190,6 @@
 
     Private Sub WalkAway_Click(sender As Object, e As EventArgs) Handles WalkAway.Click
         'closed the cash machines
-        CashMachinePlayer.Close()
         CashMachines.Close()
 
         'hide the play on and walk away

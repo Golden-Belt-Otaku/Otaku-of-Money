@@ -25,6 +25,8 @@ Partial Class Welcome
         Me.TopMenu = New System.Windows.Forms.MenuStrip()
         Me.FileToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.LoadToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.RegularGameToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.AudienceGameToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.AboutToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.OpeningScreen = New System.Windows.Forms.Button()
@@ -32,6 +34,7 @@ Partial Class Welcome
         Me.CashMachine = New System.Windows.Forms.OpenFileDialog()
         Me.Money = New System.Windows.Forms.OpenFileDialog()
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
+        Me.Audience = New System.Windows.Forms.Button()
         Me.TopMenu.SuspendLayout()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
@@ -54,14 +57,27 @@ Partial Class Welcome
         '
         'LoadToolStripMenuItem
         '
+        Me.LoadToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.RegularGameToolStripMenuItem, Me.AudienceGameToolStripMenuItem})
         Me.LoadToolStripMenuItem.Name = "LoadToolStripMenuItem"
-        Me.LoadToolStripMenuItem.Size = New System.Drawing.Size(100, 22)
+        Me.LoadToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.LoadToolStripMenuItem.Text = "Load"
+        '
+        'RegularGameToolStripMenuItem
+        '
+        Me.RegularGameToolStripMenuItem.Name = "RegularGameToolStripMenuItem"
+        Me.RegularGameToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
+        Me.RegularGameToolStripMenuItem.Text = "Regular Game"
+        '
+        'AudienceGameToolStripMenuItem
+        '
+        Me.AudienceGameToolStripMenuItem.Name = "AudienceGameToolStripMenuItem"
+        Me.AudienceGameToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
+        Me.AudienceGameToolStripMenuItem.Text = "Audience Game"
         '
         'ExitToolStripMenuItem
         '
         Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
-        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(100, 22)
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
         Me.ExitToolStripMenuItem.Text = "Exit"
         '
         'AboutToolStripMenuItem
@@ -75,7 +91,7 @@ Partial Class Welcome
         Me.OpeningScreen.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.OpeningScreen.Location = New System.Drawing.Point(818, 46)
         Me.OpeningScreen.Name = "OpeningScreen"
-        Me.OpeningScreen.Size = New System.Drawing.Size(390, 205)
+        Me.OpeningScreen.Size = New System.Drawing.Size(390, 152)
         Me.OpeningScreen.TabIndex = 1
         Me.OpeningScreen.Text = "Load Data and Opening Screen"
         Me.OpeningScreen.UseVisualStyleBackColor = True
@@ -83,9 +99,9 @@ Partial Class Welcome
         'ExitButton
         '
         Me.ExitButton.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.ExitButton.Location = New System.Drawing.Point(818, 370)
+        Me.ExitButton.Location = New System.Drawing.Point(818, 413)
         Me.ExitButton.Name = "ExitButton"
-        Me.ExitButton.Size = New System.Drawing.Size(390, 205)
+        Me.ExitButton.Size = New System.Drawing.Size(390, 162)
         Me.ExitButton.TabIndex = 2
         Me.ExitButton.Text = "Exit"
         Me.ExitButton.UseVisualStyleBackColor = True
@@ -110,11 +126,22 @@ Partial Class Welcome
         Me.PictureBox1.TabIndex = 3
         Me.PictureBox1.TabStop = False
         '
+        'Audience
+        '
+        Me.Audience.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Audience.Location = New System.Drawing.Point(818, 221)
+        Me.Audience.Name = "Audience"
+        Me.Audience.Size = New System.Drawing.Size(390, 162)
+        Me.Audience.TabIndex = 4
+        Me.Audience.Text = "Audience Game"
+        Me.Audience.UseVisualStyleBackColor = True
+        '
         'Welcome
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1264, 681)
+        Me.Controls.Add(Me.Audience)
         Me.Controls.Add(Me.PictureBox1)
         Me.Controls.Add(Me.ExitButton)
         Me.Controls.Add(Me.OpeningScreen)
@@ -140,4 +167,7 @@ Partial Class Welcome
     Friend WithEvents CashMachine As OpenFileDialog
     Friend WithEvents Money As OpenFileDialog
     Friend WithEvents PictureBox1 As PictureBox
+    Friend WithEvents RegularGameToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents AudienceGameToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents Audience As Button
 End Class

@@ -28,6 +28,7 @@ Partial Class EnterHost
         Me.GameStart = New System.Windows.Forms.Button()
         Me.EndShow = New System.Windows.Forms.Button()
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
+        Me.Opening = New System.Windows.Forms.Button()
         Me.TopMenu.SuspendLayout()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
@@ -57,9 +58,9 @@ Partial Class EnterHost
         'GameStart
         '
         Me.GameStart.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.GameStart.Location = New System.Drawing.Point(870, 81)
+        Me.GameStart.Location = New System.Drawing.Point(870, 189)
         Me.GameStart.Name = "GameStart"
-        Me.GameStart.Size = New System.Drawing.Size(337, 242)
+        Me.GameStart.Size = New System.Drawing.Size(337, 134)
         Me.GameStart.TabIndex = 2
         Me.GameStart.Text = "Game Start"
         Me.GameStart.UseVisualStyleBackColor = True
@@ -84,11 +85,21 @@ Partial Class EnterHost
         Me.PictureBox1.TabIndex = 5
         Me.PictureBox1.TabStop = False
         '
+        'Opening
+        '
+        Me.Opening.Location = New System.Drawing.Point(870, 81)
+        Me.Opening.Name = "Opening"
+        Me.Opening.Size = New System.Drawing.Size(337, 91)
+        Me.Opening.TabIndex = 6
+        Me.Opening.Text = "Opening Theme"
+        Me.Opening.UseVisualStyleBackColor = True
+        '
         'EnterHost
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1264, 681)
+        Me.Controls.Add(Me.Opening)
         Me.Controls.Add(Me.PictureBox1)
         Me.Controls.Add(Me.EndShow)
         Me.Controls.Add(Me.GameStart)
@@ -109,4 +120,5 @@ Partial Class EnterHost
     Friend WithEvents GameStart As Button
     Friend WithEvents EndShow As Button
     Friend WithEvents PictureBox1 As PictureBox
+    Friend WithEvents Opening As Button
 End Class
