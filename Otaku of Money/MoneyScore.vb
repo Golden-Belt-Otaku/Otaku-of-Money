@@ -11,6 +11,9 @@
         TargetAmount = CashCardSelection.targetamount
         Target.Text = CStr(TargetAmount) + ",000"
 
+        PercentValue.Text = "0"
+        GameViewingScreen.PercentValue.Text = "0"
+
         'open up the cash Machines
         CashMachines.Show()
 
@@ -117,18 +120,30 @@
             Victory()
         Else
             'game over
-            GameOverZero()
+            GameOver()
         End If
     End Sub
 
-    Friend Sub GameOverZero()
+    Friend Sub GameOver()
         AverageYen.Visible = False
         Avgerage.Visible = False
         GameViewingScreen.AverageYen.Visible = False
         GameViewingScreen.Avgerage.Visible = False
 
-        'turn banked to zero
-        Prize.Text = "0"
+        Const currency As Integer = 1000
+        Dim cash As Double
+
+        Select Case PercentValue.Text
+            Case "0" Or "10"
+                cash = 0
+            Case "25"
+                cash = Math.Round(((CDbl(Banked.Text) / 10) / currency), 2)
+            Case "50"
+                cash = Math.Round(((CDbl(Banked.Text) / 4) / currency), 2)
+        End Select
+
+        'turn banked to value
+        Prize.Text = CStr(cash)
         GameViewingScreen.Prize.Text = Prize.Text
     End Sub
 
@@ -138,8 +153,13 @@
         GameViewingScreen.AverageYen.Visible = False
         GameViewingScreen.Avgerage.Visible = False
 
-        'turn banked to $100
-        Prize.Text = "100"
+        Const currency As Integer = 1000
+        Dim cash As Double
+
+        cash = Math.Round((CDbl(Banked.Text) / currency), 2)
+
+        'turn banked to 100%
+        Prize.Text = CStr(cash)
         GameViewingScreen.Prize.Text = Prize.Text
     End Sub
 
@@ -155,21 +175,37 @@
     Private Sub Yes_Click(sender As Object, e As EventArgs) Handles Yes.Click
         Select Case correct
             Case 0
-                'turn banked to $10
-                Prize.Text = "10"
-                GameViewingScreen.Prize.Text = Prize.Text
+                'turn banked to 10%
+                PercentValue.Text = "10"
+                GameViewingScreen.PercentValue.Text = Prize.Text
             Case 1
-                'turn banked to $25
-                Prize.Text = "25"
-                GameViewingScreen.Prize.Text = Prize.Text
+                'turn banked to 25%
+                PercentValue.Text = "25"
+                GameViewingScreen.PercentValue.Text = Prize.Text
             Case 2
-                'turn banked to $50
-                Prize.Text = "50"
-                GameViewingScreen.Prize.Text = Prize.Text
+                'turn banked to 50%
+                PercentValue.Text = "50"
+                GameViewingScreen.PercentValue.Text = Prize.Text
         End Select
 
         'add one to correct
         correct += 1
+
+        Const currency As Integer = 1000
+        Dim cash As Double
+
+        Select Case PercentValue.Text
+            Case "10"
+                cash = Math.Round(((CDbl(Banked.Text) / 10) / currency), 2)
+            Case "25"
+                cash = Math.Round(((CDbl(Banked.Text) / 4) / currency), 2)
+            Case "50"
+                cash = Math.Round(((CDbl(Banked.Text) / 2) / currency), 2)
+        End Select
+
+        'turn banked to value
+        Prize.Text = CStr(cash)
+        GameViewingScreen.Prize.Text = Prize.Text
 
         'show the play on and Walk away
         PlayOn.Visible = True
@@ -209,9 +245,6 @@
     End Sub
 
     Private Sub WalkAway_Click(sender As Object, e As EventArgs) Handles WalkAway.Click
-        'closed the cash machines
-        CashMachines.Close()
-
         'hide the play on and walk away
         PlayOn.Visible = False
         WalkAway.Visible = False

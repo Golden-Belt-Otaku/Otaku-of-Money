@@ -50,6 +50,8 @@ Partial Class MoneyScore
         Me.EnterHostButton = New System.Windows.Forms.Button()
         Me.PrizeDollar = New System.Windows.Forms.Label()
         Me.Prize = New System.Windows.Forms.Label()
+        Me.PercentHolder = New System.Windows.Forms.Label()
+        Me.PercentValue = New System.Windows.Forms.Label()
         Me.TopMenu.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -322,11 +324,33 @@ Partial Class MoneyScore
         Me.Prize.TabIndex = 29
         Me.Prize.Text = "0"
         '
+        'PercentHolder
+        '
+        Me.PercentHolder.AutoSize = True
+        Me.PercentHolder.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.PercentHolder.Location = New System.Drawing.Point(273, 91)
+        Me.PercentHolder.Name = "PercentHolder"
+        Me.PercentHolder.Size = New System.Drawing.Size(35, 29)
+        Me.PercentHolder.TabIndex = 32
+        Me.PercentHolder.Text = "%"
+        '
+        'PercentValue
+        '
+        Me.PercentValue.AutoSize = True
+        Me.PercentValue.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.PercentValue.Location = New System.Drawing.Point(227, 91)
+        Me.PercentValue.Name = "PercentValue"
+        Me.PercentValue.Size = New System.Drawing.Size(52, 29)
+        Me.PercentValue.TabIndex = 31
+        Me.PercentValue.Text = "100"
+        '
         'MoneyScore
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(704, 537)
+        Me.Controls.Add(Me.PercentHolder)
+        Me.Controls.Add(Me.PercentValue)
         Me.Controls.Add(Me.PrizeDollar)
         Me.Controls.Add(Me.Prize)
         Me.Controls.Add(Me.EnterHostButton)
@@ -390,4 +414,6 @@ Partial Class MoneyScore
     Friend WithEvents EnterHostButton As Button
     Friend WithEvents PrizeDollar As Label
     Friend WithEvents Prize As Label
+    Friend WithEvents PercentHolder As Label
+    Friend WithEvents PercentValue As Label
 End Class

@@ -50,6 +50,8 @@ Partial Class GameViewingScreen
         Me.PrizeDollar = New System.Windows.Forms.Label()
         Me.Prize = New System.Windows.Forms.Label()
         Me.ShowLogo = New System.Windows.Forms.PictureBox()
+        Me.PercentHolder = New System.Windows.Forms.Label()
+        Me.PercentValue = New System.Windows.Forms.Label()
         CType(Me.ShowLogo, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
@@ -57,7 +59,7 @@ Partial Class GameViewingScreen
         '
         Me.AverageYen.AutoSize = True
         Me.AverageYen.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.AverageYen.Location = New System.Drawing.Point(448, 430)
+        Me.AverageYen.Location = New System.Drawing.Point(448, 453)
         Me.AverageYen.Name = "AverageYen"
         Me.AverageYen.Size = New System.Drawing.Size(42, 46)
         Me.AverageYen.TabIndex = 42
@@ -68,7 +70,7 @@ Partial Class GameViewingScreen
         '
         Me.NeededYen.AutoSize = True
         Me.NeededYen.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.NeededYen.Location = New System.Drawing.Point(448, 329)
+        Me.NeededYen.Location = New System.Drawing.Point(448, 341)
         Me.NeededYen.Name = "NeededYen"
         Me.NeededYen.Size = New System.Drawing.Size(42, 46)
         Me.NeededYen.TabIndex = 41
@@ -79,7 +81,7 @@ Partial Class GameViewingScreen
         '
         Me.BankedCurrentcy.AutoSize = True
         Me.BankedCurrentcy.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.BankedCurrentcy.Location = New System.Drawing.Point(448, 220)
+        Me.BankedCurrentcy.Location = New System.Drawing.Point(448, 240)
         Me.BankedCurrentcy.Name = "BankedCurrentcy"
         Me.BankedCurrentcy.Size = New System.Drawing.Size(42, 46)
         Me.BankedCurrentcy.TabIndex = 40
@@ -90,7 +92,7 @@ Partial Class GameViewingScreen
         '
         Me.TargetYen.AutoSize = True
         Me.TargetYen.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TargetYen.Location = New System.Drawing.Point(448, 120)
+        Me.TargetYen.Location = New System.Drawing.Point(448, 146)
         Me.TargetYen.Name = "TargetYen"
         Me.TargetYen.Size = New System.Drawing.Size(42, 46)
         Me.TargetYen.TabIndex = 39
@@ -101,7 +103,7 @@ Partial Class GameViewingScreen
         '
         Me.Avgerage.AutoSize = True
         Me.Avgerage.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Avgerage.Location = New System.Drawing.Point(545, 430)
+        Me.Avgerage.Location = New System.Drawing.Point(537, 453)
         Me.Avgerage.Name = "Avgerage"
         Me.Avgerage.Size = New System.Drawing.Size(42, 46)
         Me.Avgerage.TabIndex = 38
@@ -112,7 +114,7 @@ Partial Class GameViewingScreen
         '
         Me.Needed.AutoSize = True
         Me.Needed.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Needed.Location = New System.Drawing.Point(545, 329)
+        Me.Needed.Location = New System.Drawing.Point(537, 341)
         Me.Needed.Name = "Needed"
         Me.Needed.Size = New System.Drawing.Size(42, 46)
         Me.Needed.TabIndex = 37
@@ -123,7 +125,7 @@ Partial Class GameViewingScreen
         '
         Me.Banked.AutoSize = True
         Me.Banked.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Banked.Location = New System.Drawing.Point(537, 220)
+        Me.Banked.Location = New System.Drawing.Point(537, 240)
         Me.Banked.Name = "Banked"
         Me.Banked.Size = New System.Drawing.Size(42, 46)
         Me.Banked.TabIndex = 36
@@ -134,7 +136,7 @@ Partial Class GameViewingScreen
         '
         Me.Target.AutoSize = True
         Me.Target.Font = New System.Drawing.Font("Microsoft Sans Serif", 30.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Target.Location = New System.Drawing.Point(537, 120)
+        Me.Target.Location = New System.Drawing.Point(537, 146)
         Me.Target.Name = "Target"
         Me.Target.Size = New System.Drawing.Size(42, 46)
         Me.Target.TabIndex = 35
@@ -355,6 +357,26 @@ Partial Class GameViewingScreen
         Me.ShowLogo.TabIndex = 52
         Me.ShowLogo.TabStop = False
         '
+        'PercentHolder
+        '
+        Me.PercentHolder.AutoSize = True
+        Me.PercentHolder.Font = New System.Drawing.Font("Microsoft Sans Serif", 27.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.PercentHolder.Location = New System.Drawing.Point(540, 99)
+        Me.PercentHolder.Name = "PercentHolder"
+        Me.PercentHolder.Size = New System.Drawing.Size(51, 42)
+        Me.PercentHolder.TabIndex = 54
+        Me.PercentHolder.Text = "%"
+        '
+        'PercentValue
+        '
+        Me.PercentValue.AutoSize = True
+        Me.PercentValue.Font = New System.Drawing.Font("Microsoft Sans Serif", 27.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.PercentValue.Location = New System.Drawing.Point(449, 99)
+        Me.PercentValue.Name = "PercentValue"
+        Me.PercentValue.Size = New System.Drawing.Size(81, 42)
+        Me.PercentValue.TabIndex = 53
+        Me.PercentValue.Text = "100"
+        '
         'GameViewingScreen
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -362,6 +384,8 @@ Partial Class GameViewingScreen
         Me.ClientSize = New System.Drawing.Size(1008, 537)
         Me.ControlBox = False
         Me.Controls.Add(Me.ShowLogo)
+        Me.Controls.Add(Me.PercentHolder)
+        Me.Controls.Add(Me.PercentValue)
         Me.Controls.Add(Me.PrizeDollar)
         Me.Controls.Add(Me.Prize)
         Me.Controls.Add(Me.CashMachineBanked)
@@ -426,4 +450,6 @@ Partial Class GameViewingScreen
     Friend WithEvents PrizeDollar As Label
     Friend WithEvents Prize As Label
     Friend WithEvents ShowLogo As PictureBox
+    Friend WithEvents PercentHolder As Label
+    Friend WithEvents PercentValue As Label
 End Class
