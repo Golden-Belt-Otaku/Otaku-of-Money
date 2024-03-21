@@ -130,16 +130,15 @@
         GameViewingScreen.AverageYen.Visible = False
         GameViewingScreen.Avgerage.Visible = False
 
-        Const currency As Integer = 1000
         Dim cash As Double
 
         Select Case PercentValue.Text
             Case "0" Or "10"
                 cash = 0
             Case "25"
-                cash = Math.Round(((CDbl(Banked.Text) / 10) / currency), 2)
+                cash = 10
             Case "50"
-                cash = Math.Round(((CDbl(Banked.Text) / 4) / currency), 2)
+                cash = 25
         End Select
 
         'turn banked to value
@@ -153,10 +152,9 @@
         GameViewingScreen.AverageYen.Visible = False
         GameViewingScreen.Avgerage.Visible = False
 
-        Const currency As Integer = 1000
         Dim cash As Double
 
-        cash = Math.Round((CDbl(Banked.Text) / currency), 2)
+        cash = 100
 
         'turn banked to 100%
         Prize.Text = CStr(cash)
@@ -173,35 +171,22 @@
     End Sub
 
     Private Sub Yes_Click(sender As Object, e As EventArgs) Handles Yes.Click
+        Dim cash As Double
+
         Select Case correct
             Case 0
-                'turn banked to 10%
-                PercentValue.Text = "10"
-                GameViewingScreen.PercentValue.Text = Prize.Text
+                'turn banked to $10
+                cash = 10
             Case 1
-                'turn banked to 25%
-                PercentValue.Text = "25"
-                GameViewingScreen.PercentValue.Text = Prize.Text
+                'turn banked to $25
+                cash = 25
             Case 2
-                'turn banked to 50%
-                PercentValue.Text = "50"
-                GameViewingScreen.PercentValue.Text = Prize.Text
+                'turn banked to $50
+                cash = "50"
         End Select
 
         'add one to correct
         correct += 1
-
-        Const currency As Integer = 1000
-        Dim cash As Double
-
-        Select Case PercentValue.Text
-            Case "10"
-                cash = Math.Round(((CDbl(Banked.Text) / 10) / currency), 2)
-            Case "25"
-                cash = Math.Round(((CDbl(Banked.Text) / 4) / currency), 2)
-            Case "50"
-                cash = Math.Round(((CDbl(Banked.Text) / 2) / currency), 2)
-        End Select
 
         'turn banked to value
         Prize.Text = CStr(cash)
