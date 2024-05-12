@@ -114,7 +114,7 @@
     Sub Targetamountneeded1()
         Dim number As New Random
 
-        targetamount = number.Next(50, 60)
+        targetamount = number.Next(50, 64)
 
         'set target on screen to display
         Target.Text = CStr(targetamount) + ",000"
@@ -126,7 +126,7 @@
     Sub Targetamountneeded2()
         Dim number As New Random
 
-        targetamount = number.Next(60, 70)
+        targetamount = number.Next(50, 76)
 
         'set target on screen to display
         Target.Text = CStr(targetamount) + ",000"
@@ -138,7 +138,7 @@
     Sub Targetamountneeded3()
         Dim number As New Random
 
-        targetamount = number.Next(70, 80)
+        targetamount = number.Next(64, 76)
 
         'set target on screen to display
         Target.Text = CStr(targetamount) + ",000"

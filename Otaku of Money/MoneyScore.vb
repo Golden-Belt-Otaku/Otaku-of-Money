@@ -133,12 +133,10 @@
         Dim cash As Double
 
         Select Case PercentValue.Text
-            Case "0" Or "10"
+            Case "0"
                 cash = 0
-            Case "25"
+            Case "10" Or "25"
                 cash = 10
-            Case "50"
-                cash = 25
         End Select
 
         'turn banked to value
@@ -154,7 +152,7 @@
 
         Dim cash As Double
 
-        cash = 100
+        cash = 50
 
         'turn banked to 100%
         Prize.Text = CStr(cash)
@@ -180,9 +178,6 @@
             Case 1
                 'turn banked to $25
                 cash = 25
-            Case 2
-                'turn banked to $50
-                cash = "50"
         End Select
 
         'add one to correct
