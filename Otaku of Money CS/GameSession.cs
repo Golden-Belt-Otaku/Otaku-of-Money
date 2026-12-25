@@ -248,19 +248,34 @@ namespace OtakuOfMoney
         }
 
         /// <summary>
-        /// True when the game has ended without the target being reached (out of turns, target out of
-        /// reach, or the contestant quit): the amounts in all twenty cash machines are then revealed.
-        /// After a quit they stay hidden while the no-risk play can still be played, and they stay
-        /// hidden when the no-risk play reaches the target.
+        /// True when the game has ended: the amounts in all twenty cash machines are then revealed,
+        /// whether the target was reached or not. After a quit they stay hidden while the no-risk play
+        /// can still be started, so that it is not spoiled.
         /// </summary>
         public bool AmountsRevealed
         {
-            get
-            {
-                if (Phase != GamePhase.GameOver || Outcome == GameOutcome.Won) return false;
-                if (Outcome != GameOutcome.WalkedAway) return true;
-                return noRiskPlayDeclined || (NoRiskPlayFinished && NoRiskOutcome != GameOutcome.Won);
-            }
+            get { return Phase == GamePhase.GameOver && !CanStartNoRiskPlay; }
+        }
+
+        /// <summary>
+        /// True when the game (or the no-risk play after a quit) ended with the target reached.
+        /// </summary>
+        public bool TargetReached
+        {
+            get { return Phase == GamePhase.GameOver && Target > 0 && Banked >= Target; }
+        }
+
+        /// <summary>
+        /// After the target was reached: true for a machine that was not played but also held enough to
+        /// reach the target on the last turn, in place of the machine that was chosen.
+        /// </summary>
+        public bool CouldAlsoHaveReachedTarget(CashMachine machine)
+        {
+            if (!TargetReached || machine.Used || ActiveMachine == null) return false;
+
+            // what was still needed when the last machine was chosen
+            int neededOnLastTurn = Target - (Banked - (ActiveMachine.Banked ?? 0));
+            return machine.Amount >= neededOnLastTurn;
         }
 
         /// <summary>

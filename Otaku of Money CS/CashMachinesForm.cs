@@ -89,10 +89,17 @@ namespace OtakuOfMoney
 
                 if (session.AmountsRevealed)
                 {
-                    // the target was not reached: reveal what was in every Cash Machine
+                    // the game is over: reveal what was in every Cash Machine
                     button.Text = GameText.MachineTitle(machine) + "\n" + GameText.Yen(machine.Amount) +
                                   (machine.Used ? "\n(played)" : "");
                     button.Visible = true;
+
+                    if (session.CouldAlsoHaveReachedTarget(machine))
+                    {
+                        // after a win: this machine could have hit the target as well
+                        button.Text = GameText.MachineTitle(machine) + "\n" + GameText.Yen(machine.Amount) + " - COULD WIN";
+                        button.BackColor = Color.LightGreen;
+                    }
                 }
                 else if (session.FinalMachineKnownToHost && !machine.Used)
                 {
@@ -146,13 +153,14 @@ namespace OtakuOfMoney
             }
             if (session.Phase == GamePhase.GameOver)
             {
-                if (session.NoRiskPlayFinished && session.NoRiskOutcome == GameOutcome.Won)
+                if (session.TargetReached)
                 {
-                    return "Game over. In the no-risk play the target was reached.";
+                    int others = session.Machines.Count(session.CouldAlsoHaveReachedTarget);
+                    return "Game over. " + (session.NoRiskPlay ? "In the no-risk play the target was reached." : "The target was reached.") +
+                           "\nThe amounts in all the cash machines are revealed. " +
+                           others + " other machine(s) could also have reached the target on the last turn (green).";
                 }
-                return session.AmountsRevealed
-                    ? "Game over. The target was not reached: the amounts in all the cash machines are revealed."
-                    : "Game over.";
+                return "Game over. The target was not reached: the amounts in all the cash machines are revealed.";
             }
             if (session.Phase != GamePhase.ChoosingMachine)
             {

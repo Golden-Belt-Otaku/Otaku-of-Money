@@ -20,6 +20,7 @@ namespace OtakuOfMoney
         private static readonly Color TileColor = Color.FromArgb(40, 60, 130);
         private static readonly Color UsedTileColor = Color.FromArgb(24, 28, 56);
         private static readonly Color UsedTextColor = Color.FromArgb(90, 96, 130);
+        private static readonly Color WinnerTileColor = Color.FromArgb(24, 130, 70);
         private static readonly Color RevealedUsedTextColor = Color.FromArgb(170, 176, 205);
 
         private readonly Label[] moneyLabels;
@@ -165,10 +166,24 @@ namespace OtakuOfMoney
                 Label label = machineLabels[i];
                 if (session.AmountsRevealed)
                 {
-                    // the target was not reached: reveal what was in every Cash Machine
+                    // the game is over: reveal what was in every Cash Machine
                     label.Text = GameText.MachineTitle(machine) + "\n" + GameText.Yen(machine.Amount);
-                    label.BackColor = machine.Used ? UsedTileColor : TileColor;
-                    label.ForeColor = machine.Used ? RevealedUsedTextColor : Color.Gold;
+                    if (machine.Used)
+                    {
+                        label.BackColor = UsedTileColor;
+                        label.ForeColor = RevealedUsedTextColor;
+                    }
+                    else if (session.CouldAlsoHaveReachedTarget(machine))
+                    {
+                        // after a win: this machine could have hit the target as well
+                        label.BackColor = WinnerTileColor;
+                        label.ForeColor = Color.White;
+                    }
+                    else
+                    {
+                        label.BackColor = TileColor;
+                        label.ForeColor = Color.Gold;
+                    }
                 }
                 else if (machine.Used)
                 {
@@ -190,6 +205,14 @@ namespace OtakuOfMoney
             {
                 QuestionCard question = session.PendingQuestion;
                 ShowQuestion(question != null ? question.Text : "Question time!  Listen to the host.");
+            }
+            else if (session.TargetReached && session.AmountsRevealed)
+            {
+                // after a win the bar above the machines explains the green ones
+                bool others = session.Machines.Any(session.CouldAlsoHaveReachedTarget);
+                ShowQuestion(others
+                    ? "The green cash machines could also have reached the target on the last turn."
+                    : "No other cash machine could have reached the target on the last turn.");
             }
             else
             {
