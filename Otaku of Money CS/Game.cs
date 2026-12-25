@@ -169,6 +169,10 @@ namespace OtakuOfMoney
 
                 case GamePhase.ChoosingMachine:
                     string turn = "Turn " + session.CurrentTurn + " of " + GameSession.TurnCount;
+                    if (session.NoRiskPlay)
+                    {
+                        return "No-risk play - " + turn + " - your " + Dollars(session.CashPrize) + " is safe";
+                    }
                     string prefix = session.LastQuestionCorrect == false ? "Question missed.  " : "";
                     if (session.QuestionPending)
                     {
@@ -196,7 +200,11 @@ namespace OtakuOfMoney
                         case GameOutcome.TargetUnreachable:
                             return "The target can no longer be reached.  You leave with " + Dollars(GameSession.ConsolationPrize);
                         case GameOutcome.WalkedAway:
-                            return "You leave with " + Dollars(session.CashPrize);
+                            string leave = "You leave with " + Dollars(session.CashPrize);
+                            if (!session.NoRiskPlayFinished) return leave;
+                            return session.NoRiskOutcome == GameOutcome.Won
+                                ? leave + ".  But the target WAS reached!"
+                                : leave + ".  Good choice - the target was not reached!";
                         default:
                             return "";
                     }
@@ -212,7 +220,17 @@ namespace OtakuOfMoney
             string summary = "Turn " + machine.Turn + ": " + MachineTitle(machine) + " held " + Yen(machine.Amount) +
                              " - banked " + Yen(machine.Banked.Value) + ".";
 
-            if (GameSession.IsQuestionTurn(machine.Turn ?? 0))
+            if (session.NoRiskPlay && session.Phase == GamePhase.GameOver)
+            {
+                summary += session.NoRiskOutcome == GameOutcome.Won
+                    ? "  No-risk play: the target was reached. Quitting cost the " + Dollars(GameSession.GrandPrize) + "."
+                    : "  No-risk play: the target was not reached. Quitting was the good choice.";
+            }
+            else if (session.CanStartNoRiskPlay)
+            {
+                summary += "  If time permits, play on with no risk to see if quitting was the good choice.";
+            }
+            else if (GameSession.IsQuestionTurn(machine.Turn ?? 0) && !session.NoRiskPlay)
             {
                 if (session.Phase == GamePhase.HostJudgement)
                 {

@@ -101,6 +101,11 @@ namespace OtakuOfMoney
             WalkAway.Text = "Quit with " + GameText.Dollars(session.CashPrize);
             PlayOn.Text = "Go On for " + GameText.Dollars(GameSession.GrandPrize);
 
+            // after a quit: play on with no risk (if time permits) or reveal the Cash Machines
+            bool quit = session.CanStartNoRiskPlay;
+            NoRiskPlay.Visible = quit;
+            RevealMachines.Visible = quit;
+
             string summary = GameText.LastTurnSummary(session);
             StatusLabel.Text = GameText.Headline(session) + (summary.Length > 0 ? "\n" + summary : "");
 
@@ -143,6 +148,20 @@ namespace OtakuOfMoney
             if (answer != DialogResult.Yes) return;
 
             session.WalkAway();
+            RefreshBoard();
+        }
+
+        private void NoRiskPlay_Click(object sender, EventArgs e)
+        {
+            // the contestant keeps the cash and plays on to see what would have happened
+            session.StartNoRiskPlay();
+            RefreshBoard();
+        }
+
+        private void RevealMachines_Click(object sender, EventArgs e)
+        {
+            // no time for the no-risk play: show what was in every Cash Machine
+            session.DeclineNoRiskPlay();
             RefreshBoard();
         }
 

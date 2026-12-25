@@ -49,6 +49,8 @@
             this.No = new System.Windows.Forms.Button();
             this.PlayOn = new System.Windows.Forms.Button();
             this.WalkAway = new System.Windows.Forms.Button();
+            this.NoRiskPlay = new System.Windows.Forms.Button();
+            this.RevealMachines = new System.Windows.Forms.Button();
             this.EnterHostButton = new System.Windows.Forms.Button();
             this.TopMenu.SuspendLayout();
             this.SuspendLayout();
@@ -356,6 +358,30 @@
             this.WalkAway.Visible = false;
             this.WalkAway.Click += new System.EventHandler(this.WalkAway_Click);
             // 
+            // NoRiskPlay
+            // 
+            this.NoRiskPlay.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.NoRiskPlay.Location = new System.Drawing.Point(130, 520);
+            this.NoRiskPlay.Name = "NoRiskPlay";
+            this.NoRiskPlay.Size = new System.Drawing.Size(225, 40);
+            this.NoRiskPlay.TabIndex = 40;
+            this.NoRiskPlay.Text = "Play On - No Risk";
+            this.NoRiskPlay.UseVisualStyleBackColor = true;
+            this.NoRiskPlay.Visible = false;
+            this.NoRiskPlay.Click += new System.EventHandler(this.NoRiskPlay_Click);
+            // 
+            // RevealMachines
+            // 
+            this.RevealMachines.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.RevealMachines.Location = new System.Drawing.Point(465, 520);
+            this.RevealMachines.Name = "RevealMachines";
+            this.RevealMachines.Size = new System.Drawing.Size(225, 40);
+            this.RevealMachines.TabIndex = 41;
+            this.RevealMachines.Text = "Reveal the Cash Machines";
+            this.RevealMachines.UseVisualStyleBackColor = true;
+            this.RevealMachines.Visible = false;
+            this.RevealMachines.Click += new System.EventHandler(this.RevealMachines_Click);
+            // 
             // EnterHostButton
             // 
             this.EnterHostButton.Location = new System.Drawing.Point(297, 618);
@@ -372,6 +398,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(820, 656);
             this.Controls.Add(this.EnterHostButton);
+            this.Controls.Add(this.RevealMachines);
+            this.Controls.Add(this.NoRiskPlay);
             this.Controls.Add(this.WalkAway);
             this.Controls.Add(this.PlayOn);
             this.Controls.Add(this.No);
@@ -444,6 +472,8 @@
         private System.Windows.Forms.Button No;
         private System.Windows.Forms.Button PlayOn;
         private System.Windows.Forms.Button WalkAway;
+        private System.Windows.Forms.Button NoRiskPlay;
+        private System.Windows.Forms.Button RevealMachines;
         private System.Windows.Forms.Button EnterHostButton;
     }
 }

@@ -84,6 +84,7 @@ namespace OtakuOfMoney
         private readonly int?[] bankedByTurn = new int?[TurnCount];
         private readonly int[] cardValues;
         private readonly GameData data;
+        private bool noRiskPlayDeclined;
 
         public GameSession(GameData data, Random random)
         {
@@ -216,12 +217,50 @@ namespace OtakuOfMoney
         }
 
         /// <summary>
+        /// True once the contestant, after quitting, plays on with no risk to see if quitting was the
+        /// good choice. The cash is safe: nothing that happens in the no-risk play changes it.
+        /// </summary>
+        public bool NoRiskPlay { get; private set; }
+
+        /// <summary>
+        /// How the no-risk play ended: Won = the target would have been reached, OutOfTurns or
+        /// TargetUnreachable = it would not. InProgress while it is being played or was never started.
+        /// </summary>
+        public GameOutcome NoRiskOutcome { get; private set; }
+
+        /// <summary>True when the no-risk play has been played to its end.</summary>
+        public bool NoRiskPlayFinished
+        {
+            get { return NoRiskPlay && NoRiskOutcome != GameOutcome.InProgress; }
+        }
+
+        /// <summary>
+        /// True right after the contestant quit: the host can start the no-risk play (if time permits)
+        /// or reveal the cash machines instead.
+        /// </summary>
+        public bool CanStartNoRiskPlay
+        {
+            get
+            {
+                return Phase == GamePhase.GameOver && Outcome == GameOutcome.WalkedAway &&
+                       !NoRiskPlay && !noRiskPlayDeclined;
+            }
+        }
+
+        /// <summary>
         /// True when the game has ended without the target being reached (out of turns, target out of
         /// reach, or the contestant quit): the amounts in all twenty cash machines are then revealed.
+        /// After a quit they stay hidden while the no-risk play can still be played, and they stay
+        /// hidden when the no-risk play reaches the target.
         /// </summary>
         public bool AmountsRevealed
         {
-            get { return Phase == GamePhase.GameOver && Outcome != GameOutcome.Won; }
+            get
+            {
+                if (Phase != GamePhase.GameOver || Outcome == GameOutcome.Won) return false;
+                if (Outcome != GameOutcome.WalkedAway) return true;
+                return noRiskPlayDeclined || (NoRiskPlayFinished && NoRiskOutcome != GameOutcome.Won);
+            }
         }
 
         /// <summary>The three cash card values in card order (thousands of yen).</summary>
@@ -230,7 +269,7 @@ namespace OtakuOfMoney
         /// <summary>True when the machine about to be chosen is for a question turn.</summary>
         public bool QuestionPending
         {
-            get { return Phase == GamePhase.ChoosingMachine && IsQuestionTurn(CurrentTurn); }
+            get { return Phase == GamePhase.ChoosingMachine && !NoRiskPlay && IsQuestionTurn(CurrentTurn); }
         }
 
         /// <summary>The loaded question for the turn about to be played, or null.</summary>
@@ -284,7 +323,8 @@ namespace OtakuOfMoney
             bankedByTurn[turn - 1] = banked;
             TurnsPlayed = turn;
 
-            if (IsQuestionTurn(turn))
+            // In the no-risk play the cash is already settled, so no more questions are asked.
+            if (IsQuestionTurn(turn) && !NoRiskPlay)
             {
                 QuestionCard question = data.GetQuestion(turn);
                 if (banked == 0)
@@ -331,6 +371,32 @@ namespace OtakuOfMoney
             Finish(GameOutcome.WalkedAway);
         }
 
+        /// <summary>
+        /// After a quit, and if time permits: the contestant plays the remaining turns with no risk to
+        /// see if the target would have been reached. The cash the contestant quit with does not change.
+        /// </summary>
+        public void StartNoRiskPlay()
+        {
+            if (!CanStartNoRiskPlay)
+            {
+                throw new InvalidOperationException("The no-risk play can only start right after the contestant quits.");
+            }
+            NoRiskPlay = true;
+            NoRiskOutcome = GameOutcome.InProgress;
+            LastQuestionCorrect = null;
+            Phase = GamePhase.ChoosingMachine;
+        }
+
+        /// <summary>After a quit there is no time for the no-risk play: the cash machines are revealed.</summary>
+        public void DeclineNoRiskPlay()
+        {
+            if (!CanStartNoRiskPlay)
+            {
+                throw new InvalidOperationException("The cash machines can only be revealed right after the contestant quits.");
+            }
+            noRiskPlayDeclined = true;
+        }
+
         private void ScoreQuestion(bool correct)
         {
             LastQuestionCorrect = correct;
@@ -358,7 +424,13 @@ namespace OtakuOfMoney
         private void ResolveTurn(int turn)
         {
             GameOutcome outcome = OutcomeOfTurn;
-            if (outcome != GameOutcome.InProgress)
+            if (NoRiskPlay)
+            {
+                // The contestant already quit: the outcome of the game and the cash stay as they are.
+                NoRiskOutcome = outcome;
+                Phase = outcome == GameOutcome.InProgress ? GamePhase.ChoosingMachine : GamePhase.GameOver;
+            }
+            else if (outcome != GameOutcome.InProgress)
             {
                 Finish(outcome);
             }

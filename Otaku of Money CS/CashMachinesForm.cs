@@ -110,8 +110,17 @@ namespace OtakuOfMoney
 
         private string DescribeTurn()
         {
+            if (session.CanStartNoRiskPlay)
+            {
+                return "The contestant quit. On the score board: play on with no risk (if time permits) " +
+                       "or reveal the cash machines.";
+            }
             if (session.Phase == GamePhase.GameOver)
             {
+                if (session.NoRiskPlayFinished && session.NoRiskOutcome == GameOutcome.Won)
+                {
+                    return "Game over. In the no-risk play the target was reached.";
+                }
                 return session.AmountsRevealed
                     ? "Game over. The target was not reached: the amounts in all the cash machines are revealed."
                     : "Game over.";
@@ -122,6 +131,11 @@ namespace OtakuOfMoney
             }
 
             string turn = "Turn " + session.CurrentTurn + " of " + GameSession.TurnCount;
+            if (session.NoRiskPlay)
+            {
+                return "NO-RISK PLAY - " + turn + ": the contestant chooses a cash machine. " +
+                       "The cash is safe and no more questions are asked.";
+            }
             if (!session.QuestionPending)
             {
                 return turn + ": the contestant chooses a cash machine.";
