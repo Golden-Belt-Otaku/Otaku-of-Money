@@ -71,6 +71,14 @@ namespace OtakuOfMoney
         public const int MachineCount = 20;
         public const int TurnCount = 10;
 
+        /// <summary>The turn of the first question.</summary>
+        public const int FirstQuestionTurn = 3;
+
+        /// <summary>
+        /// At least one correct answer of the first question holds this much or more (thousands of yen).
+        /// </summary>
+        public const int FirstQuestionMinimumAmount = 10;
+
         /// <summary>Cash for reaching the target.</summary>
         public const decimal GrandPrize = 100m;
 
@@ -95,6 +103,7 @@ namespace OtakuOfMoney
             // Each machine gets a different amount from ¥1,000 to ¥20,000, picked by the computer.
             int[] amounts = Enumerable.Range(1, MachineCount).ToArray();
             Shuffle(amounts, random);
+            GuaranteeFirstQuestionAmount(amounts, data.GetQuestion(FirstQuestionTurn), random);
             machines = new CashMachine[MachineCount];
             for (int i = 0; i < MachineCount; i++)
             {
@@ -107,6 +116,35 @@ namespace OtakuOfMoney
 
             Phase = GamePhase.ChoosingCard;
             Outcome = GameOutcome.InProgress;
+        }
+
+        /// <summary>
+        /// Makes sure that at least one correct answer of the first question (turn 3) holds
+        /// ¥10,000 or more, so the question is worth going for. The amounts are shuffled again until
+        /// that is true, which keeps every allowed arrangement equally likely.
+        /// Nothing is changed when the question has no answer list.
+        /// </summary>
+        private static void GuaranteeFirstQuestionAmount(int[] amounts, QuestionCard question, Random random)
+        {
+            if (question == null || !question.HasAnswerKey) return;
+
+            int[] answers = question.CorrectMachineNumbers.Select(number => number - 1).ToArray();
+            Func<bool> satisfied = () => answers.Any(index => amounts[index] >= FirstQuestionMinimumAmount);
+
+            for (int attempt = 0; attempt < 1000 && !satisfied(); attempt++)
+            {
+                Shuffle(amounts, random);
+            }
+
+            if (!satisfied())
+            {
+                // practically never reached: give one answer the amount of a machine that has enough
+                int answer = answers[random.Next(answers.Length)];
+                int rich = Array.FindIndex(amounts, amount => amount >= FirstQuestionMinimumAmount);
+                int swap = amounts[answer];
+                amounts[answer] = amounts[rich];
+                amounts[rich] = swap;
+            }
         }
 
         private static void Shuffle(int[] values, Random random)

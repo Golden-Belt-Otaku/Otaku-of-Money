@@ -37,7 +37,7 @@ The Game Viewing Screen fills a second monitor when there is one. Press **F11** 
 
 All files are plain text. Pick the cash machine names file when the program asks for it. Question files in the same folder are found by themselves; if one is missing the program asks for it.
 
-**Cash machine names** (for example `Cash Machines.txt`): twenty names, one per line. The first line is Cash Machine 1. The yen amounts are not in a file: the computer hides ¥1,000 to ¥20,000 in the machines at random for every contestant.
+**Cash machine names** (for example `Cash Machines.txt`): twenty names, one per line. The first line is Cash Machine 1. The yen amounts are not in a file: the computer hides ¥1,000 to ¥20,000 in the machines at random for every contestant. When the question for Cash Machine #3 lists its answers, at least one of those machines always holds ¥10,000 or more.
 
 **Questions** for the third, sixth and ninth cash machine:
 
@@ -54,8 +54,7 @@ A question file looks like this:
 Which of these cash machines is named after a Japanese voice actor?
 Megumi Hayashibara
 Masako Nozawa
-9
-10
+19
 ```
 
 * The first line is the question. It is shown on the Game Viewing Screen and on the host's Cash Machines window.

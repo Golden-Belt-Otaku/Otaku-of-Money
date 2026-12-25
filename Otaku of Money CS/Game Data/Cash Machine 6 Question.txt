@@ -1,6 +1,8 @@
-# Question for Cash Machine #6 (the sixth turn).
+# Question for Cash Machine #6 (the sixth turn). Six cash machines are a correct answer.
 Which of these cash machines is named after an anime studio?
 Studio Ghibli
 Kyoto Animation
 Madhouse
 Bones
+MAPPA
+Toei Animation
