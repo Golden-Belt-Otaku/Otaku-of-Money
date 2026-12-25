@@ -9,6 +9,7 @@ namespace OtakuOfMoney
         {
             InitializeComponent();
             PictureBox1.Image = GameResources.Logo;
+            Game.AddViewerMenu(TopMenu);
         }
 
         private void EnterHostForm_Load(object sender, EventArgs e)

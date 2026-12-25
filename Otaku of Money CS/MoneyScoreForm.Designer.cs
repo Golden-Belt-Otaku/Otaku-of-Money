@@ -45,13 +45,13 @@
             this.StillPossibleYen = new System.Windows.Forms.Label();
             this.StillPossible = new System.Windows.Forms.Label();
             this.StatusLabel = new System.Windows.Forms.Label();
-            this.Yes = new System.Windows.Forms.Button();
-            this.No = new System.Windows.Forms.Button();
-            this.PlayOn = new System.Windows.Forms.Button();
-            this.WalkAway = new System.Windows.Forms.Button();
-            this.NoRiskPlay = new System.Windows.Forms.Button();
-            this.RevealMachines = new System.Windows.Forms.Button();
-            this.EnterHostButton = new System.Windows.Forms.Button();
+            this.Yes = new OtakuOfMoney.DecisionButton();
+            this.No = new OtakuOfMoney.DecisionButton();
+            this.PlayOn = new OtakuOfMoney.DecisionButton();
+            this.WalkAway = new OtakuOfMoney.DecisionButton();
+            this.NoRiskPlay = new OtakuOfMoney.DecisionButton();
+            this.RevealMachines = new OtakuOfMoney.DecisionButton();
+            this.EnterHostButton = new OtakuOfMoney.DecisionButton();
             this.TopMenu.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -468,12 +468,12 @@
         private System.Windows.Forms.Label StillPossibleYen;
         private System.Windows.Forms.Label StillPossible;
         private System.Windows.Forms.Label StatusLabel;
-        private System.Windows.Forms.Button Yes;
-        private System.Windows.Forms.Button No;
-        private System.Windows.Forms.Button PlayOn;
-        private System.Windows.Forms.Button WalkAway;
-        private System.Windows.Forms.Button NoRiskPlay;
-        private System.Windows.Forms.Button RevealMachines;
-        private System.Windows.Forms.Button EnterHostButton;
+        private OtakuOfMoney.DecisionButton Yes;
+        private OtakuOfMoney.DecisionButton No;
+        private OtakuOfMoney.DecisionButton PlayOn;
+        private OtakuOfMoney.DecisionButton WalkAway;
+        private OtakuOfMoney.DecisionButton NoRiskPlay;
+        private OtakuOfMoney.DecisionButton RevealMachines;
+        private OtakuOfMoney.DecisionButton EnterHostButton;
     }
 }

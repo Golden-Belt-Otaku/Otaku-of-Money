@@ -192,6 +192,10 @@ namespace OtakuOfMoney
         /// </summary>
         public bool? LastQuestionCorrect { get; private set; }
 
+        // What BeginTurn replaced, so that CancelTurn can put it back.
+        private CashMachine machineBeforeTurn;
+        private bool? questionResultBeforeTurn;
+
         /// <summary>Amount banked on a turn (1 to 10) in thousands of yen, or null if not played yet.</summary>
         public int? BankedOnTurn(int turn)
         {
@@ -380,12 +384,31 @@ namespace OtakuOfMoney
             CashMachine machine = machines[machineIndex];
             if (machine.Used) throw new InvalidOperationException("That cash machine has already been played.");
 
+            machineBeforeTurn = ActiveMachine;
+            questionResultBeforeTurn = LastQuestionCorrect;
+
             machine.Used = true;
             machine.Turn = CurrentTurn;
             ActiveMachine = machine;
             LastQuestionCorrect = null;
             Phase = GamePhase.MachineRunning;
             return machine;
+        }
+
+        /// <summary>
+        /// The host clicked the wrong machine and takes it back before the machine was started:
+        /// the machine is in play again and the game is where it was before <see cref="BeginTurn"/>.
+        /// </summary>
+        public void CancelTurn()
+        {
+            Require(GamePhase.MachineRunning);
+            CashMachine machine = ActiveMachine;
+
+            machine.Used = false;
+            machine.Turn = null;
+            ActiveMachine = machineBeforeTurn;
+            LastQuestionCorrect = questionResultBeforeTurn;
+            Phase = GamePhase.ChoosingMachine;
         }
 
         /// <summary>

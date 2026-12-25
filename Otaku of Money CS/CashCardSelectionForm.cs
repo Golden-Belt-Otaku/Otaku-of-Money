@@ -7,10 +7,23 @@ namespace OtakuOfMoney
     {
         private readonly GameSession session;
 
+        // The window opens under the mouse: the second click of a double click on "Game Start"
+        // must not choose a cash card (see ClickGuard).
+        private readonly ClickGuard clickGuard = new ClickGuard();
+
+        private bool leavingToScoreBoard;
+
         public CashCardSelectionForm()
         {
             InitializeComponent();
             session = Game.Session;
+            Game.AddViewerMenu(TopMenu);
+        }
+
+        protected override void OnShown(EventArgs e)
+        {
+            base.OnShown(e);
+            clickGuard.Restart();
         }
 
         private void CashCardSelectionForm_Load(object sender, EventArgs e)
@@ -37,6 +50,7 @@ namespace OtakuOfMoney
         /// <summary>The contestant runs a cash card through the reader: its value becomes the target.</summary>
         private void SwipeCard(int cardIndex)
         {
+            if (clickGuard.TooSoon) return;
             session.ChooseCard(cardIndex);
 
             // set target on screen to display
@@ -61,12 +75,28 @@ namespace OtakuOfMoney
             new MoneyScoreForm().Show();
 
             // close Cash card selection
+            leavingToScoreBoard = true;
             Close();
+        }
+
+        protected override void OnFormClosing(FormClosingEventArgs e)
+        {
+            // closing this last host window ends the program: ask first once the contestant has a target
+            if (e.CloseReason == CloseReason.UserClosing && !leavingToScoreBoard && session.Phase != GamePhase.ChoosingCard)
+            {
+                DialogResult answer = MessageBox.Show(this,
+                    "The contestant has chosen a cash card. Close the program and lose this game?",
+                    Text, MessageBoxButtons.YesNo, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2);
+                if (answer != DialogResult.Yes) e.Cancel = true;
+            }
+
+            base.OnFormClosing(e);
         }
 
         private void ExitToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            Game.ExitShow();
+            // the same way out as the X: the program ends when this last host window has closed
+            Close();
         }
     }
 }
