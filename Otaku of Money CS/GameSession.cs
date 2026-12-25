@@ -263,6 +263,33 @@ namespace OtakuOfMoney
             }
         }
 
+        /// <summary>
+        /// True after the ninth machine while the last machine is still to be chosen: the host is told
+        /// what is in every remaining machine and what it would mean. It stays true after a quit while
+        /// the no-risk play can still be started, and it is false while the last machine is running
+        /// (see <see cref="LastMachineRunning"/>).
+        /// </summary>
+        public bool FinalMachineKnownToHost
+        {
+            get
+            {
+                if (TurnsPlayed != TurnCount - 1 || Phase == GamePhase.MachineRunning) return false;
+                return Phase != GamePhase.GameOver || CanStartNoRiskPlay;
+            }
+        }
+
+        /// <summary>True while the tenth and last machine is running.</summary>
+        public bool LastMachineRunning
+        {
+            get { return TurnsPlayed == TurnCount - 1 && Phase == GamePhase.MachineRunning; }
+        }
+
+        /// <summary>True if banking everything in the machine would reach the target (victory).</summary>
+        public bool WouldReachTarget(CashMachine machine)
+        {
+            return machine.Amount >= Needed;
+        }
+
         /// <summary>The three cash card values in card order (thousands of yen).</summary>
         public IReadOnlyList<int> CardValues { get { return cardValues; } }
 

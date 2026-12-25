@@ -80,6 +80,13 @@ namespace OtakuOfMoney
                 CashMachine machine = session.Machines[i];
                 Button button = machineButtons[i];
 
+                // hide the Cash Machines that have been played
+                button.Visible = !machine.Used;
+                button.Enabled = selectable;
+                button.Text = machine.Number + "\n" + machine.Name;
+                button.BackColor = SystemColors.Control;
+                button.UseVisualStyleBackColor = true;
+
                 if (session.AmountsRevealed)
                 {
                     // the target was not reached: reveal what was in every Cash Machine
@@ -87,21 +94,18 @@ namespace OtakuOfMoney
                                   (machine.Used ? "\n(played)" : "");
                     button.Visible = true;
                 }
-                else
+                else if (session.FinalMachineKnownToHost && !machine.Used)
                 {
-                    // hide the Cash Machines that have been played
-                    button.Visible = !machine.Used;
+                    // after the ninth machine the host knows what is left: victory or defeat
+                    bool victory = session.WouldReachTarget(machine);
+                    // the verdict goes on the first line so a long name cannot push it off the button
+                    button.Text = machine.Number + " - " + GameText.Yen(machine.Amount) +
+                                  (victory ? " - VICTORY" : " - DEFEAT") + "\n" + machine.Name;
+                    button.BackColor = victory ? Color.LightGreen : Color.LightCoral;
                 }
-                button.Enabled = selectable;
-
-                if (session.IsCorrectAnswerForPendingQuestion(machine))
+                else if (session.IsCorrectAnswerForPendingQuestion(machine))
                 {
                     button.BackColor = Color.LightGreen;
-                }
-                else
-                {
-                    button.BackColor = SystemColors.Control;
-                    button.UseVisualStyleBackColor = true;
                 }
             }
 
@@ -109,6 +113,31 @@ namespace OtakuOfMoney
         }
 
         private string DescribeTurn()
+        {
+            string text = DescribeTurnCore();
+
+            if (session.LastMachineRunning)
+            {
+                // host only: what the machine that is running now can do
+                CashMachine running = session.ActiveMachine;
+                return text + "\nLAST MACHINE (host only): " + GameText.MachineTitle(running) + " holds " +
+                       GameText.Yen(running.Amount) + " and the contestant needs " + GameText.Yen(session.Needed) + ": " +
+                       (session.WouldReachTarget(running)
+                            ? "VICTORY if it is stopped at " + GameText.Yen(session.Needed) + " or more."
+                            : "DEFEAT - it does not hold enough.");
+            }
+
+            if (!session.FinalMachineKnownToHost) return text;
+
+            // host only: what the last machine can do
+            int left = session.Machines.Count(m => !m.Used);
+            int winners = session.Machines.Count(m => !m.Used && session.WouldReachTarget(m));
+            return text + "\nLAST MACHINE (host only): the contestant needs " + GameText.Yen(session.Needed) + ". " +
+                   winners + " of the " + left + " machines left hold enough: green = victory, red = defeat. " +
+                   "The contestant must still stop the machine at " + GameText.Yen(session.Needed) + " or more.";
+        }
+
+        private string DescribeTurnCore()
         {
             if (session.CanStartNoRiskPlay)
             {

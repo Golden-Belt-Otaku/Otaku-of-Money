@@ -68,5 +68,6 @@ Masako Nozawa
 * Stopping a machine banks the amount on its display. A machine that reaches its limit without being stopped shuts off and banks nothing.
 * Turns 3, 6 and 9 are question turns. Choosing a correct machine **and** banking money on it moves the cash up one step: **$12.50**, then **$25**, then **$50**. After a question turn, a contestant with cash can quit with it or go on for the $100.
 * After a quit the host can choose **Play On - No Risk** (if time permits): the contestant plays the remaining turns to see whether the target would have been reached. The cash from the quit is safe and no more questions are asked. **Reveal the Cash Machines** skips it.
+* After the ninth machine, the host's Cash Machines window (never the Game Viewing Screen) shows what is in every machine that is left and whether it means victory (green) or defeat (red).
 * When the target is not reached, the amounts in all twenty cash machines are revealed on both screens.
 * Ten turns without reaching the target, or a target that the remaining machines can no longer reach, ends the game with **$10**.
