@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net481</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>9.0</LangVersion>
+    <RootNamespace>OtakuOfMoney</RootNamespace>
+    <AssemblyName>Otaku of Money</AssemblyName>
+    <AssemblyTitle>Otaku of Money</AssemblyTitle>
+    <Product>Otaku of Money</Product>
+    <Description>The Otaku of Money game show: stop the cash machines, answer the otaku questions and reach the target.</Description>
+    <Copyright>Copyright © 2023-2026</Copyright>
+    <Version>4.0.0</Version>
+    <AssemblyVersion>4.0.0.0</AssemblyVersion>
+    <FileVersion>4.0.0.0</FileVersion>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Otaku of Money.jpg" LogicalName="OtakuOfMoney.Logo.jpg" />
+    <EmbeddedResource Include="Resources\The Otaku of Money Theme.wav" LogicalName="OtakuOfMoney.Theme.wav" />
+    <Content Include="Game Data\*.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

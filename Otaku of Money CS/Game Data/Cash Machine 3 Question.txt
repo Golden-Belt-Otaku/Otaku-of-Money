@@ -1,0 +1,10 @@
+# Question for Cash Machine #3 (the third turn).
+# The first line that is not blank and does not start with # is the question.
+# Every line after it is a correct answer: a cash machine name exactly as it
+# appears in the cash machine names file, or a cash machine number (1-20).
+# Leave the answers out and the host judges the answer with Yes / No.
+Which of these cash machines is named after a Japanese voice actor?
+Megumi Hayashibara
+Masako Nozawa
+Mamoru Miyano
+Kana Hanazawa
