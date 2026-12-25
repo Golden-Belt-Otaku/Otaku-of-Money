@@ -2,10 +2,14 @@
 ; SEE THE DOCUMENTATION FOR DETAILS ON CREATING INNO SETUP SCRIPT FILES!
 
 #define MyAppName "Otaku of Money"
-#define MyAppVersion "3.1"
+#define MyAppVersion "4.0"
 #define MyAppPublisher "Golden Belt Otaku LLC"
 #define MyAppURL "https://goldenbeltotaku.com"
 #define MyAppExeName "Otaku of Money.exe"
+; The C# version. Build it first:
+;   dotnet build "Otaku of Money CS\Otaku of Money CS.csproj" -c Release
+; The path is relative to the folder of this script.
+#define MyAppBuildDir "..\Otaku of Money CS\bin\Release\net481"
 #define MyAppAssocName MyAppName + ""
 #define MyAppAssocExt ".myp"
 #define MyAppAssocKey StringChange(MyAppAssocName, " ", "") + MyAppAssocExt
@@ -38,7 +42,10 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
-Source: "C:\Users\flax_\source\repos\Otaku-of-Money\Otaku of Money\bin\Release\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{#MyAppBuildDir}\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{#MyAppBuildDir}\{#MyAppExeName}.config"; DestDir: "{app}"; Flags: ignoreversion
+; Sample cash machine names and the questions for Cash Machine #3, #6 and #9
+Source: "{#MyAppBuildDir}\Game Data\*.txt"; DestDir: "{app}\Game Data"; Flags: ignoreversion
 ; NOTE: Don't use "Flags: ignoreversion" on any shared system files
 
 [Registry]
