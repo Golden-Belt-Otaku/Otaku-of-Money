@@ -7,7 +7,6 @@ The Otaku of Money Software
 | --- | --- |
 | `Otaku of Money` | The original Visual Basic version. |
 | `Otaku of Money CS` | The C# version (Windows Forms, .NET Framework 4.8), built on the Visual Basic version. |
-| `Otaku of Money Setup` | The Inno Setup installer script. |
 | `Otaku of Money Package` | The packaging project (Desktop Bridge) that puts the C# version in an MSIX package. |
 
 ## The C# version
