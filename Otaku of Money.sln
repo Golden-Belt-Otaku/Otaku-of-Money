@@ -3,8 +3,6 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.6.33417.168
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Otaku of Money", "Otaku of Money\Otaku of Money.vbproj", "{DE41E2A0-2A29-497B-BE14-C6F616467BB0}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Otaku of Money CS", "Otaku of Money CS\Otaku of Money CS.csproj", "{50F32C02-4F72-463A-947C-F8D333A61527}"
 EndProject
 Project("{C7167F0D-BC9F-4E6E-AFE1-012C56B48DB5}") = "Otaku of Money Package", "Otaku of Money Package\Otaku of Money Package.wapproj", "{D3C229B8-A547-4569-B705-B7994D7EF871}"
@@ -19,18 +17,6 @@ Global
 		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Debug|x64.Build.0 = Debug|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Debug|x86.ActiveCfg = Debug|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Debug|x86.Build.0 = Debug|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Release|Any CPU.Build.0 = Release|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Release|x64.ActiveCfg = Release|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Release|x64.Build.0 = Release|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Release|x86.ActiveCfg = Release|Any CPU
-		{DE41E2A0-2A29-497B-BE14-C6F616467BB0}.Release|x86.Build.0 = Release|Any CPU
 		{50F32C02-4F72-463A-947C-F8D333A61527}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{50F32C02-4F72-463A-947C-F8D333A61527}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{50F32C02-4F72-463A-947C-F8D333A61527}.Debug|x64.ActiveCfg = Debug|Any CPU
