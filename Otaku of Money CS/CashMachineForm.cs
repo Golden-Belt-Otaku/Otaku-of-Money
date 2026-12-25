@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Drawing;
 using System.Windows.Forms;
 
 namespace OtakuOfMoney
@@ -25,9 +26,9 @@ namespace OtakuOfMoney
 
         // A second click right after the button changed its meaning is ignored, so a double click on
         // Start cannot stop the machine at once and a late "Stop!" cannot land on the next button.
-        private const int ClickGuardMilliseconds = 600;
-        private readonly System.Diagnostics.Stopwatch sinceStepChange = System.Diagnostics.Stopwatch.StartNew();
-        private bool firstClick = true;
+        // It also covers the moment the window opens: it appears under the mouse, so the second click
+        // of a double click on a cash machine would otherwise start this machine.
+        private readonly ClickGuard clickGuard = new ClickGuard();
 
         public CashMachineForm(CashMachine machine, int turn)
         {
@@ -35,6 +36,10 @@ namespace OtakuOfMoney
             this.machine = machine;
 
             Text = "Cash Machine - Turn " + turn;
+
+            // The Designer's size ends up without a title bar (ControlBox is off and the title is set
+            // last), so the title bar would otherwise be taken out of it and cut off the lowest button.
+            ClientSize = new Size(ClientSize.Width, WrongMachineButton.Bottom + 12);
             MachineName.Text = GameText.MachineTitle(machine);
             CashMachine.Text = GameText.Yen(0);
             Status.Text = "Press Start when the contestant is ready.";
@@ -46,22 +51,46 @@ namespace OtakuOfMoney
         /// <summary>True once the machine has shut off and the turn can be scored.</summary>
         public bool Finished { get { return step == Step.Finished; } }
 
+        /// <summary>True when the host took the machine back before starting it: the turn was not played.</summary>
+        public bool Cancelled { get; private set; }
+
         private void CashMachineForm_Load(object sender, EventArgs e)
         {
             // show the Cash Machine on the Player Screen
             Game.Viewer.ShowMachine(machine);
         }
 
+        protected override void OnShown(EventArgs e)
+        {
+            base.OnShown(e);
+            clickGuard.Restart();
+        }
+
+        /// <summary>The host clicked the wrong machine: nothing has happened yet, so it can be taken back.</summary>
+        private void WrongMachineButton_Click(object sender, EventArgs e)
+        {
+            if (clickGuard.TooSoon || step != Step.Ready) return;
+
+            Cancelled = true;
+            Close();
+        }
+
         private void MasterButton_Click(object sender, EventArgs e)
         {
-            if (!firstClick && sinceStepChange.ElapsedMilliseconds < ClickGuardMilliseconds) return;
-            firstClick = false;
-            sinceStepChange.Restart();
+            if (clickGuard.TooSoon) return;
+
+            // Until the first 1,000 yen is on the display there is nothing to stop: a click then is a
+            // slip of the host and would bank nothing and spend the machine. (It does not restart the
+            // guard time either, so a real "Stop!" right after it still counts.)
+            if (step == Step.Counting && moneyAmount == 0) return;
+
+            clickGuard.Restart();
 
             switch (step)
             {
                 case Step.Ready:
-                    // start the MoneyClock
+                    // start the MoneyClock: from here on the machine cannot be taken back
+                    WrongMachineButton.Visible = false;
                     step = Step.Counting;
                     MasterButton.Text = "STOP!!!!";
                     Status.Text = "Counting...";
@@ -102,10 +131,14 @@ namespace OtakuOfMoney
             }
         }
 
-        /// <summary>The window cannot be closed (Alt+F4) while the machine is running: the turn would be lost.</summary>
+        /// <summary>
+        /// The window cannot be closed (Alt+F4, or a close sent by another program) while the machine
+        /// is running: the turn would be lost and the score board would wait for it for ever.
+        /// </summary>
         protected override void OnFormClosing(FormClosingEventArgs e)
         {
-            if (e.CloseReason == CloseReason.UserClosing && step != Step.Finished)
+            bool fromOutside = e.CloseReason == CloseReason.UserClosing || e.CloseReason == CloseReason.TaskManagerClosing;
+            if (fromOutside && step != Step.Finished && !Cancelled)
             {
                 e.Cancel = true;
             }
@@ -133,7 +166,7 @@ namespace OtakuOfMoney
         private void ShutOff()
         {
             step = Step.Finished;
-            sinceStepChange.Restart();
+            clickGuard.Restart();
 
             string result;
             if (stopped && BankedAmount > 0)
@@ -142,6 +175,7 @@ namespace OtakuOfMoney
             }
             else if (stopped)
             {
+                // cannot happen while STOP is ignored until the first 1,000 yen; kept for a change of that rule
                 result = "The machine held " + GameText.Yen(machine.Amount) + ".  Nothing banked.";
             }
             else

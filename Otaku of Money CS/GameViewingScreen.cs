@@ -30,6 +30,7 @@ namespace OtakuOfMoney
         private readonly List<Font> scaledFonts = new List<Font>();
 
         private bool fullScreen;
+        private int screensSeen = Screen.AllScreens.Length;
         private FormBorderStyle windowedBorder;
         private FormWindowState windowedState;
         private Rectangle windowedBounds;
@@ -46,6 +47,15 @@ namespace OtakuOfMoney
             RememberDesignFonts(this);
             PlaceOnPlayerMonitor();
             ShowLogoView();
+
+            // a projector that is connected, or lost, during the show
+            Microsoft.Win32.SystemEvents.DisplaySettingsChanged += Displays_Changed;
+        }
+
+        protected override void OnFormClosed(FormClosedEventArgs e)
+        {
+            Microsoft.Win32.SystemEvents.DisplaySettingsChanged -= Displays_Changed;
+            base.OnFormClosed(e);
         }
 
         /// <summary>The host keeps the keyboard: showing the Player Screen does not take the focus.</summary>
@@ -263,30 +273,103 @@ namespace OtakuOfMoney
 
         // ---------------------------------------------------------------- window
 
+        /// <summary>The second monitor (the projector), or null when Windows has only one screen.</summary>
+        private static Screen FindPlayerMonitor()
+        {
+            return Screen.AllScreens.FirstOrDefault(screen => !screen.Primary);
+        }
+
         /// <summary>With a second monitor (the projector), the Player Screen fills it.</summary>
         private void PlaceOnPlayerMonitor()
         {
-            Screen projector = Screen.AllScreens.FirstOrDefault(screen => !screen.Primary);
-            if (projector == null) return;
-
-            StartPosition = FormStartPosition.Manual;
-            Location = new Point(projector.WorkingArea.Left + 40, projector.WorkingArea.Top + 40);
-            SetFullScreen(true);
+            MoveToPlayerMonitor();
         }
 
-        private void SetFullScreen(bool enable)
+        /// <summary>
+        /// Puts the screen on the second monitor, full screen, wherever it is now. Returns false when
+        /// Windows has no second screen (one screen, or the projector set to Duplicate).
+        /// </summary>
+        public bool MoveToPlayerMonitor()
+        {
+            Screen projector = FindPlayerMonitor();
+            if (projector == null) return false;
+
+            // leave full screen first: it belongs to the screen the window was on
+            SetFullScreen(false);
+            WindowState = FormWindowState.Normal;
+            StartPosition = FormStartPosition.Manual;
+            Location = new Point(projector.WorkingArea.Left + 40, projector.WorkingArea.Top + 40);
+            SetFullScreen(true, projector);
+            return true;
+        }
+
+        /// <summary>Full screen on or off, for the host's menu: F11 only works on this window itself.</summary>
+        public void ToggleFullScreen()
+        {
+            SetFullScreen(!fullScreen);
+        }
+
+        private void Displays_Changed(object sender, EventArgs e)
+        {
+            if (IsDisposed || !IsHandleCreated) return;
+            BeginInvoke(new Action(FollowTheDisplays));
+        }
+
+        /// <summary>
+        /// A projector was connected: the screen goes to it. The projector was lost: Windows has put
+        /// the screen on the host's monitor, where it must not stay full screen over the host windows.
+        /// </summary>
+        private void FollowTheDisplays()
+        {
+            if (IsDisposed) return;
+
+            // Only a second screen that has just appeared moves the window. The event also comes for a
+            // change of resolution, and a screen the host placed by hand must stay where it was put.
+            int screens = Screen.AllScreens.Length;
+            bool projectorAppeared = screensSeen < 2 && screens >= 2;
+            screensSeen = screens;
+
+            if (FindPlayerMonitor() != null)
+            {
+                if (projectorAppeared && Screen.FromControl(this).Primary)
+                {
+                    MoveToPlayerMonitor();
+                }
+                else if (fullScreen)
+                {
+                    // the same monitor, but its size may have changed
+                    Bounds = Screen.FromControl(this).Bounds;
+                }
+                return;
+            }
+
+            SetFullScreen(false);
+
+            // the window may have been left where the lost monitor was
+            Point centre = new Point(Left + Width / 2, Top + Height / 2);
+            if (!Screen.AllScreens.Any(screen => screen.WorkingArea.Contains(centre)))
+            {
+                Rectangle area = Screen.PrimaryScreen.WorkingArea;
+                WindowState = FormWindowState.Normal;
+                Location = new Point(area.Left + 40, area.Top + 40);
+            }
+        }
+
+        private void SetFullScreen(bool enable, Screen screen = null)
         {
             if (enable == fullScreen) return;
 
             if (enable)
             {
                 windowedBorder = FormBorderStyle;
-                windowedState = WindowState;
+
+                // a minimised screen must not go back to minimised when full screen is switched off
+                windowedState = WindowState == FormWindowState.Minimized ? FormWindowState.Normal : WindowState;
                 windowedBounds = WindowState == FormWindowState.Normal ? Bounds : RestoreBounds;
 
                 WindowState = FormWindowState.Normal;
                 FormBorderStyle = FormBorderStyle.None;
-                Bounds = Screen.FromRectangle(windowedBounds).Bounds;
+                Bounds = (screen ?? Screen.FromRectangle(windowedBounds)).Bounds;
             }
             else
             {

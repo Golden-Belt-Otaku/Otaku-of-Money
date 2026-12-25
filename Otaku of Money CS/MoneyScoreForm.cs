@@ -13,14 +13,38 @@ namespace OtakuOfMoney
         private readonly GameSession session;
         private readonly Label[] moneyLabels;
         private CashMachinesForm cashMachines;
-        private bool closing;
         private bool leavingToEnterHost;
+
+        // Windows open and close under the mouse on this screen: see ClickGuard.
+        private readonly ClickGuard clickGuard = new ClickGuard();
 
         public MoneyScoreForm()
         {
             InitializeComponent();
             session = Game.Session;
             moneyLabels = new[] { Money1, Money2, Money3, Money4, Money5, Money6, Money7, Money8, Money9, Money10 };
+
+            // Yes, No, Go On, Quit and the other buttons that decide something are DecisionButtons:
+            // they never have the keyboard focus, so a key meant for the cash machine cannot press them.
+
+            Game.AddViewerMenu(TopMenu, ReportToHost);
+        }
+
+        /// <summary>
+        /// A message for the host. While a cash machine is running no message box is opened: it would
+        /// lock the STOP button while the machine goes on counting.
+        /// </summary>
+        private void ReportToHost(string message)
+        {
+            if (session.Phase == GamePhase.MachineRunning)
+            {
+                StatusLabel.Text = message;
+            }
+            else
+            {
+                MessageBox.Show(this, message, "Game Viewing Screen", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                clickGuard.Restart();
+            }
         }
 
         private void MoneyScoreForm_Load(object sender, EventArgs e)
@@ -35,6 +59,7 @@ namespace OtakuOfMoney
             cashMachines.Location = new Point(Math.Min(Right + 6, Math.Max(area.Left, area.Right - cashMachines.Width)), Top);
             cashMachines.Show(this);
 
+            clickGuard.Restart();
             RefreshBoard();
         }
 
@@ -43,17 +68,46 @@ namespace OtakuOfMoney
         {
             if (session.Phase != GamePhase.ChoosingMachine) return;
 
+            // the second click of a double click on "Back to the Scores" lands on the machine under it
+            if (clickGuard.TooSoon) return;
+
             CashMachine machine = session.BeginTurn(machineIndex);
             RefreshBoard(updateViewer: false);
 
             var machineWindow = new CashMachineForm(machine, session.CurrentTurn);
             machineWindow.FormClosed += (s, e) =>
             {
-                if (closing || IsDisposed || !machineWindow.Finished) return;
+                // When the machine closes with the score board, with the program or with Windows, the
+                // game is ending and there is nothing to score. Every other close is the turn's end.
+                if (IsDisposed ||
+                    e.CloseReason == CloseReason.FormOwnerClosing ||
+                    e.CloseReason == CloseReason.ApplicationExitCall ||
+                    e.CloseReason == CloseReason.WindowsShutDown) return;
+                clickGuard.Restart();
 
-                // transfer Banked Amount to Game Board
-                session.CompleteTurn(machineWindow.BankedAmount);
+                if (machineWindow.Cancelled)
+                {
+                    // wrong machine: it goes back in play and the contestant chooses again
+                    session.CancelTurn();
+                }
+                else if (machineWindow.Finished)
+                {
+                    // transfer Banked Amount to Game Board
+                    session.CompleteTurn(machineWindow.BankedAmount);
+                }
+                else
+                {
+                    return;
+                }
+
                 RefreshBoard();
+
+                // The keyboard comes to the score board, where no key does anything. Windows would
+                // otherwise give it to the window the host clicked last, the Cash Machines.
+                Activate();
+
+                // drawing both screens took part of the guard time: it counts from the finished board
+                clickGuard.Restart();
             };
 
             // put the running machine in the middle of the Cash Machines window
@@ -106,6 +160,9 @@ namespace OtakuOfMoney
             NoRiskPlay.Visible = quit;
             RevealMachines.Visible = quit;
 
+            // leaving asks a question, and a question box would lock the running machine's STOP button
+            EnterHostButton.Enabled = session.Phase != GamePhase.MachineRunning;
+
             string summary = GameText.LastTurnSummary(session);
             StatusLabel.Text = GameText.Headline(session) + (summary.Length > 0 ? "\n" + summary : "");
 
@@ -113,6 +170,10 @@ namespace OtakuOfMoney
             {
                 cashMachines.RefreshMachines();
             }
+
+            // No button keeps the keyboard focus between decisions: a key that is still held down from
+            // working the cash machine must not answer the next question.
+            ActiveControl = null;
 
             if (updateViewer)
             {
@@ -123,28 +184,36 @@ namespace OtakuOfMoney
 
         private void Yes_Click(object sender, EventArgs e)
         {
+            if (clickGuard.TooSoon) return;
             session.ApplyHostJudgement(true);
             RefreshBoard();
         }
 
         private void No_Click(object sender, EventArgs e)
         {
+            if (clickGuard.TooSoon) return;
             session.ApplyHostJudgement(false);
             RefreshBoard();
         }
 
         private void PlayOn_Click(object sender, EventArgs e)
         {
+            if (clickGuard.TooSoon) return;
             session.GoOn();
             RefreshBoard();
         }
 
         private void WalkAway_Click(object sender, EventArgs e)
         {
+            if (clickGuard.TooSoon) return;
+
             // quitting cannot be taken back
             DialogResult answer = MessageBox.Show(this,
                 "The contestant quits with " + GameText.Dollars(session.CashPrize) + ". Is that final?",
                 "Quit", MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2);
+
+            // the box has closed under the mouse, and after a Yes two new buttons appear
+            clickGuard.Restart();
             if (answer != DialogResult.Yes) return;
 
             session.WalkAway();
@@ -153,6 +222,8 @@ namespace OtakuOfMoney
 
         private void NoRiskPlay_Click(object sender, EventArgs e)
         {
+            if (clickGuard.TooSoon) return;
+
             // the contestant keeps the cash and plays on to see what would have happened
             session.StartNoRiskPlay();
             RefreshBoard();
@@ -160,6 +231,8 @@ namespace OtakuOfMoney
 
         private void RevealMachines_Click(object sender, EventArgs e)
         {
+            if (clickGuard.TooSoon) return;
+
             // no time for the no-risk play: show what was in every Cash Machine
             session.DeclineNoRiskPlay();
             RefreshBoard();
@@ -167,11 +240,15 @@ namespace OtakuOfMoney
 
         private void EnterHostButton_Click(object sender, EventArgs e)
         {
+            if (clickGuard.TooSoon || session.Phase == GamePhase.MachineRunning) return;
+
             if (session.Phase != GamePhase.GameOver)
             {
+                // leaving cannot be taken back: No is the answer Enter and Space give
                 DialogResult answer = MessageBox.Show(this,
                     "The game is not over yet. Leave this game and go back to Enter Host?",
-                    "Back to Enter Host", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    "Back to Enter Host", MessageBoxButtons.YesNo, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2);
+                clickGuard.Restart();
                 if (answer != DialogResult.Yes) return;
             }
 
@@ -183,28 +260,44 @@ namespace OtakuOfMoney
             Close();
         }
 
+        protected override void OnShown(EventArgs e)
+        {
+            base.OnShown(e);
+
+            // opening the board and drawing both screens took part of the guard time
+            clickGuard.Restart();
+        }
+
         protected override void OnFormClosing(FormClosingEventArgs e)
         {
-            // closing the score board with its X ends the program: ask first while a game is being played
-            if (e.CloseReason == CloseReason.UserClosing && !leavingToEnterHost && session.Phase != GamePhase.GameOver)
+            bool closeRequest = e.CloseReason == CloseReason.UserClosing || e.CloseReason == CloseReason.TaskManagerClosing;
+            if (closeRequest && session.Phase == GamePhase.MachineRunning)
+            {
+                // No question here: a question box would lock the STOP button while the machine goes on
+                // counting. A machine that was not started yet can be taken back in its own window.
+                e.Cancel = true;
+                StatusLabel.Text = "A cash machine is open. Finish it, or take it back in its window, before closing the score board.";
+            }
+            // closing the score board with its X or with File - Exit ends the program:
+            // ask first while a game is being played
+            else if (e.CloseReason == CloseReason.UserClosing && !leavingToEnterHost && session.Phase != GamePhase.GameOver)
             {
                 DialogResult answer = MessageBox.Show(this,
                     "The game is not over yet. Close the score board and end the program?",
                     "Money Score", MessageBoxButtons.YesNo, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2);
+                clickGuard.Restart();
                 if (answer != DialogResult.Yes) e.Cancel = true;
             }
 
+            // the Cash Machines windows are owned by this window and close with it
             base.OnFormClosing(e);
-            if (!e.Cancel)
-            {
-                // the Cash Machines windows are owned by this window and close with it
-                closing = true;
-            }
         }
 
         private void ExitToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            Game.ExitShow();
+            // the same way out as the X: it asks first while a game is being played,
+            // and the program ends when this last host window has closed
+            Close();
         }
     }
 }

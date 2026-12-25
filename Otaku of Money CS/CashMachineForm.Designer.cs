@@ -26,6 +26,7 @@
             this.Banked = new System.Windows.Forms.Label();
             this.Status = new System.Windows.Forms.Label();
             this.MasterButton = new System.Windows.Forms.Button();
+            this.WrongMachineButton = new System.Windows.Forms.Button();
             this.MoneyClock = new System.Windows.Forms.Timer(this.components);
             this.SuspendLayout();
             // 
@@ -92,6 +93,16 @@
             this.MasterButton.UseVisualStyleBackColor = true;
             this.MasterButton.Click += new System.EventHandler(this.MasterButton_Click);
             // 
+            // WrongMachineButton
+            // 
+            this.WrongMachineButton.Location = new System.Drawing.Point(197, 396);
+            this.WrongMachineButton.Name = "WrongMachineButton";
+            this.WrongMachineButton.Size = new System.Drawing.Size(230, 30);
+            this.WrongMachineButton.TabIndex = 6;
+            this.WrongMachineButton.Text = "Wrong machine - go back";
+            this.WrongMachineButton.UseVisualStyleBackColor = true;
+            this.WrongMachineButton.Click += new System.EventHandler(this.WrongMachineButton_Click);
+            // 
             // MoneyClock
             // 
             this.MoneyClock.Interval = 1000;
@@ -101,8 +112,9 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(624, 401);
+            this.ClientSize = new System.Drawing.Size(624, 438);
             this.ControlBox = false;
+            this.Controls.Add(this.WrongMachineButton);
             this.Controls.Add(this.MasterButton);
             this.Controls.Add(this.Status);
             this.Controls.Add(this.Banked);
@@ -126,6 +138,7 @@
         private System.Windows.Forms.Label BankedYen;
         private System.Windows.Forms.Label Banked;
         private System.Windows.Forms.Label Status;
+        private System.Windows.Forms.Button WrongMachineButton;
         private System.Windows.Forms.Button MasterButton;
         private System.Windows.Forms.Timer MoneyClock;
     }

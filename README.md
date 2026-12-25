@@ -28,10 +28,22 @@ The program is written to `Otaku of Money CS\bin\Release\net48\Otaku of Money.ex
 | Cash Card Selection | Host | The contestant picks one of three cash cards; its value is the target. |
 | Money Score | Host | The score board. Runs the game, judges the questions, offers Go On / Quit. |
 | Cash Machines | Host | The twenty cash machines. On a question turn the correct machines are green. |
-| Cash Machine | Host | The running machine: Start, STOP!!!!, What's in the Machine?, Back to the Scores. |
+| Cash Machine | Host | The running machine: Start, STOP!!!!, What's in the Machine?, Back to the Scores. Before Start, **Wrong machine - go back** puts a machine that was clicked by mistake back in play. |
 | Game Viewing Screen | Players (projector) | Logo, cash cards, the score board **with the cash machine choices and the question**, and the running machine. |
 
-The Game Viewing Screen fills a second monitor when there is one. Press **F11** on it for full screen and **Esc** to leave full screen.
+The Game Viewing Screen fills a second monitor when there is one. Press **F11** on it for full screen and **Esc** to leave full screen. Enter Host, Cash Card Selection and the score board have a **Game Viewing Screen** menu that does the same without clicking on the screen the audience sees: **Send to the projector** and **Full screen on / off**. A projector that is connected during the show is used by itself when Windows is set to Extend.
+
+Set Windows to **Extend**, not Duplicate (Windows key + P). With only one screen the host windows, which show the correct answers and the amounts in the cash machines, are in front of the audience. The program warns about this before it loads the game data, and it then leaves the questions and the correct machines out of the summary of the loaded files. If the second screen is lost during the show, the title of the Game Viewing Screen menu turns red and reads ONLY ONE SCREEN.
+
+The host's screen must be the Windows **main display**: the program takes the first other screen as the projector.
+
+### Protection against slips of the host
+
+* A click that comes right after a window opened or closed under the mouse (within 0.6 seconds) is ignored: it is the second half of a double click.
+* STOP!!!! does nothing until the first ¥1,000 is on the display.
+* **File - Exit** and the X of the score board ask first while a game is being played, and those of Cash Card Selection ask once a card is chosen. So does **Back to Enter Host**; No is the answer that Enter gives.
+* The buttons of the score board that decide something (Yes, No, Go On, Quit and the others) never have the keyboard focus, so Enter and Space cannot press them. They are worked with the mouse. The cash machine itself is still worked with Enter, Space or the mouse.
+* While a cash machine is open, the score board cannot be closed or left. A question box would keep the host from pressing STOP!!!! while the machine goes on counting.
 
 ### Game data files
 

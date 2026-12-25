@@ -28,7 +28,8 @@ namespace OtakuOfMoney
             for (int i = 0; i < machineButtons.Length; i++)
             {
                 CashMachine machine = session.Machines[i];
-                var button = new Button
+                // a DecisionButton: a key meant for the running cash machine must not choose the next one
+                var button = new DecisionButton
                 {
                     Name = "CashMachine" + machine.Number,
                     Text = machine.Number + "\n" + machine.Name,
@@ -50,7 +51,7 @@ namespace OtakuOfMoney
         /// <summary>Only the score board closes this window; Alt+F4 on it is ignored.</summary>
         protected override void OnFormClosing(FormClosingEventArgs e)
         {
-            if (e.CloseReason == CloseReason.UserClosing)
+            if (e.CloseReason == CloseReason.UserClosing || e.CloseReason == CloseReason.TaskManagerClosing)
             {
                 e.Cancel = true;
             }
