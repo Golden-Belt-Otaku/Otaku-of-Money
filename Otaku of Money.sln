@@ -7,6 +7,8 @@ Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Otaku of Money", "Otaku of 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Otaku of Money CS", "Otaku of Money CS\Otaku of Money CS.csproj", "{50F32C02-4F72-463A-947C-F8D333A61527}"
 EndProject
+Project("{C7167F0D-BC9F-4E6E-AFE1-012C56B48DB5}") = "Otaku of Money Package", "Otaku of Money Package\Otaku of Money Package.wapproj", "{D3C229B8-A547-4569-B705-B7994D7EF871}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -41,6 +43,20 @@ Global
 		{50F32C02-4F72-463A-947C-F8D333A61527}.Release|x64.Build.0 = Release|Any CPU
 		{50F32C02-4F72-463A-947C-F8D333A61527}.Release|x86.ActiveCfg = Release|Any CPU
 		{50F32C02-4F72-463A-947C-F8D333A61527}.Release|x86.Build.0 = Release|Any CPU
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Debug|x64.ActiveCfg = Debug|x64
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Debug|x64.Build.0 = Debug|x64
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Debug|x64.Deploy.0 = Debug|x64
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Debug|x86.ActiveCfg = Debug|x86
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Debug|x86.Build.0 = Debug|x86
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Debug|x86.Deploy.0 = Debug|x86
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Release|Any CPU.ActiveCfg = Release|x64
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Release|x64.ActiveCfg = Release|x64
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Release|x64.Build.0 = Release|x64
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Release|x64.Deploy.0 = Release|x64
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Release|x86.ActiveCfg = Release|x86
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Release|x86.Build.0 = Release|x86
+		{D3C229B8-A547-4569-B705-B7994D7EF871}.Release|x86.Deploy.0 = Release|x86
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

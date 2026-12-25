@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Build-Msix.ps1 -DownloadBaseUri fills in the {...} values and writes OtakuOfMoney.appinstaller
+     next to the package. Put both files in the same folder of the web site. An installed program
+     then looks there for a newer version when it starts, at most once a day. -->
+<AppInstaller
+  xmlns="http://schemas.microsoft.com/appx/appinstaller/2018"
+  Version="{Version}"
+  Uri="{BaseUri}/OtakuOfMoney.appinstaller">
+
+  <MainPackage
+    Name="{Name}"
+    Publisher="{Publisher}"
+    Version="{Version}"
+    ProcessorArchitecture="{Architecture}"
+    Uri="{BaseUri}/{PackageFile}" />
+
+  <UpdateSettings>
+    <OnLaunch HoursBetweenUpdateChecks="24" />
+  </UpdateSettings>
+</AppInstaller>

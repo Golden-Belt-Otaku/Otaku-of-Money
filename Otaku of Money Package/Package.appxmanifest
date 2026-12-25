@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap rescap">
+
+  <!-- Publisher must be the subject of the certificate that signs the package, letter for letter.
+       "CN=Golden Belt Otaku LLC" is the test value: put the subject of the real code-signing
+       certificate here before the first public download, and do not change it after that
+       (Windows takes a package with another publisher for another program).
+       Version: keep it the same as <Version> in "Otaku of Money CS.csproj"; the fourth number stays 0. -->
+  <Identity
+    Name="GoldenBeltOtaku.OtakuOfMoney"
+    Publisher="CN=Golden Belt Otaku LLC"
+    Version="4.0.0.0" />
+
+  <Properties>
+    <DisplayName>Otaku of Money</DisplayName>
+    <PublisherDisplayName>Golden Belt Otaku LLC</PublisherDisplayName>
+    <Logo>Images\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <!-- Windows 10 version 1903 and later: they all come with .NET Framework 4.8, which a package cannot install. -->
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.18362.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-US" />
+  </Resources>
+
+  <Applications>
+    <Application Id="App" Executable="$targetnametoken$.exe" EntryPoint="$targetentrypoint$">
+      <uap:VisualElements
+        DisplayName="Otaku of Money"
+        Description="The Otaku of Money game show: stop the cash machines, answer the otaku questions and reach the target."
+        BackgroundColor="#000000"
+        Square150x150Logo="Images\Square150x150Logo.png"
+        Square44x44Logo="Images\Square44x44Logo.png">
+        <uap:DefaultTile Wide310x150Logo="Images\Wide310x150Logo.png" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>

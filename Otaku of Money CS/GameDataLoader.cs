@@ -162,11 +162,46 @@ namespace OtakuOfMoney
             }
         }
 
-        /// <summary>The "Game Data" folder installed next to the program, when it exists.</summary>
+        /// <summary>
+        /// The folder the file dialog opens in: the "Game Data" folder installed next to the program,
+        /// when it exists. An MSIX package is installed where the host cannot change files, so there
+        /// the sample files are copied to Documents once and that copy is used.
+        /// </summary>
         private static string DefaultFolder()
         {
-            string folder = Path.Combine(Application.StartupPath, "Game Data");
-            return Directory.Exists(folder) ? folder : null;
+            string installed = Path.Combine(Application.StartupPath, "Game Data");
+            if (!Directory.Exists(installed)) return null;
+            if (!AppPackage.IsPackaged) return installed;
+
+            return SamplesInDocuments(installed) ?? installed;
+        }
+
+        /// <summary>
+        /// Returns Documents\Otaku of Money\Game Data, filled with the sample files the first time.
+        /// Later the folder is the host's: files that were changed or deleted there stay that way.
+        /// Returns null when the folder cannot be made.
+        /// </summary>
+        private static string SamplesInDocuments(string installed)
+        {
+            try
+            {
+                string documents = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+                if (string.IsNullOrEmpty(documents)) return null;
+
+                string folder = Path.Combine(documents, "Otaku of Money", "Game Data");
+                if (Directory.Exists(folder)) return folder;
+
+                Directory.CreateDirectory(folder);
+                foreach (string sample in Directory.GetFiles(installed, "*.txt"))
+                {
+                    File.Copy(sample, Path.Combine(folder, Path.GetFileName(sample)));
+                }
+                return folder;
+            }
+            catch (Exception error) when (error is IOException || error is UnauthorizedAccessException)
+            {
+                return null;
+            }
         }
     }
 }

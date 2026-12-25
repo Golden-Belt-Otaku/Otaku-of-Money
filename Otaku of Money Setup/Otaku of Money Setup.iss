@@ -9,7 +9,7 @@
 ; The C# version. Build it first:
 ;   dotnet build "Otaku of Money CS\Otaku of Money CS.csproj" -c Release
 ; The path is relative to the folder of this script.
-#define MyAppBuildDir "..\Otaku of Money CS\bin\Release\net481"
+#define MyAppBuildDir "..\Otaku of Money CS\bin\Release\net48"
 #define MyAppAssocName MyAppName + ""
 #define MyAppAssocExt ".myp"
 #define MyAppAssocKey StringChange(MyAppAssocName, " ", "") + MyAppAssocExt
